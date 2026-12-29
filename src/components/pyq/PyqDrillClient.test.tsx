@@ -246,6 +246,49 @@ describe('PyqDrillClient', () => {
     const db = await getDb();
     const outbox = await db.getAll('sync_outbox');
     expect(outbox.some((item) => item.entityType === 'pyq_attempt')).toBe(true);
+
+    // Toggling a rubric checkbox after saving graded marks must not shadow it with a draft.
+    fireEvent.click(
+      screen.getByRole('checkbox', {
+        name: new RegExp(escapeRegExp(pyq.subparts[0].rubricItems[2].text), 'i'),
+      }),
+    );
+    await new Promise((resolve) => setTimeout(resolve, 1650));
+    const latestAfterToggle = await pyqRepo.getLatestAttempt(pyq.id);
+    expect(latestAfterToggle?.status).toBe('graded');
+    expect(latestAfterToggle?.scoreAwarded).toBe(4.5);
+  });
+
+  it('flushes pending outline draft to pyqRepo immediately on unmount within <1500ms', async () => {
+    const pyq = KB_BUNDLE.pyqs.find((q) => q.id === 'pyq-p1-03')!;
+    mockSearchParams = new URLSearchParams(`id=${pyq.id}`);
+
+    const { unmount } = renderDrill();
+
+    await waitFor(() => {
+      expect(screen.getByText(pyq.title)).toBeInTheDocument();
+    });
+
+    const partAInput = screen.getByLabelText(/Part A outline/i);
+    fireEvent.change(partAInput, {
+      target: {
+        value: 'Stream is tempo/continuity; form is logical structure.',
+      },
+    });
+
+    // Unmount immediately before the 1500ms debounce timer fires.
+    unmount();
+
+    await waitFor(async () => {
+      const draft = await pyqRepo.getLatestAttempt(pyq.id);
+      expect(draft?.status).toBe('draft');
+      expect(draft?.subpartDrafts.a).toBe(
+        'Stream is tempo/continuity; form is logical structure.',
+      );
+    });
+
+    const db = await getDb();
+    expect(await db.getAll('sync_outbox')).toHaveLength(0);
   });
 
   it('saves outline draft locally without touching sync_outbox and transitions to Examiner Checklist on Finish & Self-Grade', async () => {

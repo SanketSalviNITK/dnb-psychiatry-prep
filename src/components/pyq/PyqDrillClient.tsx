@@ -86,15 +86,20 @@ function PyqDrillWorkspace({
 
   const restoredRef = useRef(false);
   const dirtyRef = useRef(false);
+  const justSavedGradedRef = useRef(false);
   const debounceRef = useRef<number | null>(null);
   const textareaRefs = useRef<Record<string, HTMLTextAreaElement | null>>({});
   const draftsRef = useRef(subpartDrafts);
   const checkedRef = useRef(checkedRubricIds);
   const attemptIdRef = useRef(draftAttemptId);
+  const viewModeRef = useRef(viewMode);
+  const pyqRef = useRef(pyq);
 
   draftsRef.current = subpartDrafts;
   checkedRef.current = checkedRubricIds;
   attemptIdRef.current = draftAttemptId;
+  viewModeRef.current = viewMode;
+  pyqRef.current = pyq;
 
   const handleExpire = useCallback(() => {
     setExpiredBanner(true);
@@ -147,7 +152,9 @@ function PyqDrillWorkspace({
   );
 
   const persistDraftNow = useCallback(async () => {
-    const marks = computeSectionMarks(pyq.subparts, checkedRef.current);
+    if (justSavedGradedRef.current) return;
+    const currentPyq = pyqRef.current;
+    const marks = computeSectionMarks(currentPyq.subparts, checkedRef.current);
     const elapsedSec = Math.min(
       TOTAL_ESSAY_DURATION_SEC,
       Math.max(0, Math.round(elapsedMsRef.current / 1000)),
@@ -157,7 +164,7 @@ function PyqDrillWorkspace({
     try {
       const saved = await pyqRepo.saveDraft({
         id: attemptIdRef.current,
-        pyqId: pyq.id,
+        pyqId: currentPyq.id,
         subpartDrafts: draftsRef.current,
         checkedRubricIds: checkedRef.current,
         sectionScores: marks.sectionScores,
@@ -171,11 +178,11 @@ function PyqDrillWorkspace({
     } catch {
       setSaveState('idle');
     }
-  }, [pyq]);
+  }, []);
 
   // Debounced local autosave (1500ms) — local only, never pushed to outbox.
   useEffect(() => {
-    if (!dirtyRef.current) return;
+    if (!dirtyRef.current || justSavedGradedRef.current) return;
 
     if (debounceRef.current !== null) {
       window.clearTimeout(debounceRef.current);
@@ -185,14 +192,45 @@ function PyqDrillWorkspace({
       debounceRef.current = null;
       void persistDraftNow();
     }, AUTOSAVE_DEBOUNCE_MS);
+  }, [subpartDrafts, checkedRubricIds, persistDraftNow]);
 
+  // Flush any pending unsaved outline draft on client-side unmount (e.g. clicking Back).
+  useEffect(() => {
     return () => {
       if (debounceRef.current !== null) {
         window.clearTimeout(debounceRef.current);
         debounceRef.current = null;
       }
+
+      if (
+        dirtyRef.current &&
+        viewModeRef.current === 'writing' &&
+        !justSavedGradedRef.current
+      ) {
+        const currentPyq = pyqRef.current;
+        const marks = computeSectionMarks(
+          currentPyq.subparts,
+          checkedRef.current,
+        );
+        const elapsedSec = Math.min(
+          TOTAL_ESSAY_DURATION_SEC,
+          Math.max(0, Math.round(elapsedMsRef.current / 1000)),
+        );
+        dirtyRef.current = false;
+        void pyqRepo
+          .saveDraft({
+            id: attemptIdRef.current,
+            pyqId: currentPyq.id,
+            subpartDrafts: draftsRef.current,
+            checkedRubricIds: checkedRef.current,
+            sectionScores: marks.sectionScores,
+            scoreAwarded: marks.totalScore,
+            elapsedSec,
+          })
+          .catch(() => {});
+      }
     };
-  }, [subpartDrafts, checkedRubricIds, persistDraftNow]);
+  }, []);
 
   const handleDraftChange = (partId: string, value: string) => {
     dirtyRef.current = true;
@@ -201,7 +239,9 @@ function PyqDrillWorkspace({
   };
 
   const handleToggleRubric = (rubricId: string) => {
-    dirtyRef.current = true;
+    if (!justSavedGradedRef.current) {
+      dirtyRef.current = true;
+    }
     setMarksSaved(false);
     setCheckedRubricIds((prev) =>
       prev.includes(rubricId)
@@ -252,6 +292,7 @@ function PyqDrillWorkspace({
       });
       await timerRepo.deleteTimer(pyq.id);
       attemptIdRef.current = saved.id;
+      justSavedGradedRef.current = true;
       setDraftAttemptId(undefined);
       dirtyRef.current = false;
       setSaveState('saved');
