@@ -577,6 +577,12 @@ describe('StimulusRenderer', () => {
       );
       expect(screen.getByText(`Caption for ${schematicId}`)).toBeInTheDocument();
       expect(container.querySelector('svg')).not.toBeNull();
+      if (schematicId === 'ect_setup') {
+        expect(container.textContent).toContain('EEG · ECG');
+        expect(container.textContent).toContain('SpO2 · EtCO2');
+        expect(container.textContent).toContain('O2 · Suction');
+        expect(container.textContent).toContain('IV lorazepam');
+      }
     }
   });
 });

@@ -147,13 +147,14 @@ function OsceRunnerWorkspace({
       return;
     }
 
-    timer.start(
+    const nextAnchor = timer.start(
       buildOsceSegment(
         startStation.id,
         startStation.title,
         startStation.durationSec,
       ),
     );
+    void timerRepo.saveTimer(nextAnchor).catch(() => {});
   }, [initialSession.status, initialTimer, startStation, timer]);
 
   const sortedRubricItems = useMemo(

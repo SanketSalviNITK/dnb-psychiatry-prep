@@ -147,11 +147,11 @@ function ClozapineAncSvg() {
 
 function EctSetupSvg() {
   const steps = [
-    { num: '1', title: 'Consent & Law', detail: 'MHCA Sec 95 · Modified only', tone: 'primary' },
-    { num: '2', title: 'Pre-Check', detail: 'NPO 6–8h · Hold benzos', tone: 'accent' },
-    { num: '3', title: 'Cuff & Airway', detail: 'Cuff before relaxant · Bite-block', tone: 'primary' },
-    { num: '4', title: 'Monitoring', detail: 'EEG · ECG · SpO2 · EtCO2', tone: 'accent' },
-    { num: '5', title: 'Rescue Kit', detail: 'O2 · Suction · IV lorazepam', tone: 'amber' },
+    { num: '1', title: 'Consent & Law', line1: 'MHCA Sec 95', line2: 'Modified only', tone: 'primary' },
+    { num: '2', title: 'Pre-Check', line1: 'NPO 6–8h', line2: 'Hold benzos', tone: 'accent' },
+    { num: '3', title: 'Cuff & Airway', line1: 'Cuff pre-relaxant', line2: 'Bite-block', tone: 'primary' },
+    { num: '4', title: 'Monitoring', line1: 'EEG · ECG', line2: 'SpO2 · EtCO2', tone: 'accent' },
+    { num: '5', title: 'Rescue Kit', line1: 'O2 · Suction', line2: 'IV lorazepam', tone: 'amber' },
   ] as const;
 
   const palette = {
@@ -216,10 +216,10 @@ function EctSetupSvg() {
               {step.title}
             </text>
             <text x={x + 12} y="116" fontSize="9.2" fill="var(--muted)">
-              {step.detail.split(' · ')[0]}
+              {step.line1}
             </text>
             <text x={x + 12} y="129" fontSize="9.2" fill="var(--muted)">
-              {step.detail.split(' · ')[1] ?? ''}
+              {step.line2}
             </text>
             {idx < steps.length - 1 && (
               <path
