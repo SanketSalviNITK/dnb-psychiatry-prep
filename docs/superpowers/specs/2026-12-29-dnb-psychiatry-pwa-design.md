@@ -115,6 +115,12 @@ All dynamic drill views use **static shell pages + query parameters** wrapped in
 ## 5. Core Module Specifications & User Experience
 
 ### 5.1 Visual System & Layout Sketch (Locked: **Quiet Eucalyptus**)
+- **Plain, Intuitive UI Copy (Zero Tech Jargon — Locked by User):** Keep every screen clean, warm, and immediately understandable to a Psychiatry resident—NEVER expose engineering terms (`IndexedDB`, `KB v1`, `VERIFIED_PRIMARY`, `Leitner SRS`, `Deterministic`, `Sync Queue`, `Noop adapter`, `Outbox`) in user-facing screens. Use clear, natural study language instead:
+  - `"Works Offline"` / `"Saved on this device"` (not `"Offline Ready · KB v1"` or `"IndexedDB"`)
+  - `"Quick Review"` (not `"Leitner SRS"`)
+  - `"Examiner Checklist"` & `"Section Marks"` (not `"Deterministic Examiner Rubric"`)
+  - `"New Law (2023)"` / `"Old Law"` (not `"Dual-Code Cross-Walk"`)
+  - Keep clinical provenance clean and unobtrusive: a gentle one-line footer (`"Updated Dec 2026 · IPS / BNS 2023 · Study draft — verify with current NBEMS guidelines"`) instead of noisy uppercase status badges on every card, with full details tucked neatly inside Settings → About & Sources.
 - **Palette (Quiet Eucalyptus — Daylight Ward & Low-Glare Night-Duty Dark):**
   - **Daylight Ward:** Warm alabaster canvas (`#F6F8F6`) with subtle `<8%` radial eucalyptus/slate mist wash, pure-crisp card surfaces (`#FFFFFF`, soft surface `#EEF3F0`, sage-tinted border `#DCE5E0`), deep calming **Eucalyptus Sage-Teal** primary (`#1F6B5C`, soft `#E3F2EE`), muted lavender-slate secondary accent (`#4E5D78`, soft `#EBEEF5`), warm ochre (`#9A5B13`, soft `#FEF3DF`) for 30-second timer warnings & provenance caveats, and muted terracotta crimson (`#A93226`, soft `#FDECEB`) reserved strictly for critical clinical safety alerts (Clozapine ANC `<1,500`, Lithium toxicity, unmodified ECT prohibition).
   - **Night-Duty Dark Mode:** Deep calm **Midnight Pine-Slate** canvas (`#0F171A`), elevated pine cards (`#162226`, soft `#1D2C31`, border `#283B41`), warm off-white text (`#E7EFEA`, muted `#96ADA6`), soft eucalyptus mint primary (`#4DB89E`), soft amber (`#F0B45B`), and soft crimson (`#F28B82`)—zero harsh pure-black OLED smearing or blinding glare during night calls.
