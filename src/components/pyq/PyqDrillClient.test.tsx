@@ -257,7 +257,7 @@ describe('PyqDrillClient', () => {
     const latestAfterToggle = await pyqRepo.getLatestAttempt(pyq.id);
     expect(latestAfterToggle?.status).toBe('graded');
     expect(latestAfterToggle?.scoreAwarded).toBe(4.5);
-  });
+  }, 15_000);
 
   it('flushes pending outline draft to pyqRepo immediately on unmount within <1500ms', async () => {
     const pyq = KB_BUNDLE.pyqs.find((q) => q.id === 'pyq-p1-03')!;

@@ -83,7 +83,9 @@ export function YouTubeEmbedPlayer({
   const playerRef = useRef<YtPlayerInstance | null>(null);
   const onEndedRef = useRef(onEnded);
   const endedFiredRef = useRef(false);
-  const [isOnline, setIsOnline] = useState(true);
+  const [isOnline, setIsOnline] = useState(() =>
+    typeof navigator === 'undefined' ? true : navigator.onLine,
+  );
 
   onEndedRef.current = onEnded;
 
