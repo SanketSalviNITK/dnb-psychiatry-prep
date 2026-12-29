@@ -95,10 +95,11 @@ All dynamic drill views use **static shell pages + query parameters** wrapped in
 
 **Mutable User Stores** (every record embeds `SyncEnvelope`: `{ id, schemaVersion: 1, createdAt, updatedAt, deletedAt, syncStatus, serverVersion, deviceId }`):
 - `user_profile` (`keyPath: 'id'`, singleton id `'default'`) — `track`, `joiningDateIso`, `targetSession`, `themePreference`
-- `pyq_attempts` (`keyPath: 'id'`, indexes: `by_pyq_id`, `by_updated_at`, `by_status`) — `pyqId`, `status` (`'draft' | 'graded'`), `subpartDrafts: Record<string, string>`, `checkedRubricPoints: string[]`, `scoreAwarded` (`0..10`), `elapsedSec`
+- `pyq_attempts` (`keyPath: 'id'`, indexes: `by_pyq_id`, `by_updated_at`, `by_status`) — `pyqId`, `status` (`'draft' | 'graded'`), `subpartDrafts: Record<string, string>`, `checkedRubricPoints: string[]`, `sectionScores: Record<string, number>` *(exact section-wise marks per subpart)*, `scoreAwarded` (`0..10`), `elapsedSec`
 - `osce_sessions` (`keyPath: 'id'`, indexes: `by_status`, `by_updated_at`) — `mode`, `stationIds`, `currentIndex`, `status`, `attemptsByStationId`, `totalScore`, `maxScore`
 - `ward_card_state` (`keyPath: 'cardId'`, indexes: `by_bookmarked_flag`, `by_due_at`) — `bookmarkedFlag: 0 | 1` *(strictly numeric — NEVER boolean!)*, `leitnerBox: 1 | 2 | 3 | 4`, `dueAtIso`, `lastReviewedAt`
 - `ideas_assessments` (`keyPath: 'id'`, indexes: `by_updated_at`) — non-PHI `caseLabel`, `input`, `result`
+- `study_annotations` (`keyPath: 'id'`, where `id = "${entityType}:${entityId}"`, indexes: `by_entity_type`, `by_priority`, `by_updated_at`) — unified offline annotations across PYQs, OSCEs, Medico-Legal cards & Ward Cards: `priority: 'none' | 'high' | 'medium' | 'low' | 'mastered'` *(Safari-safe string index)*, `highlights: Array<{ id, blockKey, snippet, color: 'sage' | 'amber' | 'lavender', createdAt }>`, and `personalTips: string[]` (resident-authored memory hooks). Included in coalesced `sync_outbox` and JSON Export/Import backup.
 
 **Ephemeral Local-Only Store (Excluded from `sync_outbox`):**
 - `active_timers` (`keyPath: 'sessionId'`) — `PersistedTimerAnchor` (`sessionId`, `kind: 'essay_18m' | 'osce_4m'`, `startedAtMs`, `pausedAtMs`, `accumulatedPauseMs`, `segments[]`). Updating pause/resume or autosaving mid-essay drafts writes locally WITHOUT polluting `sync_outbox`.
@@ -149,15 +150,17 @@ Mobile Layout (<768px)                    Desktop / Tablet (>=768px)
   3. **Practical-Only Repeater:** Skips joining-date noise → dashboard puts **4-Min OSCE Simulator** and **Medico-Legal / MHCA / IDEAS** at #1/#2 with a clear `>=150/300 (zero grace marks)` Practical target tracker.
 - Completing onboarding invokes `navigator.storage?.persist?.()` silently in the background.
 
-### 5.3 P0-1: NBEMS PYQ 10-Mark Essay Architect (`/pyq/` & `/pyq/drill/?id=...`)
-- **Directory:** Paper I / II / III / IV tabs, search by topic/keyword, filter by frequency (`High`, `Medium`, `Emerging`) and subpart pattern (`5+5`, `3+3+4`, `2+4+4`, `2+8`), showing last self-score badge.
-- **18-Min Timed Drill:**
+### 5.3 P0-1: NBEMS PYQ 10-Mark Essay Architect & All-Papers Analysis (`/pyq/` & `/pyq/drill/?id=...`)
+- **Dual-Tab Hub (`/pyq/`):**
+  - **Tab 1 — Question Bank:** Paper I / II / III / IV tabs, search by topic/keyword, filter by frequency (`High`, `Medium`, `Emerging`), subpart pattern (`5+5`, `3+3+4`, `2+4+4`, `2+8`), and **User Priority** (`All` | `High Priority` | `Medium` | `Low` | `Mastered` | `Has Highlights`), showing last section-wise score badge & inline `<PriorityPicker />`.
+  - **Tab 2 — Previous Year Question Papers Analysis:** Deterministic cross-paper analytics dashboard showing: (1) Paper I–IV distribution, attempted coverage, and **section-wise average marks** projected toward the **200/400 (50% aggregate)** NBEMS Theory threshold, (2) **Subpart Pattern Breakdown** (`5+5` vs `3+3+4` vs `2+4+4` vs `2+8` counts & shares), (3) **High-Yield Recurring Topic Matrix** ranked by frequency + user priority + lowest section score, and (4) honest provenance banner clarifying starter representative NBEMS-pattern pack vs. multi-year official archive ingestion.
+- **18-Min Timed Drill (`/pyq/drill/?id=...`):**
   - Wall-clock `18:00` timer (`computeTimerSnapshot`) segmented proportionally by subpart marks (e.g., `3+3+4` → `5m 24s / 5m 24s / 7m 12s`). Timer highlights the suggested active subpart visually **without locking editing** of earlier/later subpart textareas.
   - Debounced local autosave (`1500ms`) into `pyq_attempts` (`status: 'draft'`) + `beforeunload` confirmation while timer is running.
   - **Wakeup / Expired-Restore:** Reloading or unlocking after `18:00` immediately transitions to the **Examiner Rubric Grading** view while preserving the resident's saved outline draft.
-- **Deterministic Examiner Rubric & Digital-Eval Coaching:**
-  - Displays resident's drafted bullets alongside itemized **Rubric Checkpoints** per subpart (totaling 10 marks), a highlighted **"Draw This Diagram / Table for Digital Evaluators"** card, textbook/guideline citation tags, `<AuditStampBadge />`, and exam-prep disclaimer.
-  - Resident checks off points covered → deterministic score `/10` saved to `pyq_attempts` (`status: 'graded'`) + coalesced into `sync_outbox`.
+- **Section-Wise Marking, Summaries, Tips & Highlights:**
+  - Displays a collapsible **"60-Second Rapid Summary"** and **"Tips to Remember"** (built-in mnemonics + resident's custom personal tips) alongside itemized **Section-Wise Rubric Checkpoints** where each subpart calculates exact section marks (e.g., `Part A: 2/3`, `Part B: 3/3`, `Part C: 3/4` → `Total: 8/10`) saved in `sectionScores`.
+  - Every study block & rubric bullet supports calm **1-tap / selection highlighting** (`sage`, `amber`, `lavender` tints adapted for Daylight & Night-Duty Dark) and `<PriorityPicker />`, plus **"Draw This Diagram / Table for Digital Evaluators"**, `<AuditStampBadge />`, and exam-prep disclaimer.
 
 ### 5.4 P0-2: Timed 4-Min Psychiatry OSCE Simulator (`/osce/` & `/osce/session/?runId=...`)
 - **Launcher:** Choose **1-Station Sprint (4 min)**, **5-Station Mini-Circuit (20 min)**, or **20-Station Full Circuit (80 min / 100 marks)**, with multi-bucket checkbox selection (defaulting to **All Buckets**, yielding 5 mixed stations — 1 per bucket — mirroring the real NBEMS mixed circuit) and automatic resume prompt if an `in_progress` session exists.
@@ -178,10 +181,15 @@ Mobile Layout (<768px)                    Desktop / Tablet (>=768px)
   - Optional "Save Study Case" button storing a **non-PHI** study label (e.g., `"Long Case Practice #1 — Schizophrenia"`) into `ideas_assessments`.
 - **Tab 4 — IPS 2025 CPGs & National Programs:** Structured exam-ready briefs for Schizophrenia, Bipolar, Depression, OCD, Cognition (IPS 2025 updates), plus NMHP/DMHP, Tele-MANAS (3-tier), and NMHS treatment-gap data.
 
-### 5.6 P0-4: Offline Ward Quick-Cards & Secondary Leitner SRS (`/ward-cards/`)
-- **Browse & Filter:** 3 categories (`Psychopharmacology & Emergencies`, `Rating Scales`, `ICD-11 vs. DSM-5-TR`), instant offline search, "Bookmarked Only" filter (backed by numeric `bookmarkedFlag: 0 | 1`).
-- **Card Format:** Scannable bullet tables (e.g., Clozapine ANC green/amber/red thresholds, Lithium therapeutic vs. toxic levels, NMS vs. Serotonin Syndrome comparison, PANSS/Y-BOCS/HAM-D/MMSE cutoffs, ICD-11 vs. DSM-5-TR duration/specifier diffs) + `<AuditStampBadge />`.
+### 5.6 P0-4: Offline Ward Quick-Cards, Highlights & Secondary Leitner SRS (`/ward-cards/`)
+- **Browse & Filter:** 3 categories (`Psychopharmacology & Emergencies`, `Rating Scales`, `ICD-11 vs. DSM-5-TR`), instant offline search, **Priority filter** (`High` / `Medium` / `Low` / `Mastered`), **"Bookmarked Only"** filter (`bookmarkedFlag: 0 | 1`), and **"My Highlights"** quick filter.
+- **Card Format:** Scannable bullet tables (e.g., Clozapine ANC green/amber/red thresholds, Lithium therapeutic vs. toxic levels, NMS vs. Serotonin Syndrome comparison, PANSS/Y-BOCS/HAM-D/MMSE cutoffs, ICD-11 vs. DSM-5-TR duration/specifier diffs) with **60-Second Summary**, **Tips to Remember** (built-in mnemonics + personal notes), **Highlightable blocks**, `<PriorityPicker />`, and `<AuditStampBadge />`.
 - **Lightweight Leitner 4-Box SRS Review Mode:** Optional "Review Due Cards" toggle (`Box 1: 1d`, `Box 2: 3d`, `Box 3: 7d`, `Box 4: 21d`; `"Again"` resets to Box 1, `"Got It"` advances 1 box) stored in `ward_card_state` strictly as a secondary retention aid for numbers, cutoffs, and statutes.
+
+### 5.7 Universal Study Toolkit (Across PYQ, OSCE, Medico-Legal & Ward Cards)
+- **Content Highlighting:** One-handed tap-to-highlight on any study bullet/card section (plus text-selection highlight on desktop) in 3 calm Quiet Eucalyptus tints (`Sage` pearl, `Amber` caution/cutoff, `Lavender` legal/nosology), persisted offline in `study_annotations` and browsable from the Dashboard's **High-Priority & Highlights** strip.
+- **Tips to Remember & Rapid Summaries:** Every PYQ, Statute, CPG brief, and Ward Card ships with a crisp `summary` and high-yield `memoryTips[]`, plus an inline `"+ Add My Tip"` input saved locally.
+- **Priority Setting:** Unified `High` / `Medium` / `Low` / `Mastered` priority selector across all content entities so residents can build a personalized final-month high-priority revision queue.
 
 ---
 

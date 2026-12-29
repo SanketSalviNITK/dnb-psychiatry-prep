@@ -157,11 +157,11 @@ git commit -m "chore: scaffold Next.js static PWA with Serwist subpath config an
 
 ---
 
-### Task 2: Pure Domain Logic (Wall-Clock Timer, IDEAS Calculator, NBEMS Milestones & Leitner SRS)
+### Task 2: Pure Domain Logic (Wall-Clock Timer, IDEAS Calculator, NBEMS Milestones, PYQ Analysis & Leitner SRS)
 
 **Files:**
-- Create: `src/domain/timer/clock.ts`, `src/domain/ideas/calculator.ts`, `src/domain/scoring/nbems.ts`, `src/domain/srs/scheduler.ts`
-- Test: `src/domain/timer/clock.test.ts`, `src/domain/ideas/calculator.test.ts`, `src/domain/scoring/nbems.test.ts`, `src/domain/srs/scheduler.test.ts`
+- Create: `src/domain/timer/clock.ts`, `src/domain/ideas/calculator.ts`, `src/domain/scoring/nbems.ts`, `src/domain/analytics/pyq-analysis.ts`, `src/domain/srs/scheduler.ts`
+- Test: `src/domain/timer/clock.test.ts`, `src/domain/ideas/calculator.test.ts`, `src/domain/scoring/nbems.test.ts`, `src/domain/analytics/pyq-analysis.test.ts`, `src/domain/srs/scheduler.test.ts`
 
 **Interfaces:**
 - Consumes: none (pure TypeScript, zero React/DOM/IDB imports)
@@ -169,9 +169,10 @@ git commit -m "chore: scaffold Next.js static PWA with Serwist subpath config an
   - `TimerSegment`, `PersistedTimerAnchor`, `TimerSnapshot`, `computeTimerSnapshot(anchor: PersistedTimerAnchor, nowMs: number): TimerSnapshot`, `buildEssaySegments(subparts: Array<{ id: string; label: string; marks: number }>, totalDurationMs?: number): TimerSegment[]`, `buildOsceSegment(stationId: string, label: string, durationSec?: number): TimerSegment[]`, `formatMmSs(remainingMs: number): string`
   - `IdeasDomainScore` (`0|1|2|3|4`), `IdeasDurationBand` (`'lt_2y'|'2_to_5y'|'6_to_10y'|'gt_10y'`), `IdeasInput`, `IdeasComputedResult`, `computeIdeasScore(input: IdeasInput): IdeasComputedResult`
   - `ResidencyTrack` (`'3yr_primary'|'2yr_pdcet'|'practical_repeater'`), `TrackMilestone`, `computeTrackMilestones(track: ResidencyTrack, joiningDateIso: string | null, referenceDateIso?: string): TrackMilestone[]`, `evaluateTheoryAggregate(paperScores: [number, number, number, number]): { total: number; max: 400; percent: number; passedAggregate: boolean }`, `evaluatePracticalScore(score: number, max?: number): { score: number; max: number; percent: number; passed: boolean }`
+  - `computeSectionMarks(subparts: Array<{ id: string; marks: number; rubricItems: Array<{ id: string; marks: number }> }>, checkedIds: string[]): { sectionScores: Record<string, number>; totalScore: number; maxScore: number }` and `computePyqAnalysis(pyqs, attempts, annotations): PyqAnalysisSummary` (Paper I–IV counts/coverage/avg marks/projected 400-mark total, subpart pattern distribution `5+5`/`3+3+4`/`2+4+4`/`2+8`, ranked high-yield & high-priority revision queue)
   - `LeitnerBox` (`1|2|3|4`), `LeitnerOutcome` (`'again'|'good'`), `advanceLeitnerCard(currentBox: LeitnerBox, outcome: LeitnerOutcome, nowIso: string): { nextBox: LeitnerBox; intervalDays: number; dueAtIso: string }`
 
-- [ ] **Step 1: Write all four failing domain test files**
+- [ ] **Step 1: Write all five failing domain test files**
 
 Include assertions for:
 - `clock.test.ts`:
@@ -189,6 +190,9 @@ Include assertions for:
   - `computeTrackMilestones('3yr_primary', '2025-07-01', '2025-08-01')` returns Thesis Protocol at `+180 days`, External FAT Year 2, Full Thesis at `+26 months` (`+27m` late window).
   - `computeTrackMilestones('2yr_pdcet', '2025-07-01', '2025-08-01')` returns Thesis Protocol at `+90 days`, External FAT Year 1, Full Thesis at `+15 months` (`+16m` late window).
   - `computeTrackMilestones('practical_repeater', null)` returns Practical-only `>=150/300 (zero grace)` milestone without crashing on `null` date; invalid date string `'not-a-date'` degrades gracefully without `NaN` days.
+- `pyq-analysis.test.ts`:
+  - `computeSectionMarks` awards exact marks per subpart (`Part A: 2/3`, `Part B: 3/3`, `Part C: 2/4` → `totalScore: 7`, `maxScore: 10`) and clamps duplicate/unknown rubric IDs safely.
+  - `computePyqAnalysis` aggregates Paper I–IV averages, calculates subpart pattern percentages (`5+5`, `3+3+4`, `2+4+4`, `2+8`), and ranks `'high'` user-priority unattempted/low-score items first.
 - `scheduler.test.ts`:
   - Box intervals `1→1d`, `2→3d`, `3→7d`, `4→21d`; `'good'` advances `1→2→3→4→4`; `'again'` resets any box to `1` (`1d`).
 
@@ -197,20 +201,20 @@ Include assertions for:
 Run: `npm test -- src/domain/`
 Expected: FAIL (domain files not found).
 
-- [ ] **Step 3: Implement `clock.ts`, `calculator.ts`, `nbems.ts`, and `scheduler.ts`**
+- [ ] **Step 3: Implement `clock.ts`, `calculator.ts`, `nbems.ts`, `pyq-analysis.ts`, and `scheduler.ts`**
 
 Keep every function pure and deterministic. For `buildEssaySegments`, allocate `Math.round((subpart.marks / totalMarks) * totalDurationMs)` and adjust the final segment by any rounding delta so segments sum strictly to `totalDurationMs` (`1_080_000ms` default).
 
 - [ ] **Step 4: Run tests to verify all domain tests pass**
 
 Run: `npm test -- src/domain/`
-Expected: PASS (all 4 test files green).
+Expected: PASS (all 5 test files green).
 
 - [ ] **Step 5: Commit**
 
 ```bash
 git add src/domain/
-git commit -m "feat(domain): add wall-clock timer, IDEAS calculator, NBEMS milestones, and Leitner SRS"
+git commit -m "feat(domain): add wall-clock timer, IDEAS calculator, NBEMS milestones, PYQ analytics, and Leitner SRS"
 ```
 
 ---
@@ -254,12 +258,12 @@ Expected: FAIL.
 - [ ] **Step 4: Author the complete, original V1 starter seed JSON packs + `src/content/kb/bundle.ts`**
 
 Author high-yield, clinically accurate, 100% original exam-prep packs matching spec §6 counts:
-- **20 PYQs** (5 per Paper I–IV) with honest `sessionRef: "Representative NBEMS-pattern prompt (Paper X)"`, exact splits (`5+5`, `3+3+4`, `2+4+4`, `2+8`), itemized rubric points summing to `10`, and `digitalEvalDiagramHint`.
-- **20 OSCE Stations** (4 per bucket: `psychopathology_vignette`, `rating_scale_psychometry`, `investigations_monitoring`, `acute_pharmacology_ect`, `mhca_ethics_communication`), each with `durationSec: 240`, structured `lab_panel`/`scale_excerpt`/`schematic` (`schematicId`) stimuli, `5 × 1m` rubric items with `isCriticalSafetyPoint` flags, and `modelTakeaway`.
-- **8 Statute Crosswalk Cards** (`BNS 22 / IPC 84`, `MHCA 115 + BNS 226 / IPC 309`, `BNSS 367–369 / CrPC 328–330`, `BNSS 373 / CrPC 334`, `BSA 39 / IEA 45`, `BSA 124 / IEA 118`, `RPWD 2016 / IDEAS`, `NDPS 1985 & POCSO 2012`).
-- **6 MHCA 2017 Flows** (Sec 5, Sec 14, Sec 89, Sec 90, Sec 95, Sec 115 + BNS 226) with inline `decisionNote` blocks.
-- **6 IPS 2025 CPG & National Program Briefs** (Schizophrenia, Bipolar, Depression, OCD, Cognition, and NMHP/DMHP/Tele-MANAS/NMHS).
-- **24 Ward Cards** (10 Psychopharm & Emergencies, 7 Rating Scales, 7 ICD-11 vs. DSM-5-TR Diffs) with structured monitoring rows/bullets.
+- **20 PYQs** (5 per Paper I–IV) with honest `sessionRef: "Representative NBEMS-pattern prompt (Paper X)"`, `subpartPattern` (`'5+5'|'3+3+4'|'2+4+4'|'2+8'`), `summary` (60-second rapid summary), `memoryTips[]` (high-yield mnemonics), per-subpart `rubricItems[]` whose individual marks sum strictly to each subpart's marks (and total `10`), and `digitalEvalDiagramHint`.
+- **20 OSCE Stations** (4 per bucket: `psychopathology_vignette`, `rating_scale_psychometry`, `investigations_monitoring`, `acute_pharmacology_ect`, `mhca_ethics_communication`), each with `durationSec: 240`, structured `lab_panel`/`scale_excerpt`/`schematic` (`schematicId`) stimuli, `5 × 1m` rubric items with `isCriticalSafetyPoint` flags, `summary`, `memoryTips[]`, and `modelTakeaway`.
+- **8 Statute Crosswalk Cards** (`BNS 22 / IPC 84`, `MHCA 115 + BNS 226 / IPC 309`, `BNSS 367–369 / CrPC 328–330`, `BNSS 373 / CrPC 334`, `BSA 39 / IEA 45`, `BSA 124 / IEA 118`, `RPWD 2016 / IDEAS`, `NDPS 1985 & POCSO 2012`), each with `summary` and `memoryTips[]`.
+- **6 MHCA 2017 Flows** (Sec 5, Sec 14, Sec 89, Sec 90, Sec 95, Sec 115 + BNS 226) with inline `decisionNote` blocks, `summary`, and `memoryTips[]`.
+- **6 IPS 2025 CPG & National Program Briefs** (Schizophrenia, Bipolar, Depression, OCD, Cognition, and NMHP/DMHP/Tele-MANAS/NMHS), each with `summary` and `memoryTips[]`.
+- **24 Ward Cards** (10 Psychopharm & Emergencies, 7 Rating Scales, 7 ICD-11 vs. DSM-5-TR Diffs) with structured monitoring rows/bullets, `summary`, and `memoryTips[]`.
 - Every record carries honest `confidenceTier` (`VERIFIED_PRIMARY` only for live-verified statutory/IDEAS/NBEMS facts; `VERIFIED_SECONDARY`/`INFERRED` for clinical synthesis), `reviewStatus: 'pending_sme_signoff'`, and `disclaimerKey: 'edu_prep_only'`. Surface `[UNVERIFIED]` session caveats (per-paper theory floor, Psychiatry OSCE center count variation) via `caveatNote`.
 
 - [ ] **Step 5: Run schema tests & `npm run validate:kb`**
@@ -280,7 +284,7 @@ git commit -m "feat(kb): add Zod schemas, validate:kb gate, and full V1 starter 
 
 **Files:**
 - Create: `src/storage/uuid.ts`, `src/storage/sync-envelope.ts`, `src/storage/sync-adapter.ts`, `src/storage/db.ts`, `src/storage/kb-hydrator.ts`, `src/storage/backup.ts`
-- Create: `src/storage/repositories/profile.repo.ts`, `pyq.repo.ts`, `osce.repo.ts`, `legal.repo.ts`, `ward.repo.ts`, `timer.repo.ts`
+- Create: `src/storage/repositories/profile.repo.ts`, `pyq.repo.ts`, `osce.repo.ts`, `legal.repo.ts`, `ward.repo.ts`, `timer.repo.ts`, `annotations.repo.ts`
 - Test: `src/storage/storage.test.ts`
 
 **Interfaces:**
@@ -298,6 +302,7 @@ git commit -m "feat(kb): add Zod schemas, validate:kb gate, and full V1 starter 
     - `legalRepo`: `listStatutes()`, `listMhcaFlows()`, `listIpsCpgs()`, `saveIdeasAssessment(caseLabel, input, result)`, `listIdeasAssessments()`
     - `wardRepo`: `listCards(category?)`, `getCardStateMap()`, `toggleBookmark(cardId)` *(stores `bookmarkedFlag: 0 | 1`)*, `recordSrsReview(cardId, outcome, nowIso?)`
     - `timerRepo`: `getTimer(sessionId)`, `listActiveTimers()`, `saveTimer(anchor)` *(ephemeral local-only, NEVER writes `sync_outbox`)*, `deleteTimer(sessionId)`
+    - `annotationsRepo`: `getAnnotation(entityType, entityId)`, `listAllAnnotations()`, `listByPriority(priority)`, `setPriority(entityType, entityId, priority)`, `toggleHighlight(entityType, entityId, blockKey, snippet, color)`, `addPersonalTip(entityType, entityId, tip)`, `removePersonalTip(entityType, entityId, index)` *(all persisted in `study_annotations` + coalesced `sync_outbox` + included in JSON backup)*
   - `exportUserDataJson(): Promise<string>`, `importUserDataJson(raw: string, mode: 'merge' | 'replace'): Promise<{ ok: true; importedCounts: Record<string, number> } | { ok: false; error: string }>`, `clearAllUserData(): Promise<void>` in `src/storage/backup.ts`
 
 - [ ] **Step 1: Write failing storage & backup tests (`src/storage/storage.test.ts` using `fake-indexeddb/auto`)**
@@ -308,7 +313,8 @@ Test:
 - Zero boolean index keys: `wardRepo.toggleBookmark(cardId)` stores numeric `bookmarkedFlag` (`1` / `0`) and querying `by_bookmarked_flag` index with `1` succeeds cleanly.
 - Outbox coalescing: saving the same `osce_session` 4 times creates exactly **1** record in `sync_outbox` (`outboxKey: "osce_session:<id>"`).
 - Ephemeral timer isolation: `timerRepo.saveTimer(...)` writes to `active_timers` and writes **0** entries to `sync_outbox`.
-- Backup round-trip: `exportUserDataJson()` → `clearAllUserData()` → `importUserDataJson(json, 'replace')` restores profile, attempts, OSCE sessions, ward bookmarks, and IDEAS assessments.
+- Backup round-trip: `exportUserDataJson()` → `clearAllUserData()` → `importUserDataJson(json, 'replace')` restores profile, attempts (`sectionScores`), OSCE sessions, ward bookmarks, IDEAS assessments, and `study_annotations` (priorities, highlights, personal tips).
+- Study annotations (`annotationsRepo`): `setPriority`, `toggleHighlight`, and `addPersonalTip` persist offline with Safari-safe string `by_priority` index and coalesce into 1 `sync_outbox` record per entity.
 - **Review Focus #2 (corrupt JSON backup):** `importUserDataJson('{bad json', 'replace')` and `importUserDataJson('{"schemaVersion":999}', 'replace')` both return `{ ok: false, error: ... }` and preserve existing `user_profile` intact.
 
 - [ ] **Step 2: Run test to verify it fails**
@@ -337,7 +343,7 @@ git commit -m "feat(storage): add local-first IndexedDB layer, coalesced sync ou
 ### Task 5: Shared Quiet Eucalyptus App Shell, Theme Provider, Provenance Badges, Onboarding & Dashboard
 
 **Files:**
-- Create: `src/components/common/ThemeProvider.tsx`, `KbBootProvider.tsx`, `AppShell.tsx`, `AuditStampBadge.tsx`, `DualCodeBadge.tsx`, `DisclaimerFooter.tsx`
+- Create: `src/components/common/ThemeProvider.tsx`, `KbBootProvider.tsx`, `AppShell.tsx`, `AuditStampBadge.tsx`, `DualCodeBadge.tsx`, `DisclaimerFooter.tsx`, `StudyToolkit.tsx` (`PriorityPicker`, `HighlightableBlock`, `QuickSummaryAndTips`)
 - Create: `src/components/onboarding/OnboardingClient.tsx`, `src/components/dashboard/DashboardClient.tsx`
 - Modify: `src/app/layout.tsx`, `src/app/page.tsx`
 - Create: `src/app/onboarding/page.tsx`
@@ -350,6 +356,7 @@ git commit -m "feat(storage): add local-first IndexedDB layer, coalesced sync ou
   - `<AuditStampBadge editorial={EditorialMeta} compact?: boolean />`
   - `<DualCodeBadge current={StatuteCitation} legacy?: StatuteCitation />`
   - `<DisclaimerFooter />`
+  - `<PriorityPicker entityType entityId />`, `<HighlightableBlock entityType entityId blockKey colorDefault?>`, and `<QuickSummaryAndTips entityType entityId summary memoryTips />` in `src/components/common/StudyToolkit.tsx`
   - `useTheme()` (`{ mode, toggleMode, setThemePreference }`) and `useKbReady()` (`{ ready, kbVersion }`)
 
 - [ ] **Step 1: Write failing component tests (`provenance.test.tsx` & `DashboardClient.test.tsx`)**
@@ -382,16 +389,16 @@ git commit -m "feat(ui): build Quiet Eucalyptus shell, provenance badges, onboar
 
 ---
 
-### Task 6: P0-1 — NBEMS PYQ 10-Mark Essay Architect & 18-Min Simulator
+### Task 6: P0-1 — NBEMS PYQ 10-Mark Essay Architect, Section-Wise Marking & All-Papers Analysis
 
 **Files:**
 - Create: `src/hooks/useWallClockTimer.ts`
-- Create: `src/components/pyq/PyqDirectoryClient.tsx`, `src/components/pyq/PyqDrillClient.tsx`
+- Create: `src/components/pyq/PyqDirectoryClient.tsx`, `src/components/pyq/PyqAnalysisTab.tsx`, `src/components/pyq/PyqDrillClient.tsx`
 - Create: `src/app/pyq/page.tsx`, `src/app/pyq/drill/page.tsx` (wraps `PyqDrillClient` in `<Suspense>`)
 - Test: `src/components/pyq/PyqDrillClient.test.tsx`
 
 **Interfaces:**
-- Consumes: `computeTimerSnapshot`, `buildEssaySegments`, `formatMmSs`, `pyqRepo`, `timerRepo`, `AppShell`, `AuditStampBadge`, `DisclaimerFooter`
+- Consumes: `computeTimerSnapshot`, `buildEssaySegments`, `formatMmSs`, `computeSectionMarks`, `computePyqAnalysis`, `pyqRepo`, `timerRepo`, `annotationsRepo`, `AppShell`, `AuditStampBadge`, `StudyToolkit`, `DisclaimerFooter`
 - Produces:
   - `useWallClockTimer({ sessionId, initialSegments, onExpire })` returning `{ snapshot, formattedTotal, formattedSegment, isWarning, start(overrideSegments?), pause(), resume(), restore(anchor) }` — passes explicit `overrideSegments` into `start()` so callers never hit stale React state closures.
 
@@ -399,16 +406,17 @@ git commit -m "feat(ui): build Quiet Eucalyptus shell, provenance badges, onboar
 
 Test:
 - **Review Focus #3 (missing/invalid `?id=`):** renders calm `"Question not found"` recovery view with link to `/pyq/`.
-- **Review Focus #4 (expired-restore mid-essay):** pre-seeds an expired `active_timers` anchor (`startedAtMs = Date.now() - 20 * 60_000`) + saved draft in `pyq_attempts`; mounting `PyqDrillClient` immediately opens the **Examiner Rubric** view with `"Time expired (18:00)"`, displays the preserved draft bullets, renders `<AuditStampBadge />` and `"Draw This Diagram / Table for Digital Evaluators"`, and computes deterministic `/10` score on rubric checkbox toggles.
+- **Review Focus #4 (expired-restore mid-essay):** pre-seeds an expired `active_timers` anchor (`startedAtMs = Date.now() - 20 * 60_000`) + saved draft in `pyq_attempts`; mounting `PyqDrillClient` immediately opens the **Examiner Rubric** view with `"Time expired (18:00)"`, displays the preserved draft bullets, renders **60-Second Summary**, **Tips to Remember**, `<AuditStampBadge />`, and `"Draw This Diagram / Table for Digital Evaluators"`, computes exact **section-wise marks** per subpart (`Part A: X/3`, `Part B: Y/3`, `Part C: Z/4`, total `/10`), and persists highlight + priority toggles via `annotationsRepo`.
+- `PyqAnalysisTab`: renders Paper I–IV distribution, subpart pattern breakdown (`5+5`, `3+3+4`, `2+4+4`, `2+8`), section-wise average marks vs `200/400` threshold, and High-Priority queue.
 
 - [ ] **Step 2: Run test to verify it fails**
 
 Run: `npm test -- src/components/pyq/PyqDrillClient.test.tsx`
 Expected: FAIL.
 
-- [ ] **Step 3: Implement `useWallClockTimer.ts`, `PyqDirectoryClient.tsx`, `PyqDrillClient.tsx`, and `/pyq/` routes**
+- [ ] **Step 3: Implement `useWallClockTimer.ts`, `PyqDirectoryClient.tsx`, `PyqAnalysisTab.tsx`, `PyqDrillClient.tsx`, and `/pyq/` routes**
 
-Ensure `PyqDrillClient` uses `tabular-nums`, `1500ms` debounced local draft autosave (NOT outbox), `beforeunload` warning while `snapshot.status === 'running'`, proportional subpart pacing bar (`5+5`, `3+3+4`, `2+4+4`, `2+8`) without locking textarea editing, and coalesced outbox persistence on `"Save Graded Score"`.
+Ensure `PyqDrillClient` uses `tabular-nums`, `1500ms` debounced local draft autosave (NOT outbox), `beforeunload` warning while `snapshot.status === 'running'`, proportional subpart pacing bar without locking textarea editing, section-wise marks calculation (`sectionScores`), `<QuickSummaryAndTips />`, `<HighlightableBlock />`, `<PriorityPicker />`, and coalesced outbox persistence on `"Save Graded Score"`.
 
 - [ ] **Step 4: Run test to verify it passes**
 
@@ -419,7 +427,7 @@ Expected: PASS.
 
 ```bash
 git add src/hooks/useWallClockTimer.ts src/components/pyq/ src/app/pyq/
-git commit -m "feat(pyq): implement 18-min PYQ 10-mark essay architect and rubric self-grader"
+git commit -m "feat(pyq): implement 18-min PYQ essay architect, section-wise marking, and PYQ papers analysis"
 ```
 
 ---
@@ -433,7 +441,7 @@ git commit -m "feat(pyq): implement 18-min PYQ 10-mark essay architect and rubri
 - Test: `src/components/osce/OsceFlow.test.tsx`
 
 **Interfaces:**
-- Consumes: `useWallClockTimer`, `buildOsceSegment`, `osceRepo`, `timerRepo`, `evaluatePracticalScore`, `AppShell`, `AuditStampBadge`, `DisclaimerFooter`
+- Consumes: `useWallClockTimer`, `buildOsceSegment`, `osceRepo`, `timerRepo`, `annotationsRepo`, `evaluatePracticalScore`, `AppShell`, `AuditStampBadge`, `StudyToolkit`, `DisclaimerFooter`
 - Produces: `/osce/` launcher + `/osce/session/?runId=...` station-by-station runner
 
 - [ ] **Step 1: Write failing tests (`src/components/osce/OsceFlow.test.tsx`)**
@@ -474,7 +482,7 @@ git commit -m "feat(osce): implement timed 4-min psychiatry OSCE simulator and 5
 - Test: `src/components/legal/MedicoLegalClient.test.tsx`
 
 **Interfaces:**
-- Consumes: `legalRepo`, `computeIdeasScore`, `AppShell`, `AuditStampBadge`, `DualCodeBadge`, `DisclaimerFooter`
+- Consumes: `legalRepo`, `annotationsRepo`, `computeIdeasScore`, `AppShell`, `AuditStampBadge`, `DualCodeBadge`, `StudyToolkit`, `DisclaimerFooter`
 - Produces: `/medico-legal/?tab=crosswalk|mhca|ideas|cpg`
 
 - [ ] **Step 1: Write failing tests (`src/components/legal/MedicoLegalClient.test.tsx`)**
@@ -515,13 +523,13 @@ git commit -m "feat(legal): add BNS/BNSS/BSA crosswalk, 6 MHCA flows, IDEAS calc
 - Test: `src/components/ward/WardCardsClient.test.tsx`, `src/components/settings/SettingsClient.test.tsx`
 
 **Interfaces:**
-- Consumes: `wardRepo`, `profileRepo`, `exportUserDataJson`, `importUserDataJson`, `clearAllUserData`, `useTheme`, `useKbReady`, `AppShell`, `AuditStampBadge`, `DisclaimerFooter`
+- Consumes: `wardRepo`, `profileRepo`, `annotationsRepo`, `exportUserDataJson`, `importUserDataJson`, `clearAllUserData`, `useTheme`, `useKbReady`, `AppShell`, `AuditStampBadge`, `StudyToolkit`, `DisclaimerFooter`
 - Produces: `/ward-cards/` and `/settings/`
 
 - [ ] **Step 1: Write failing tests (`WardCardsClient.test.tsx` & `SettingsClient.test.tsx`)**
 
 Test:
-- `WardCardsClient`: category filter (`Psychopharmacology & Emergencies`, `Rating Scales`, `ICD-11 vs. DSM-5-TR`), offline search `"Clozapine"`, bookmark toggle persists numeric `bookmarkedFlag: 1` and filters via `"Bookmarked Only"`, Leitner review advances box on `"Got It"` and resets to Box 1 on `"Again"`.
+- `WardCardsClient`: category filter (`Psychopharmacology & Emergencies`, `Rating Scales`, `ICD-11 vs. DSM-5-TR`), **Priority** & **"My Highlights"** filters, offline search `"Clozapine"`, `<QuickSummaryAndTips />` + `<HighlightableBlock />` + `<PriorityPicker />`, bookmark toggle persists numeric `bookmarkedFlag: 1` and filters via `"Bookmarked Only"`, Leitner review advances box on `"Got It"` and resets to Box 1 on `"Again"`.
 - `SettingsClient`: displays installed KB Pack Version + `"Pending SME Sign-Off"` audit note, triggers JSON export, and shows clear inline validation error when importing malformed JSON.
 
 - [ ] **Step 2: Run tests to verify they fail**
