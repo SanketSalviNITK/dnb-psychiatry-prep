@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import { CapacitorBackHandler } from '@/components/common/CapacitorBackHandler';
 import { KbBootProvider } from '@/components/common/KbBootProvider';
 import { ThemeProvider } from '@/components/common/ThemeProvider';
 import { withBasePath } from '@/lib/base-path';
@@ -54,6 +55,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className="atmospheric-mist min-h-screen bg-[var(--bg)] text-[var(--text)] antialiased">
         <ThemeProvider>
+          <CapacitorBackHandler />
           <KbBootProvider>{children}</KbBootProvider>
         </ThemeProvider>
       </body>

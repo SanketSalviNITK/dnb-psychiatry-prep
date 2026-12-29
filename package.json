@@ -6,10 +6,13 @@
     "dev": "next dev --turbopack",
     "validate:kb": "tsx src/domain/kb/validate-kb.ts",
     "build": "npm run validate:kb && next build --webpack",
+    "cap:sync": "npx cap sync android",
     "test": "vitest run",
     "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@capacitor/app": "^7.1.2",
+    "@capacitor/core": "^7.6.11",
     "@serwist/next": "^9.0.12",
     "idb": "^8.0.0",
     "lucide-react": "^0.469.0",
@@ -19,6 +22,8 @@
     "zod": "^3.24.0"
   },
   "devDependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
     "@playwright/test": "^1.49.0",
     "@tailwindcss/postcss": "^4.0.0",
     "@testing-library/jest-dom": "^6.6.3",

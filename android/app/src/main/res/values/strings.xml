@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DNB Psychiatry</string>
+    <string name="title_activity_main">DNB Psychiatry</string>
+    <string name="package_name">in.dnbpsychiatry.prep</string>
+    <string name="custom_url_scheme">in.dnbpsychiatry.prep</string>
+</resources>
