@@ -13,6 +13,10 @@ declare const self: ServiceWorkerGlobalScope;
 
 const serwist = new Serwist({
   precacheEntries: self.__SW_MANIFEST,
+  precacheOptions: {
+    cleanupOutdatedCaches: true,
+    ignoreURLParametersMatching: [/^id$/, /^runId$/, /^tab$/, /^utm_/, /^fbclid$/],
+  },
   skipWaiting: true,
   clientsClaim: true,
   navigationPreload: false,

@@ -11,40 +11,91 @@ function normalizeBasePath(raw: string | undefined): string {
   return trimmed.startsWith('/') ? trimmed : `/${trimmed}`;
 }
 
-function collectPublicPrecacheEntries(basePath: string) {
-  const publicDir = path.resolve(process.cwd(), 'public');
-  if (!fs.existsSync(publicDir)) return [];
+const APP_STATIC_ROUTES = [
+  '/',
+  '/onboarding/',
+  '/pyq/',
+  '/pyq/drill/',
+  '/osce/',
+  '/osce/session/',
+  '/medico-legal/',
+  '/ward-cards/',
+  '/settings/',
+  '/manifest.webmanifest',
+];
 
-  const entries: Array<{ url: string; revision: string }> = [];
+function computeSourceRevision(): string {
+  const hash = crypto.createHash('md5');
   const walk = (dir: string) => {
-    for (const dirent of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (!fs.existsSync(dir)) return;
+    const entries = fs
+      .readdirSync(dir, { withFileTypes: true })
+      .sort((a, b) => a.name.localeCompare(b.name));
+    for (const dirent of entries) {
       if (dirent.name.startsWith('.')) continue;
       const fullPath = path.join(dir, dirent.name);
       if (dirent.isDirectory()) {
         walk(fullPath);
         continue;
       }
-      const relPosix = path.relative(publicDir, fullPath).replace(/\\/g, '/');
-      if (
-        relPosix === 'sw.js' ||
-        relPosix === 'sw.js.map' ||
-        /^swe-worker-.*\.js(\.map)?$/.test(relPosix) ||
-        /^workbox-.*\.js(\.map)?$/.test(relPosix)
-      ) {
+      if (dirent.name.endsWith('.test.ts') || dirent.name.endsWith('.test.tsx')) {
         continue;
       }
-      const revision = crypto
-        .createHash('md5')
-        .update(fs.readFileSync(fullPath))
-        .digest('hex');
-      entries.push({
-        url: path.posix.join(basePath || '/', relPosix),
-        revision,
-      });
+      hash.update(path.relative(process.cwd(), fullPath).replace(/\\/g, '/'));
+      hash.update(fs.readFileSync(fullPath));
     }
   };
 
-  walk(publicDir);
+  walk(path.resolve(process.cwd(), 'src'));
+  return hash.digest('hex');
+}
+
+function collectPrecacheEntries(basePath: string) {
+  const publicDir = path.resolve(process.cwd(), 'public');
+  const entries: Array<{ url: string; revision: string }> = [];
+
+  if (fs.existsSync(publicDir)) {
+    const walk = (dir: string) => {
+      for (const dirent of fs.readdirSync(dir, { withFileTypes: true })) {
+        if (dirent.name.startsWith('.')) continue;
+        const fullPath = path.join(dir, dirent.name);
+        if (dirent.isDirectory()) {
+          walk(fullPath);
+          continue;
+        }
+        const relPosix = path.relative(publicDir, fullPath).replace(/\\/g, '/');
+        if (
+          relPosix === 'sw.js' ||
+          relPosix === 'sw.js.map' ||
+          /^swe-worker-.*\.js(\.map)?$/.test(relPosix) ||
+          /^workbox-.*\.js(\.map)?$/.test(relPosix)
+        ) {
+          continue;
+        }
+        const revision = crypto
+          .createHash('md5')
+          .update(fs.readFileSync(fullPath))
+          .digest('hex');
+        entries.push({
+          url: path.posix.join(basePath || '/', relPosix),
+          revision,
+        });
+      }
+    };
+
+    walk(publicDir);
+  }
+
+  // Precache all static exported HTML shells and manifest so cold offline navigation works
+  // even for routes the resident has not visited online yet.
+  const sourceRevision = computeSourceRevision();
+  for (const route of APP_STATIC_ROUTES) {
+    entries.push({
+      url: path.posix.join(basePath || '/', route),
+      revision: sourceRevision,
+    });
+  }
+
   return entries.sort((a, b) => a.url.localeCompare(b.url));
 }
 
@@ -59,8 +110,9 @@ const withSerwist = withSerwistInit({
   scope: `${basePath}/`,
   reloadOnOnline: false,
   disable: isDev,
-  // Build public precache entries explicitly so Windows path separators never leak into sw.js URLs.
-  additionalPrecacheEntries: isDev ? [] : collectPublicPrecacheEntries(basePath),
+  // Build public + static-route precache entries explicitly so Windows path separators never leak
+  // into sw.js URLs and every static shell is available immediately in airplane mode.
+  additionalPrecacheEntries: isDev ? [] : collectPrecacheEntries(basePath),
 });
 
 const nextConfig: NextConfig = {
