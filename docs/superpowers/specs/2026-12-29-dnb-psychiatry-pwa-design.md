@@ -1,7 +1,7 @@
 # DNB Psychiatry Prep PWA — V1 Design Specification
 
 **Date:** 2026-12-29  
-**Status:** Ready for User Approval (Builder Check Completed)  
+**Status:** Approved (Quiet Eucalyptus Theme Locked)  
 **Source Research:** [2026-12-29-dnb-psychiatry-feature-research.md](file:///c:/Users/sanke/OneDrive/Documents/Antigravity%20Projects/DNB_Pschiatry_Prep_App/docs/research/2026-12-29-dnb-psychiatry-feature-research.md)  
 **Platform & Engineering Skill:** [developing-dnb-psychiatry-pwa](file:///c:/Users/sanke/OneDrive/Documents/Antigravity%20Projects/DNB_Pschiatry_Prep_App/.agents/skills/developing-dnb-psychiatry-pwa/SKILL.md)  
 **Working App Name (Proposed):** **DNB Psych** *(builder/user can rename prior to branding)*
@@ -113,8 +113,10 @@ All dynamic drill views use **static shell pages + query parameters** wrapped in
 
 ## 5. Core Module Specifications & User Experience
 
-### 5.1 Visual System & Layout Sketch
-- **Palette:** Calm clinical slate background (`#F8FAFC` light / `#0B1120` low-glare night-duty dark), deep clinical teal/emerald primary (`#0F766E` / `#10B981`), warm amber (`#D97706`) for 30-second timer warnings & `INFERRED`/`UNVERIFIED` audit pills, muted crimson (`#DC2626`) for critical safety points (e.g., Clozapine ANC agranulocytosis, Lithium toxicity, unmodified ECT prohibition).
+### 5.1 Visual System & Layout Sketch (Locked: **Quiet Eucalyptus**)
+- **Palette (Quiet Eucalyptus — Daylight Ward & Low-Glare Night-Duty Dark):**
+  - **Daylight Ward:** Warm alabaster canvas (`#F6F8F6`) with subtle `<8%` radial eucalyptus/slate mist wash, pure-crisp card surfaces (`#FFFFFF`, soft surface `#EEF3F0`, sage-tinted border `#DCE5E0`), deep calming **Eucalyptus Sage-Teal** primary (`#1F6B5C`, soft `#E3F2EE`), muted lavender-slate secondary accent (`#4E5D78`, soft `#EBEEF5`), warm ochre (`#9A5B13`, soft `#FEF3DF`) for 30-second timer warnings & provenance caveats, and muted terracotta crimson (`#A93226`, soft `#FDECEB`) reserved strictly for critical clinical safety alerts (Clozapine ANC `<1,500`, Lithium toxicity, unmodified ECT prohibition).
+  - **Night-Duty Dark Mode:** Deep calm **Midnight Pine-Slate** canvas (`#0F171A`), elevated pine cards (`#162226`, soft `#1D2C31`, border `#283B41`), warm off-white text (`#E7EFEA`, muted `#96ADA6`), soft eucalyptus mint primary (`#4DB89E`), soft amber (`#F0B45B`), and soft crimson (`#F28B82`)—zero harsh pure-black OLED smearing or blinding glare during night calls.
 - **Typography:** Clean sans-serif UI (`Inter` / system-ui fallback offline) + monospace `tabular-nums` on every timer (`18:00`, `04:00`) and score readout (`7/10`, `4/5`, `GDS 7`).
 - **Navigation Shell:**
   - **Mobile (`< 768px`):** Sticky compact top bar (App title + Offline/Online pill + Dark mode toggle + Settings gear) + fixed 5-tab bottom navigation bar (`Home`, `PYQ`, `OSCE`, `Legal`, `Ward`), every interactive target `>=44×44px`.
