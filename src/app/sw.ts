@@ -1,7 +1,7 @@
 /// <reference lib="webworker" />
 import { defaultCache } from '@serwist/next/worker';
-import type { PrecacheEntry, SerwistGlobalConfig } from 'serwist';
-import { Serwist } from 'serwist';
+import type { PrecacheEntry, RuntimeCaching, SerwistGlobalConfig } from 'serwist';
+import { NetworkFirst, Serwist } from 'serwist';
 
 declare global {
   interface WorkerGlobalScope extends SerwistGlobalConfig {
@@ -10,6 +10,18 @@ declare global {
 }
 
 declare const self: ServiceWorkerGlobalScope;
+
+const rscFastFallbackCaching: RuntimeCaching[] = [
+  {
+    matcher: ({ request, url: { pathname }, sameOrigin }) =>
+      sameOrigin &&
+      (request.headers.get('RSC') === '1' || pathname.endsWith('.txt')),
+    handler: new NetworkFirst({
+      cacheName: 'pages-rsc-fast',
+      networkTimeoutSeconds: 3,
+    }),
+  },
+];
 
 const serwist = new Serwist({
   precacheEntries: self.__SW_MANIFEST,
@@ -20,7 +32,7 @@ const serwist = new Serwist({
   skipWaiting: true,
   clientsClaim: true,
   navigationPreload: false,
-  runtimeCaching: defaultCache,
+  runtimeCaching: [...rscFastFallbackCaching, ...defaultCache],
 });
 
 serwist.addEventListeners();

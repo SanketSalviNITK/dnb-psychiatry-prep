@@ -42,7 +42,7 @@ jobs:
 
       - name: Build static PWA export for GitHub Pages subpath
         env:
-          NEXT_PUBLIC_BASE_PATH: /dnb-psychiatry-prep
+          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
         run: npm run build
 
       - name: Verify Pages markers and Service Worker
