@@ -9,6 +9,7 @@ import {
   PyqQuestionSchema,
   StatuteCrosswalkSchema,
   UserBackupSnapshotSchema,
+  VideoLessonSchema,
   WardCardSchema,
 } from './schemas';
 
@@ -366,7 +367,7 @@ describe('KB Zod schemas', () => {
 
     expect(
       KbManifestSchema.safeParse({
-        kbVersion: 1,
+        kbVersion: 2,
         publishedAt: '2026-12',
         counts: {
           pyqs: 20,
@@ -375,9 +376,107 @@ describe('KB Zod schemas', () => {
           mhcaFlows: 6,
           ipsCpgs: 6,
           wardCards: 24,
+          videoLessons: 15,
         },
       }).success,
     ).toBe(true);
+  });
+
+  it('validates VideoLessonSchema with 11-char youtubeId and exactly 3 quiz questions', () => {
+    const validVideo = {
+      id: 'vid-mhca-nimhans',
+      packVersion: 2,
+      youtubeId: 'wBtpyKK2GF4',
+      title: 'The Mental Healthcare Act, 2017 (MHCA 2017) of India',
+      channel: 'Prof. Suresh Bada Math (NIMHANS)',
+      category: 'law_forensic' as const,
+      durationHint: 'Full lecture',
+      summary: 'Covers capacity, advance directives, nominated representatives, and admission safeguards.',
+      keyTakeaways: [
+        'Adults can execute an Advance Directive that activates only if capacity is lost.',
+        'Section 95 prohibits unmodified ECT across all age groups.',
+      ],
+      linkedEntityIds: ['pyq-p3-03', 'mhca-sec-89'],
+      quiz: [
+        {
+          id: 'q1',
+          prompt: 'When does a valid Advance Directive under MHCA 2017 take effect?',
+          options: [
+            'Whenever the family disagrees',
+            'Only when the patient lacks capacity',
+            'On the day it is signed',
+            'Only during emergency care',
+          ],
+          correctIndex: 1,
+          explanation: 'While capacity is intact, the patient decides directly.',
+        },
+        {
+          id: 'q2',
+          prompt: 'What is the maximum initial duration of Section 89 supported admission?',
+          options: ['7 days', '14 days', '30 days', '90 days'],
+          correctIndex: 2,
+          explanation: 'Section 89 allows supported admission for up to 30 days.',
+        },
+        {
+          id: 'q3',
+          prompt: 'Which procedure is banned under Section 95 of MHCA 2017?',
+          options: [
+            'Unmodified ECT',
+            'Oral benzodiazepines',
+            'Family counselling',
+            'Modified ECT for adults',
+          ],
+          correctIndex: 0,
+          explanation: 'Unmodified ECT without muscle relaxants and anaesthesia is prohibited.',
+        },
+      ],
+      editorial: validEditorial,
+    };
+
+    expect(VideoLessonSchema.safeParse(validVideo).success).toBe(true);
+    expect(
+      VideoLessonSchema.safeParse({ ...validVideo, youtubeId: 'short' }).success,
+    ).toBe(false);
+    expect(
+      VideoLessonSchema.safeParse({
+        ...validVideo,
+        quiz: validVideo.quiz.slice(0, 2),
+      }).success,
+    ).toBe(false);
+    expect(
+      VideoLessonSchema.safeParse({
+        ...validVideo,
+        quiz: [
+          { ...validVideo.quiz[0], correctIndex: 4 },
+          validVideo.quiz[1],
+          validVideo.quiz[2],
+        ],
+      }).success,
+    ).toBe(false);
+    expect(
+      VideoLessonSchema.safeParse({
+        ...validVideo,
+        linkedEntityIds: ['mhca-sec-89', 'mhca-sec-89'],
+      }).success,
+    ).toBe(false);
+  });
+
+  it('defaults optional videoProgress and customVideos on legacy v1 backups', () => {
+    const legacyParsed = UserBackupSnapshotSchema.safeParse({
+      backupSchemaVersion: 1,
+      exportedAt: '2026-12-29T08:10:00.000Z',
+      profile: null,
+      pyqAttempts: [],
+      osceSessions: [],
+      wardCardStates: [],
+      ideasAssessments: [],
+      studyAnnotations: [],
+    });
+    expect(legacyParsed.success).toBe(true);
+    if (legacyParsed.success) {
+      expect(legacyParsed.data.videoProgress).toEqual([]);
+      expect(legacyParsed.data.customVideos).toEqual([]);
+    }
   });
 
   it('validates UserBackupSnapshotSchema and rejects wrong backupSchemaVersion or boolean flags', () => {

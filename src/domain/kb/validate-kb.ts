@@ -8,6 +8,7 @@ import {
   OsceStationSchema,
   PyqQuestionSchema,
   StatuteCrosswalkSchema,
+  VideoLessonSchema,
   WardCardSchema,
 } from './schemas';
 
@@ -132,6 +133,48 @@ function main(): void {
   }
   const allWard = wardResult.success ? wardResult.data : [];
 
+  const videoResult = z
+    .array(VideoLessonSchema)
+    .safeParse(readJsonFile('videos/videos.json'));
+  if (!videoResult.success) {
+    errors.push(`videos/videos.json: ${JSON.stringify(videoResult.error.issues, null, 2)}`);
+  }
+  const allVideos = videoResult.success ? videoResult.data : [];
+
+  if (allVideos.length !== 15) {
+    errors.push(`videos/videos.json: expected exactly 15 video lessons, found ${allVideos.length}`);
+  }
+
+  const validEntityIds = new Set<string>([
+    ...allPyqs.map((item) => item.id),
+    ...allOsce.map((item) => item.id),
+    ...allStatutes.map((item) => item.id),
+    ...allMhca.map((item) => item.id),
+    ...allCpgs.map((item) => item.id),
+    ...allWard.map((item) => item.id),
+  ]);
+  const seenYoutubeIds = new Set<string>();
+  for (const video of allVideos) {
+    if (video.editorial.confidenceTier === 'VERIFIED_PRIMARY') {
+      errors.push(
+        `videos/videos.json (${video.id}): video lessons must not use confidenceTier "VERIFIED_PRIMARY"`,
+      );
+    }
+    if (seenYoutubeIds.has(video.youtubeId)) {
+      errors.push(
+        `videos/videos.json (${video.id}): duplicate youtubeId "${video.youtubeId}"`,
+      );
+    }
+    seenYoutubeIds.add(video.youtubeId);
+    for (const linkedId of video.linkedEntityIds) {
+      if (!validEntityIds.has(linkedId)) {
+        errors.push(
+          `videos/videos.json (${video.id}): linkedEntityId "${linkedId}" does not exist in KB collections`,
+        );
+      }
+    }
+  }
+
   // Duplicate ID checks (legal kinds share one IndexedDB store `kb_legal_cards`)
   try {
     assertUniqueIds('pyqs', allPyqs);
@@ -141,6 +184,7 @@ function main(): void {
     assertUniqueIds('mhcaFlows', allMhca, legalIds);
     assertUniqueIds('ipsCpgs', allCpgs, legalIds);
     assertUniqueIds('wardCards', allWard);
+    assertUniqueIds('videos', allVideos);
   } catch (err) {
     errors.push(err instanceof Error ? err.message : String(err));
   }
@@ -153,6 +197,7 @@ function main(): void {
     mhcaFlows: allMhca.length,
     ipsCpgs: allCpgs.length,
     wardCards: allWard.length,
+    videoLessons: allVideos.length,
   };
 
   for (const [key, expected] of Object.entries(manifest.counts)) {
@@ -188,7 +233,8 @@ function main(): void {
     actualCounts.statuteCards +
     actualCounts.mhcaFlows +
     actualCounts.ipsCpgs +
-    actualCounts.wardCards;
+    actualCounts.wardCards +
+    actualCounts.videoLessons;
 
   console.log(`KB validation PASSED (kbVersion=${manifest.kbVersion}, publishedAt=${manifest.publishedAt}, total=${total})`);
   console.log(`  PYQs: ${actualCounts.pyqs}`);
@@ -205,6 +251,7 @@ function main(): void {
       .map(([k, v]) => `${k}=${v}`)
       .join(', ')})`,
   );
+  console.log(`  Video Lessons: ${actualCounts.videoLessons}`);
 }
 
 main();

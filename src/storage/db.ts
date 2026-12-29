@@ -13,6 +13,7 @@ import type {
   OsceBucket,
   OsceStation,
   PyqQuestion,
+  VideoLesson,
   WardCard,
 } from '@/domain/kb/schemas';
 import type { ResidencyTrack } from '@/domain/scoring/nbems';
@@ -22,7 +23,7 @@ import type { SyncEnvelope, SyncOutboxItem } from './sync-envelope';
 import { createId } from './uuid';
 
 export const DB_NAME = 'dnb_psych_v1';
-export const DB_VERSION = 1;
+export const DB_VERSION = 2;
 
 export type KbMetaKey =
   | 'installedKbVersion'
@@ -113,6 +114,31 @@ export interface StudyAnnotationRecord extends SyncEnvelope {
   personalTips: string[];
 }
 
+export interface VideoProgressRecord extends SyncEnvelope {
+  videoId: string;
+  /** Numeric 0 | 1 flag (never boolean) for iOS Safari / WebKit IDB index safety */
+  watchedFlag: 0 | 1;
+  watchedAt: string | null;
+  quizAttemptsCount: number;
+  lastQuizAnswers: Record<string, number>;
+  bestScore: number;
+  lastScore: number;
+  totalQuestions: number;
+  /** Numeric 0 | 1 flag (never boolean) for iOS Safari / WebKit IDB index safety */
+  quizPassedFlag: 0 | 1;
+  lastQuizAt: string | null;
+}
+
+export interface CustomVideoRecord extends SyncEnvelope {
+  entityKey: string;
+  youtubeId: string;
+  title: string;
+  /** Numeric 0 | 1 flag (never boolean) for iOS Safari / WebKit IDB index safety */
+  watchedFlag: 0 | 1;
+  watchedAt: string | null;
+  reflectionNote: string | null;
+}
+
 export interface DnbPsychDbSchema extends DBSchema {
   kb_meta: {
     key: KbMetaKey;
@@ -145,6 +171,13 @@ export interface DnbPsychDbSchema extends DBSchema {
     value: WardCard;
     indexes: {
       by_category: WardCard['category'];
+    };
+  };
+  kb_videos: {
+    key: string;
+    value: VideoLesson;
+    indexes: {
+      by_category: VideoLesson['category'];
     };
   };
   user_profile: {
@@ -200,6 +233,23 @@ export interface DnbPsychDbSchema extends DBSchema {
     key: string;
     value: SyncOutboxItem;
     indexes: {
+      by_updated_at: string;
+    };
+  };
+  video_progress: {
+    key: string;
+    value: VideoProgressRecord;
+    indexes: {
+      by_watched_flag: 0 | 1;
+      by_updated_at: string;
+    };
+  };
+  custom_videos: {
+    key: string;
+    value: CustomVideoRecord;
+    indexes: {
+      by_entity_key: string;
+      by_watched_flag: 0 | 1;
       by_updated_at: string;
     };
   };
@@ -267,6 +317,23 @@ function createStores(db: IDBPDatabase<DnbPsychDbSchema>): void {
     const store = db.createObjectStore('sync_outbox', {
       keyPath: 'outboxKey',
     });
+    store.createIndex('by_updated_at', 'updatedAt');
+  }
+  if (!db.objectStoreNames.contains('kb_videos')) {
+    const store = db.createObjectStore('kb_videos', { keyPath: 'id' });
+    store.createIndex('by_category', 'category');
+  }
+  if (!db.objectStoreNames.contains('video_progress')) {
+    const store = db.createObjectStore('video_progress', {
+      keyPath: 'videoId',
+    });
+    store.createIndex('by_watched_flag', 'watchedFlag');
+    store.createIndex('by_updated_at', 'updatedAt');
+  }
+  if (!db.objectStoreNames.contains('custom_videos')) {
+    const store = db.createObjectStore('custom_videos', { keyPath: 'id' });
+    store.createIndex('by_entity_key', 'entityKey');
+    store.createIndex('by_watched_flag', 'watchedFlag');
     store.createIndex('by_updated_at', 'updatedAt');
   }
 }

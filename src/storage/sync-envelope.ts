@@ -8,7 +8,9 @@ export type SyncEntityType =
   | 'osce_session'
   | 'ward_card_state'
   | 'ideas_assessment'
-  | 'study_annotation';
+  | 'study_annotation'
+  | 'video_progress'
+  | 'custom_video';
 
 export interface SyncEnvelope {
   id: string;

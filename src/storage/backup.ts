@@ -16,6 +16,8 @@ export type ImportBackupResult =
         wardCardStates: number;
         ideasAssessments: number;
         studyAnnotations: number;
+        videoProgress: number;
+        customVideos: number;
       };
     }
   | {
@@ -51,6 +53,8 @@ export async function exportUserDataJson(): Promise<string> {
       'ward_card_state',
       'ideas_assessments',
       'study_annotations',
+      'video_progress',
+      'custom_videos',
     ],
     'readonly',
   );
@@ -62,6 +66,8 @@ export async function exportUserDataJson(): Promise<string> {
     wardCardStates,
     ideasAssessments,
     studyAnnotations,
+    videoProgress,
+    customVideos,
   ] = await Promise.all([
     tx.objectStore('user_profile').get(DEFAULT_PROFILE_ID),
     tx.objectStore('pyq_attempts').getAll(),
@@ -69,6 +75,8 @@ export async function exportUserDataJson(): Promise<string> {
     tx.objectStore('ward_card_state').getAll(),
     tx.objectStore('ideas_assessments').getAll(),
     tx.objectStore('study_annotations').getAll(),
+    tx.objectStore('video_progress').getAll(),
+    tx.objectStore('custom_videos').getAll(),
   ]);
   await tx.done;
 
@@ -82,6 +90,8 @@ export async function exportUserDataJson(): Promise<string> {
     wardCardStates,
     ideasAssessments,
     studyAnnotations,
+    videoProgress,
+    customVideos,
   });
 
   await db.put('kb_meta', { key: 'lastBackupAt', value: exportedAt });
@@ -123,6 +133,8 @@ export async function importUserDataJson(
       'ward_card_state',
       'ideas_assessments',
       'study_annotations',
+      'video_progress',
+      'custom_videos',
       'sync_outbox',
     ],
     'readwrite',
@@ -134,6 +146,8 @@ export async function importUserDataJson(
   const wardStore = tx.objectStore('ward_card_state');
   const ideasStore = tx.objectStore('ideas_assessments');
   const annotationsStore = tx.objectStore('study_annotations');
+  const videoProgressStore = tx.objectStore('video_progress');
+  const customVideosStore = tx.objectStore('custom_videos');
   const outboxStore = tx.objectStore('sync_outbox');
 
   if (mode === 'replace') {
@@ -144,6 +158,8 @@ export async function importUserDataJson(
       wardStore.clear(),
       ideasStore.clear(),
       annotationsStore.clear(),
+      videoProgressStore.clear(),
+      customVideosStore.clear(),
       outboxStore.clear(),
     ]);
   }
@@ -263,6 +279,44 @@ export async function importUserDataJson(
     }
   }
 
+  let videoProgressCount = 0;
+  for (const item of snapshot.videoProgress) {
+    const existing =
+      mode === 'merge' ? await videoProgressStore.get(item.videoId) : undefined;
+    if (mode === 'replace' || isIncomingNewerOrEqual(existing, item)) {
+      await videoProgressStore.put(item);
+      await outboxStore.put(
+        createOutboxItem(
+          'video_progress',
+          item.videoId,
+          item.deletedAt ? 'delete' : 'upsert',
+          item,
+          item.updatedAt,
+        ),
+      );
+      videoProgressCount += 1;
+    }
+  }
+
+  let customVideosCount = 0;
+  for (const item of snapshot.customVideos) {
+    const existing =
+      mode === 'merge' ? await customVideosStore.get(item.id) : undefined;
+    if (mode === 'replace' || isIncomingNewerOrEqual(existing, item)) {
+      await customVideosStore.put(item);
+      await outboxStore.put(
+        createOutboxItem(
+          'custom_video',
+          item.id,
+          item.deletedAt ? 'delete' : 'upsert',
+          item,
+          item.updatedAt,
+        ),
+      );
+      customVideosCount += 1;
+    }
+  }
+
   await tx.done;
 
   return {
@@ -274,6 +328,8 @@ export async function importUserDataJson(
       wardCardStates: wardCount,
       ideasAssessments: ideasCount,
       studyAnnotations: annotationsCount,
+      videoProgress: videoProgressCount,
+      customVideos: customVideosCount,
     },
   };
 }
@@ -292,6 +348,8 @@ export async function clearAllUserData(): Promise<void> {
       'ward_card_state',
       'ideas_assessments',
       'study_annotations',
+      'video_progress',
+      'custom_videos',
       'active_timers',
       'sync_outbox',
     ],
@@ -305,6 +363,8 @@ export async function clearAllUserData(): Promise<void> {
     tx.objectStore('ward_card_state').clear(),
     tx.objectStore('ideas_assessments').clear(),
     tx.objectStore('study_annotations').clear(),
+    tx.objectStore('video_progress').clear(),
+    tx.objectStore('custom_videos').clear(),
     tx.objectStore('active_timers').clear(),
     tx.objectStore('sync_outbox').clear(),
   ]);

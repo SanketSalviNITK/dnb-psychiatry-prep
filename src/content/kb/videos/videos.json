@@ -1,0 +1,988 @@
+[
+  {
+    "id": "vid-mhca-nimhans",
+    "packVersion": 2,
+    "youtubeId": "wBtpyKK2GF4",
+    "title": "The Mental Healthcare Act, 2017 (MHCA 2017) of India",
+    "channel": "Prof. Suresh Bada Math (NIMHANS)",
+    "category": "law_forensic",
+    "durationHint": "Full lecture",
+    "summary": "Walks through rights-based mental healthcare in India, focusing on capacity, advance directives, nominated representatives, supported admissions, and prohibited procedures.",
+    "keyTakeaways": [
+      "An adult's Advance Directive stays inactive while capacity is intact and activates only when capacity is lost.",
+      "Supported admission under Section 89 lasts up to 30 days and requires dual assessment plus notice to the Mental Health Review Board.",
+      "Section 95 bans unmodified ECT across all ages; Section 115 presumes severe stress in suicide attempts unless proved otherwise."
+    ],
+    "linkedEntityIds": [
+      "pyq-p3-03",
+      "mhca-sec-05",
+      "mhca-sec-14",
+      "mhca-sec-89",
+      "mhca-sec-90",
+      "mhca-sec-95",
+      "mhca-sec-115",
+      "stat-bns-226-mhca-115"
+    ],
+    "quiz": [
+      {
+        "id": "vid-mhca-nimhans-q1",
+        "prompt": "When does a valid Advance Directive under Section 5 of MHCA 2017 guide treatment?",
+        "options": [
+          "Whenever the family disagrees with the doctor's plan",
+          "Only when the adult lacks capacity to make the treatment decision",
+          "Immediately on registration, even if capacity is intact",
+          "Only after discharge from an inpatient unit"
+        ],
+        "correctIndex": 1,
+        "explanation": "While a patient retains capacity under Section 4, their current informed decision governs care; the Advance Directive activates only when capacity is lost."
+      },
+      {
+        "id": "vid-mhca-nimhans-q2",
+        "prompt": "What is the maximum initial duration of a supported admission under Section 89?",
+        "options": [
+          "7 days",
+          "14 days",
+          "30 days",
+          "90 days"
+        ],
+        "correctIndex": 2,
+        "explanation": "Section 89 allows supported admission for up to 30 days, with mandatory notification to the Mental Health Review Board and option to extend under Section 90 if criteria persist."
+      },
+      {
+        "id": "vid-mhca-nimhans-q3",
+        "prompt": "Which statement correctly matches Section 115 of MHCA 2017 alongside BNS 2023?",
+        "options": [
+          "All suicide attempts are routinely prosecuted under BNS Section 226",
+          "MHCA Section 115 presumes severe stress and directs care rather than prosecution",
+          "Families must file a police report before giving emergency care",
+          "Section 115 applies only to minors under 18 years"
+        ],
+        "correctIndex": 1,
+        "explanation": "MHCA Section 115 presumes severe stress and places a duty of care and rehabilitation on government; BNS Section 226 applies narrowly when the act aims to compel or restrain a public servant."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 · NIMHANS Teaching Lecture (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-bns-forensic",
+    "packVersion": 2,
+    "youtubeId": "h7J6T7svYp4",
+    "title": "The Bharatiya Nyaya Sanhita (BNS) Act, 2023 and Forensic Psychiatry",
+    "channel": "Prof. Suresh Bada Math (NIMHANS)",
+    "category": "law_forensic",
+    "durationHint": "Full lecture",
+    "summary": "Maps India's 2023 criminal law reforms (BNS, BNSS, BSA) to forensic psychiatry duties including criminal responsibility, fitness to stand trial, expert testimony, and witness competency.",
+    "keyTakeaways": [
+      "BNS Section 22 preserves the cognitive McNaughten test from IPC Section 84 at the exact time of the act.",
+      "BNSS Sections 367–369 (old CrPC 328–330) govern present fitness to stand trial, separate from past responsibility.",
+      "BSA Section 39 (old IEA 45) frames psychiatric opinion as advisory; BSA Section 124 removes the archaic word 'lunatic'."
+    ],
+    "linkedEntityIds": [
+      "pyq-p3-04",
+      "stat-bns-22",
+      "stat-bnss-367-369",
+      "stat-bnss-373",
+      "stat-bsa-39",
+      "stat-bsa-124"
+    ],
+    "quiz": [
+      {
+        "id": "vid-bns-forensic-q1",
+        "prompt": "Which new section replaced IPC Section 84 for unsoundness of mind at the time of an offence?",
+        "options": [
+          "BNS Section 22",
+          "BNS Section 226",
+          "BNSS Section 367",
+          "BSA Section 39"
+        ],
+        "correctIndex": 0,
+        "explanation": "BNS 2023 Section 22 carries forward the cognitive test from IPC Section 84: incapacity at the time of the act to know its nature, wrongness, or illegality."
+      },
+      {
+        "id": "vid-bns-forensic-q2",
+        "prompt": "What key question does BNSS Sections 367–369 (legacy CrPC 328–330) ask the psychiatrist to assess?",
+        "options": [
+          "Whether the accused felt guilt two years before the trial",
+          "Whether the accused can currently understand proceedings and make a defence",
+          "Whether the psychiatrist recommends a specific prison sentence",
+          "Whether the accused qualifies for a 40% disability certificate"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fitness to stand trial evaluates present capacity to follow court proceedings and instruct counsel, distinct from mental state at the time of the alleged offence."
+      },
+      {
+        "id": "vid-bns-forensic-q3",
+        "prompt": "Under BSA 2023 Section 124 (legacy IEA 118), when is a person with mental illness competent to testify?",
+        "options": [
+          "Never, once a psychiatric diagnosis is recorded",
+          "Only if supported by two family witnesses",
+          "Whenever able to understand questions and give rational answers",
+          "Only inside a mental health establishment"
+        ],
+        "correctIndex": 2,
+        "explanation": "BSA Section 124 replaces the outdated term 'lunatic' and affirms that diagnosis alone never disqualifies a witness who can comprehend questions and answer rationally."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "BNS/BNSS/BSA 2023 · NIMHANS Teaching Lecture (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-glutamate-scz",
+    "packVersion": 2,
+    "youtubeId": "tSHbTdXr6qo",
+    "title": "Glutamate Hypothesis For Schizophrenia",
+    "channel": "Shrinks In Sneakers",
+    "category": "neurobiology_mse",
+    "durationHint": "Short explainer",
+    "summary": "Explains how reduced NMDA receptor activity on GABA interneurons drives excess downstream glutamate release and links to positive, negative, and cognitive symptoms of schizophrenia.",
+    "keyTakeaways": [
+      "NMDA antagonists like ketamine and PCP mimic positive, negative, and cognitive symptoms in healthy volunteers.",
+      "Reduced NMDA drive on fast-spiking parvalbumin GABA interneurons disinhibits cortical pyramidal neurons.",
+      "Glutamate dysregulation interacts upstream with striatal dopamine excess rather than replacing the dopamine model."
+    ],
+    "linkedEntityIds": [
+      "pyq-p1-01",
+      "ward-diff-scz"
+    ],
+    "quiz": [
+      {
+        "id": "vid-glutamate-scz-q1",
+        "prompt": "Which pharmacological observation strongly supports the NMDA hypofunction hypothesis?",
+        "options": [
+          "SSRIs reliably trigger vivid auditory hallucinations",
+          "Ketamine and PCP can reproduce positive, negative, and cognitive symptoms",
+          "Beta-blockers rapidly reverse chronic thought disorder",
+          "Lithium blocks presynaptic glutamate vesicles directly"
+        ],
+        "correctIndex": 1,
+        "explanation": "NMDA receptor channel blockers such as ketamine and phencyclidine (PCP) induce a fuller spectrum of schizophrenia-like symptoms than pure dopamine stimulants."
+      },
+      {
+        "id": "vid-glutamate-scz-q2",
+        "prompt": "In the classic cortical loop model, NMDA hypofunction mainly affects which interneuron population first?",
+        "options": [
+          "Cholinergic striatal interneurons",
+          "Dopaminergic retinal amacrine cells",
+          "GABAergic (parvalbumin) inhibitory interneurons",
+          "Noradrenergic locus coeruleus cells"
+        ],
+        "correctIndex": 2,
+        "explanation": "Under-firing of inhibitory GABAergic interneurons removes the brake on pyramidal glutamate neurons, producing erratic excitatory firing."
+      },
+      {
+        "id": "vid-glutamate-scz-q3",
+        "prompt": "Which symptom domains does the glutamate model help explain beyond dopamine alone?",
+        "options": [
+          "Only acute dystonia and akathisia",
+          "Only visual illusions during alcohol withdrawal",
+          "Only hyperprolactinaemia and galactorrhoea",
+          "Negative and cognitive symptoms alongside positive symptoms"
+        ],
+        "correctIndex": 3,
+        "explanation": "While striatal D2 excess closely tracks positive symptoms, cortical glutamate/NMDA dysfunction helps account for persistent negative and cognitive deficits."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Shrinks In Sneakers · Neurobiology Primer (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-dopamine-scz",
+    "packVersion": 2,
+    "youtubeId": "JOa7OyHZjNU",
+    "title": "Schizophrenia and Dopamine (Level 2 - Intermediate)",
+    "channel": "Sense of Mind",
+    "category": "neurobiology_mse",
+    "durationHint": "Concept review",
+    "summary": "Breaks down the four classic dopamine pathways and modern associative-striatum evidence so you can draw clean neurocircuit diagrams in Paper I answers.",
+    "keyTakeaways": [
+      "Mesolimbic hyperactivity links to positive symptoms, whereas mesocortical under-activity links to negative and cognitive symptoms.",
+      "Nigrostriatal D2 blockade produces extrapyramidal symptoms; tuberoinfundibular D2 blockade raises prolactin.",
+      "Imaging studies show the largest presynaptic dopamine synthesis excess often sits in the associative striatum."
+    ],
+    "linkedEntityIds": [
+      "pyq-p1-01",
+      "pyq-p2-01"
+    ],
+    "quiz": [
+      {
+        "id": "vid-dopamine-scz-q1",
+        "prompt": "D2 receptor blockade in which pathway leads to raised serum prolactin and galactorrhoea?",
+        "options": [
+          "Tuberoinfundibular pathway",
+          "Mesolimbic pathway",
+          "Mesocortical pathway",
+          "Corticospinal tract"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dopamine normally inhibits pituitary lactotrophs via the tuberoinfundibular pathway; blocking D2 there disinhibits prolactin secretion."
+      },
+      {
+        "id": "vid-dopamine-scz-q2",
+        "prompt": "Which side-effect cluster results from excessive D2 blockade in the nigrostriatal pathway?",
+        "options": [
+          "Dry mouth, constipation, and urinary retention",
+          "Orthostatic hypotension and nasal congestion",
+          "Extrapyramidal symptoms such as dystonia and parkinsonism",
+          "Metabolic weight gain and elevated fasting lipids"
+        ],
+        "correctIndex": 2,
+        "explanation": "The nigrostriatal pathway regulates motor smoothness; blocking D2 receptors there triggers acute dystonia, akathisia, parkinsonism, and tardive risk."
+      },
+      {
+        "id": "vid-dopamine-scz-q3",
+        "prompt": "What does the revised dopamine hypothesis highlight as the main locus of dopamine over-activity?",
+        "options": [
+          "Cerebellar Purkinje fibres",
+          "Presynaptic dopamine synthesis capacity in the striatum",
+          "Complete absence of D1 receptors in the thalamus",
+          "Peripheral adrenal dopamine release"
+        ],
+        "correctIndex": 1,
+        "explanation": "Modern PET findings emphasize elevated presynaptic dopamine synthesis and release capacity, particularly within the associative striatum."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Sense of Mind · Dopamine Pathway Review (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-mse-psychosis",
+    "packVersion": 2,
+    "youtubeId": "wlftjXHdWKo",
+    "title": "Psychosis (Schizophrenia) | Mental State Examination (MSE) OSCE Guide",
+    "channel": "Geeky Medics",
+    "category": "neurobiology_mse",
+    "durationHint": "OSCE walkthrough",
+    "summary": "Demonstrates a calm, structured psychosis interview covering appearance, speech, mood, thought form versus content, perceptions, cognition, risk, and insight.",
+    "keyTakeaways": [
+      "Separate thought form (how ideas connect) from thought content (delusions, passivity, or obsessions).",
+      "Screen perceptions gently by asking about experiences in clear consciousness before naming them hallucinations.",
+      "Always close a psychosis OSCE by checking immediate safety/risk and documenting graded insight."
+    ],
+    "linkedEntityIds": [
+      "pyq-p1-03",
+      "osce-psy-01",
+      "osce-psy-02",
+      "ward-scale-panss"
+    ],
+    "quiz": [
+      {
+        "id": "vid-mse-psychosis-q1",
+        "prompt": "Which finding belongs under formal thought disorder (thought form) rather than thought content?",
+        "options": [
+          "Persecutory belief that neighbours monitor the phone",
+          "Derailment and tangential jumping between ideas",
+          "Idea that a radio broadcaster inserts thoughts",
+          "Guilty belief of causing a natural disaster"
+        ],
+        "correctIndex": 1,
+        "explanation": "Derailment, tangentiality, and incoherence reflect how thoughts are linked (form), whereas delusions and passivity reflect what the person believes (content)."
+      },
+      {
+        "id": "vid-mse-psychosis-q2",
+        "prompt": "How is a true hallucination clinically distinguished from an illusion during an MSE?",
+        "options": [
+          "It occurs in the absence of any external sensory stimulus",
+          "It happens only when the person is falling asleep",
+          "It is always a visual image of a familiar face",
+          "It disappears completely when the patient closes their eyes"
+        ],
+        "correctIndex": 0,
+        "explanation": "A hallucination is a perception experienced without an external stimulus; an illusion is a misperception of an actual external stimulus."
+      },
+      {
+        "id": "vid-mse-psychosis-q3",
+        "prompt": "Which element belongs at the end of a safe, complete psychosis MSE station?",
+        "options": [
+          "Ordering a routine MRI for every visitor",
+          "Debating the patient until they drop the delusion",
+          "Assessing risk to self/others and degree of insight",
+          "Skipping mood assessment when voices are present"
+        ],
+        "correctIndex": 2,
+        "explanation": "Confronting fixed delusions damages rapport; a safe OSCE closes with targeted risk assessment (command hallucinations, self-harm, harm to others) and insight grading."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Geeky Medics · Clinical MSE Guide (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-antipsychotics",
+    "packVersion": 2,
+    "youtubeId": "3J1swiS7uJo",
+    "title": "Antipsychotics Mnemonics (Memorable Psychopharmacology)",
+    "channel": "Memorable Psychiatry and Neurology",
+    "category": "psychopharm_disorders",
+    "durationHint": "Visual review",
+    "summary": "Uses memorable visual hooks to compare first- and second-generation antipsychotics, receptor side-effect profiles, metabolic risk, QTc vigilance, and clozapine monitoring.",
+    "keyTakeaways": [
+      "First-generation high-potency drugs carry greater EPS risk; low-potency drugs drive more sedation, anticholinergic, and orthostatic effects.",
+      "Olanzapine and clozapine carry the highest metabolic burden, so track BMI, glucose, and lipids proactively.",
+      "Clozapine requires structured ANC monitoring, early myocarditis vigilance, bowel-motility prevention, and re-titration after >48 hours missed."
+    ],
+    "linkedEntityIds": [
+      "pyq-p2-01",
+      "cpg-ips-scz-2025",
+      "ward-clozapine",
+      "ward-ap-qtc-metabolic"
+    ],
+    "quiz": [
+      {
+        "id": "vid-antipsychotics-q1",
+        "prompt": "Which pair of antipsychotics carries the highest risk of weight gain and metabolic syndrome?",
+        "options": [
+          "Aripiprazole and haloperidol",
+          "Lurasidone and ziprasidone",
+          "Clozapine and olanzapine",
+          "Trifluoperazine and fluphenazine"
+        ],
+        "correctIndex": 2,
+        "explanation": "Clozapine and olanzapine show the strongest histamine H1 and 5-HT2C antagonism associated with marked weight gain, dyslipidaemia, and insulin resistance."
+      },
+      {
+        "id": "vid-antipsychotics-q2",
+        "prompt": "What action is required if a patient on stable clozapine misses doses for more than 48 hours?",
+        "options": [
+          "Restart immediately at the full previous daily dose",
+          "Restart at a low dose (e.g. 12.5 mg) and re-titrate safely",
+          "Give a double dose that evening to restore serum levels",
+          "Switch permanently to depot haloperidol without review"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tolerance to orthostatic hypotension, sedation, and tachycardia fades quickly; missing >48 hours requires restarting from 12.5 mg and re-titrating."
+      },
+      {
+        "id": "vid-antipsychotics-q3",
+        "prompt": "What is the standard clozapine CBC/ANC schedule during the first year and beyond?",
+        "options": [
+          "Monthly from day one, then once every two years",
+          "Weekly for 18 weeks, fortnightly for 34 weeks, then monthly",
+          "Only when the patient develops a sore throat",
+          "Daily for 6 weeks, then stop checking altogether"
+        ],
+        "correctIndex": 1,
+        "explanation": "18 weekly checks plus 34 fortnightly checks span the first 52 weeks, followed by monthly surveillance thereafter."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Memorable Psychiatry & Neurology · IPS 2025 CPG Synthesis (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-bipolar-mania",
+    "packVersion": 2,
+    "youtubeId": "y0wrW-9_cH4",
+    "title": "Mania & Bipolar Disorder Mnemonics",
+    "channel": "Memorable Psychiatry and Neurology",
+    "category": "psychopharm_disorders",
+    "durationHint": "Visual review",
+    "summary": "Covers hallmark manic features, bipolar I versus II differentiation, lithium trough monitoring and toxicity cues, and valproate safety warnings.",
+    "keyTakeaways": [
+      "Lithium levels are drawn as a 12-hour trough; check eGFR, TSH, calcium, and levels every 3–6 months.",
+      "Coarse tremor, ataxia, slurred speech, and confusion point to lithium toxicity — check for NSAIDs, thiazides, ACEi/ARBs, or dehydration.",
+      "Avoid valproate routinely in females of childbearing potential due to high teratogenic and neurodevelopmental risk."
+    ],
+    "linkedEntityIds": [
+      "pyq-p2-02",
+      "cpg-ips-bpad-2025",
+      "ward-lithium",
+      "ward-valproate",
+      "ward-scale-ymrs",
+      "ward-diff-bpad"
+    ],
+    "quiz": [
+      {
+        "id": "vid-bipolar-mania-q1",
+        "prompt": "When should blood be drawn to measure a reliable steady-state serum lithium level?",
+        "options": [
+          "1 hour after the morning dose",
+          "12 hours after the last evening dose",
+          "Immediately before any meal at random",
+          "24 hours after skipping two consecutive doses"
+        ],
+        "correctIndex": 1,
+        "explanation": "A 12-hour trough level (usually ~5 days after a dose change) accurately reflects steady-state lithium concentration."
+      },
+      {
+        "id": "vid-bipolar-mania-q2",
+        "prompt": "Which commonly prescribed painkiller can abruptly raise serum lithium into the toxic range?",
+        "options": [
+          "Paracetamol (acetaminophen)",
+          "Low-dose topical emollients",
+          "NSAIDs such as ibuprofen or diclofenac",
+          "Oral vitamin D3 supplements"
+        ],
+        "correctIndex": 2,
+        "explanation": "NSAIDs (as well as thiazide diuretics and ACE inhibitors/ARBs) reduce renal lithium clearance and precipitate toxicity."
+      },
+      {
+        "id": "vid-bipolar-mania-q3",
+        "prompt": "Which mood stabilizer is best avoided routinely in women of childbearing potential when alternatives exist?",
+        "options": [
+          "Valproate",
+          "Quetiapine",
+          "Short-term lorazepam",
+          "Low-dose hydroxyzine"
+        ],
+        "correctIndex": 0,
+        "explanation": "Valproate carries the highest risk of neural-tube/major congenital anomalies and long-term neurodevelopmental delay after fetal exposure."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Memorable Psychiatry & Neurology · IPS 2025 Bipolar CPG Synthesis (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-depression",
+    "packVersion": 2,
+    "youtubeId": "WmkjXkPNANo",
+    "title": "Depression & Dysthymia Mnemonics",
+    "channel": "Memorable Psychiatry and Neurology",
+    "category": "psychopharm_disorders",
+    "durationHint": "Visual review",
+    "summary": "Clarifies core diagnostic differences between major depressive episode and persistent depressive disorder (dysthymia), bipolar screening, and stepped treatment basics.",
+    "keyTakeaways": [
+      "Always screen every depressed patient for lifetime mania/hypomania, active suicide risk, and medical mimics such as hypothyroidism.",
+      "Persistent depressive disorder (dysthymia) requires depressed mood most days for at least 2 years in adults (1 year in youth).",
+      "For a first episode of MDD that reaches remission, continue antidepressants for roughly 6–9 months to reduce early relapse."
+    ],
+    "linkedEntityIds": [
+      "pyq-p2-05",
+      "cpg-ips-mdd-2025",
+      "ward-scale-hamd",
+      "ward-diff-mdd"
+    ],
+    "quiz": [
+      {
+        "id": "vid-depression-q1",
+        "prompt": "What minimum duration of depressed mood defines persistent depressive disorder (dysthymia) in adults?",
+        "options": [
+          "2 weeks",
+          "3 months",
+          "1 year",
+          "2 years"
+        ],
+        "correctIndex": 3,
+        "explanation": "Adult persistent depressive disorder requires chronic depressed mood for most of the day, more days than not, for at least 2 years (1 year in children and adolescents)."
+      },
+      {
+        "id": "vid-depression-q2",
+        "prompt": "Before prescribing antidepressant monotherapy for depression, which crucial history must be ruled out?",
+        "options": [
+          "Prior episodes of mania or hypomania",
+          "Childhood seasonal allergies",
+          "History of migraine aura only",
+          "Prior mild tension headaches"
+        ],
+        "correctIndex": 0,
+        "explanation": "Unopposed antidepressants in unrecognized bipolar disorder can trigger manic switch, mixed features, or rapid cycling."
+      },
+      {
+        "id": "vid-depression-q3",
+        "prompt": "How long should antidepressant treatment typically continue after remission of a first depressive episode?",
+        "options": [
+          "Stop on the exact day mood improves",
+          "About 6–9 months post-remission",
+          "Exactly 14 days total",
+          "Stop after the first week of side effects"
+        ],
+        "correctIndex": 1,
+        "explanation": "Continuation therapy for roughly 6–9 months after remission consolidates recovery and reduces relapse risk; recurrent or severe illness warrants longer maintenance."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Memorable Psychiatry & Neurology · IPS 2025 MDD CPG Synthesis (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-ocd-erp",
+    "packVersion": 2,
+    "youtubeId": "CHi0p3Kd_9w",
+    "title": "How to Start ERP Therapy for OCD",
+    "channel": "Your Anxiety Toolkit",
+    "category": "therapy_ect",
+    "durationHint": "Therapy overview",
+    "summary": "Introduces Exposure and Response Prevention (ERP) in clear, practical steps so residents can explain the fear hierarchy and response-prevention rationale in viva and clinic.",
+    "keyTakeaways": [
+      "Compulsions and reassurance-seeking give short-term relief but strengthen the obsession-anxiety loop long term.",
+      "ERP builds a collaborative fear hierarchy starting with manageable triggers while dropping safety behaviours and rituals.",
+      "Combine structured ERP with adequate-dose, 8–12 week SSRI trials for moderate-to-severe OCD; measure change with Y-BOCS."
+    ],
+    "linkedEntityIds": [
+      "pyq-p2-03",
+      "cpg-ips-ocd-2025",
+      "ward-scale-ybocs",
+      "ward-diff-ocd"
+    ],
+    "quiz": [
+      {
+        "id": "vid-ocd-erp-q1",
+        "prompt": "In Exposure and Response Prevention (ERP), what does 'response prevention' specifically target?",
+        "options": [
+          "Blocking the autonomic heart-rate rise with medication",
+          "Resisting compulsions, rituals, or reassurance-seeking after a trigger",
+          "Avoiding all situations that spark intrusive thoughts",
+          "Repeating the same reassurance phrase until anxiety vanishes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Exposing a patient to a trigger while preventing the usual neutralizing compulsion lets anxiety settle naturally and teaches the brain that the feared catastrophe does not require rituals."
+      },
+      {
+        "id": "vid-ocd-erp-q2",
+        "prompt": "How is a typical ERP exposure hierarchy organized at the start of therapy?",
+        "options": [
+          "Starting straight with the most terrifying trigger by surprise",
+          "Focusing only on childhood dreams before any exposure",
+          "Listing triggers from mild to hard and working upward collaboratively",
+          "Allowing full rituals after every single exposure exercise"
+        ],
+        "correctIndex": 2,
+        "explanation": "Building a graded, collaborative hierarchy helps patients tolerate moderate anxiety step by step without flooding or abandoning treatment."
+      },
+      {
+        "id": "vid-ocd-erp-q3",
+        "prompt": "Which rating scale is the gold standard for tracking OCD symptom severity and ERP/SSRI progress?",
+        "options": [
+          "CIWA-Ar",
+          "Y-BOCS",
+          "YMRS",
+          "MMSE"
+        ],
+        "correctIndex": 1,
+        "explanation": "The Yale-Brown Obsessive Compulsive Scale (Y-BOCS) scores obsession and compulsion severity separately on a 0–40 scale."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Your Anxiety Toolkit · ERP Overview (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-alcohol-strong",
+    "packVersion": 2,
+    "youtubeId": "gEVPSNcNR0Q",
+    "title": "Alcohol Withdrawal — Clinical Assessment & Management",
+    "channel": "Strong Medicine",
+    "category": "emergencies",
+    "durationHint": "Clinical review",
+    "summary": "Covers the timeline of alcohol withdrawal from tremor to seizures and delirium tremens, CIWA-Ar symptom-triggered benzodiazepines, and mandatory thiamine safety.",
+    "keyTakeaways": [
+      "Give parenteral thiamine before intravenous dextrose to prevent precipitating acute Wernicke encephalopathy.",
+      "Track severity with CIWA-Ar and tailor benzodiazepines (preferring lorazepam or oxazepam in severe liver disease).",
+      "Delirium tremens typically peaks 48–72 hours after the last drink and combines delirium with marked autonomic hyperactivity."
+    ],
+    "linkedEntityIds": [
+      "pyq-p2-04",
+      "ward-alcohol-dt",
+      "ward-scale-ciwa"
+    ],
+    "quiz": [
+      {
+        "id": "vid-alcohol-strong-q1",
+        "prompt": "What must be administered before IV glucose in a malnourished patient with alcohol withdrawal?",
+        "options": [
+          "IV dextrose alone first, then vitamins the next day",
+          "High-dose parenteral thiamine",
+          "Oral haloperidol",
+          "IV loop diuretic"
+        ],
+        "correctIndex": 1,
+        "explanation": "Glucose metabolism consumes remaining thiamine stores and can rapidly precipitate Wernicke encephalopathy if thiamine is not given first."
+      },
+      {
+        "id": "vid-alcohol-strong-q2",
+        "prompt": "Which benzodiazepine is generally safer in alcohol withdrawal when the patient has severe liver cirrhosis?",
+        "options": [
+          "Lorazepam (or oxazepam)",
+          "Long-acting diazepam in escalating repeats",
+          "Chlordiazepoxide in fixed high doses",
+          "Phenobarbital alone as first-line outpatient care"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lorazepam and oxazepam undergo direct glucuronidation without active long-lived metabolites, lowering accumulation risk in hepatic failure."
+      },
+      {
+        "id": "vid-alcohol-strong-q3",
+        "prompt": "When does delirium tremens (DT) most commonly emerge after the last alcoholic drink?",
+        "options": [
+          "Within the first 2 hours",
+          "Only after 14 days of abstinence",
+          "Between 48 and 72 hours",
+          "Only if blood alcohol stays above 200 mg/dL"
+        ],
+        "correctIndex": 2,
+        "explanation": "Early tremor appears within 6–24 hours, seizures peak around 12–48 hours, and DT classically develops 48–72 hours post-cessation."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Strong Medicine · Alcohol Withdrawal Review (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-alcohol-osmosis",
+    "packVersion": 2,
+    "youtubeId": "OnhMqSywhAM",
+    "title": "Alcohol Withdrawal: Clinical Sciences",
+    "channel": "Osmosis from Elsevier",
+    "category": "emergencies",
+    "durationHint": "Quick visual guide",
+    "summary": "Summarizes the GABA-downregulation and NMDA-upregulation mechanism behind alcohol withdrawal symptoms, distinguishing alcoholic hallucinosis from delirium tremens.",
+    "keyTakeaways": [
+      "Chronic alcohol enhances inhibitory GABA and suppresses excitatory NMDA; sudden cessation causes hyper-excitability.",
+      "Alcoholic hallucinosis occurs in clear consciousness with stable vitals, unlike fluctuating confusion in delirium tremens.",
+      "Screen electrolytes (magnesium, potassium, phosphate) alongside blood glucose and liver function in moderate-to-severe withdrawal."
+    ],
+    "linkedEntityIds": [
+      "pyq-p2-04",
+      "ward-alcohol-dt"
+    ],
+    "quiz": [
+      {
+        "id": "vid-alcohol-osmosis-q1",
+        "prompt": "Which neurotransmitter shift drives autonomic storm and seizures during sudden alcohol cessation?",
+        "options": [
+          "Excess GABA inhibition with low glutamate tone",
+          "Unopposed NMDA/glutamate excitation with reduced GABA braking",
+          "Pure blockade of histamine H1 receptors",
+          "Sudden drop in serum prolactin"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chronic alcohol suppresses glutamate/NMDA and downregulates GABA-A sensitivity; abrupt stopping leaves the brain hyper-excitable."
+      },
+      {
+        "id": "vid-alcohol-osmosis-q2",
+        "prompt": "How do you clinically separate alcoholic hallucinosis from delirium tremens (DT)?",
+        "options": [
+          "Hallucinosis presents with relatively clear consciousness and milder vitals",
+          "DT never includes visual or tactile hallucinations",
+          "Hallucinosis always starts after day 10 of abstinence",
+          "DT responds completely to low-dose SSRIs"
+        ],
+        "correctIndex": 0,
+        "explanation": "In alcoholic hallucinosis (typically 12–48h), orientation is largely preserved; DT brings fluctuating delirium, disorientation, fever, tachycardia, and marked autonomic instability."
+      },
+      {
+        "id": "vid-alcohol-osmosis-q3",
+        "prompt": "Why are benzodiazepines the cornerstone medicine for alcohol withdrawal?",
+        "options": [
+          "They block opioid receptors directly",
+          "They enhance GABA-A signalling to replace lost inhibitory tone",
+          "They bind circulating ethanol in the stomach",
+          "They lower blood glucose rapidly"
+        ],
+        "correctIndex": 1,
+        "explanation": "Benzodiazepines act as cross-tolerant GABA-A agonists, dampening withdrawal agitation, preventing seizures, and lowering progression to DT."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Osmosis from Elsevier · Withdrawal Pathophysiology (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-catatonia-nms-ss",
+    "packVersion": 2,
+    "youtubeId": "lzvwsilHbLE",
+    "title": "Catatonia, NMS & Serotonin Syndrome Clinical Review",
+    "channel": "James Amos, MD",
+    "category": "emergencies",
+    "durationHint": "Clinical review",
+    "summary": "Compares three high-stakes hospital psychiatry emergencies — malignant catatonia, neuroleptic malignant syndrome, and serotonin syndrome — plus clues to suspect anti-NMDAR encephalitis.",
+    "keyTakeaways": [
+      "Start the Bush-Francis Catatonia Rating Scale and lorazepam challenge promptly when mutism, stupor, or waxy flexibility appears.",
+      "Stop dopamine blockers immediately in suspected NMS; look for lead-pipe rigidity, fever, autonomic instability, and markedly elevated CK.",
+      "New-onset psychosis plus catatonia, dyskinesias, seizures, or autonomic swings in a young adult should raise concern for anti-NMDAR encephalitis."
+    ],
+    "linkedEntityIds": [
+      "ward-catatonia",
+      "ward-nms",
+      "ward-serotonin-vs-nms",
+      "pyq-p4-01"
+    ],
+    "quiz": [
+      {
+        "id": "vid-catatonia-nms-ss-q1",
+        "prompt": "What is the standard first-line diagnostic and treatment challenge for acute catatonia?",
+        "options": [
+          "High-dose intramuscular haloperidol",
+          "Lorazepam challenge (typically 1–2 mg IV/IM/PO)",
+          "Oral fluoxetine loading dose",
+          "Immediate anticholinergic infusion alone"
+        ],
+        "correctIndex": 1,
+        "explanation": "A lorazepam challenge often produces marked relief within minutes to hours; first-generation antipsychotics risk worsening catatonia into malignant catatonia or NMS."
+      },
+      {
+        "id": "vid-catatonia-nms-ss-q2",
+        "prompt": "Which bedside finding strongly points toward NMS rather than simple drug-induced tremor?",
+        "options": [
+          "Lead-pipe rigidity with fever, autonomic instability, and raised CK",
+          "Isolated dry mouth with normal temperature",
+          "Mild fine postural tremor in calm euthymia",
+          "Slowly evolving weight gain over 6 months"
+        ],
+        "correctIndex": 0,
+        "explanation": "Classic NMS combines dopamine-blocker exposure with severe 'lead-pipe' rigidity, hyperthermia, altered consciousness, autonomic lability, and high serum CK."
+      },
+      {
+        "id": "vid-catatonia-nms-ss-q3",
+        "prompt": "Which red-flag cluster should prompt workup for anti-NMDAR autoimmune encephalitis in a young patient?",
+        "options": [
+          "Slow memory loss over 8 years with normal vitals",
+          "Pure specific phobia of heights since childhood",
+          "Subacute psychosis with seizures, catatonia, movement disorder, and autonomic swings",
+          "Mild anticipatory exam anxiety resolving after sleep"
+        ],
+        "correctIndex": 2,
+        "explanation": "Rapidly evolving psychiatric symptoms accompanied by seizures, orofacial dyskinesias, catatonia, speech decline, or autonomic instability warrant CSF anti-NMDAR testing and tumour screening."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "James Amos, MD · Psychiatry Emergency Review (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-ss-vs-nms",
+    "packVersion": 2,
+    "youtubeId": "qdWPkutb9oE",
+    "title": "Serotonin Syndrome vs Neuroleptic Malignant Syndrome (NMS)",
+    "channel": "WBM Emergency & Critical Care",
+    "category": "emergencies",
+    "durationHint": "Comparison review",
+    "summary": "Contrasts onset speed, neuromuscular exam clues, bowel sounds, and first-line antidotes separating serotonin syndrome from neuroleptic malignant syndrome.",
+    "keyTakeaways": [
+      "Serotonin syndrome starts rapidly (hours) and shows clonus, hyperreflexia, mydriasis, and hyperactive bowel sounds.",
+      "NMS evolves more slowly (days to 2 weeks) with bradyreflexia, lead-pipe rigidity, and normal or sluggish bowel sounds.",
+      "Both require stopping the offending drug and giving supportive care/benzodiazepines; cyproheptadine targets moderate-severe SS, while bromocriptine/dantrolene help severe NMS."
+    ],
+    "linkedEntityIds": [
+      "ward-nms",
+      "ward-serotonin-vs-nms"
+    ],
+    "quiz": [
+      {
+        "id": "vid-ss-vs-nms-q1",
+        "prompt": "Which bedside neuromuscular sign strongly favours serotonin syndrome over NMS?",
+        "options": [
+          "Inducible or ocular clonus with hyperreflexia",
+          "Markedly reduced reflexes and lead-pipe rigidity",
+          "Unilateral facial droop",
+          "Isolated cogwheel wrist tremor with normal vitals"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hyperreflexia and spontaneous/inducible/ocular clonus (Hunter criteria) are classic hallmarks of serotonin toxicity."
+      },
+      {
+        "id": "vid-ss-vs-nms-q2",
+        "prompt": "How does symptom onset typically differ between serotonin syndrome and NMS?",
+        "options": [
+          "Both always appear after 6 months of unchanged dosing",
+          "SS usually starts within hours; NMS evolves over days to weeks",
+          "NMS starts within 15 minutes; SS takes 1 month",
+          "Neither follows dose changes or drug combinations"
+        ],
+        "correctIndex": 1,
+        "explanation": "Serotonin toxicity typically strikes within 24 hours of a serotonergic start or interaction, whereas NMS builds more gradually over 1–3 days (up to 2 weeks)."
+      },
+      {
+        "id": "vid-ss-vs-nms-q3",
+        "prompt": "After stopping the offending agent and giving supportive care + benzodiazepines, which targeted adjunct is used in serotonin syndrome?",
+        "options": [
+          "Dantrolene monotherapy",
+          "Chlorpromazine loading",
+          "Cyproheptadine (5-HT2A antagonist)",
+          "Flumazenil reversal"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cyproheptadine blocks 5-HT2A receptors and is considered when agitation or hyperthermia in serotonin syndrome persists despite cooling and benzodiazepines."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "WBM Emergency & Critical Care · Hunter/NMS Comparison (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-cbt-beck",
+    "packVersion": 2,
+    "youtubeId": "07JqktJGyyA",
+    "title": "The Blueprint of Cognitive Behavior Therapy",
+    "channel": "Beck Institute for Cognitive Behavior Therapy",
+    "category": "therapy_ect",
+    "durationHint": "Therapy overview",
+    "summary": "Explains Aaron Beck's cognitive model linking situations, automatic thoughts, intermediate rules, core beliefs, emotions, and actions, along with collaborative session structure.",
+    "keyTakeaways": [
+      "Emotions and behaviours are shaped by the meaning a person gives to events, not the event alone.",
+      "Core beliefs (about self, world, and future) sit beneath everyday automatic thoughts and cognitive distortions.",
+      "CBT stays collaborative, time-structured, and skills-focused using Socratic questioning, thought records, and behavioural experiments."
+    ],
+    "linkedEntityIds": [
+      "pyq-p4-02",
+      "pyq-p4-05"
+    ],
+    "quiz": [
+      {
+        "id": "vid-cbt-beck-q1",
+        "prompt": "What are the three parts of Beck's negative cognitive triad in depression?",
+        "options": [
+          "Past trauma, sleep loss, and appetite drop",
+          "Negative views of the self, the world, and the future",
+          "Delusions, hallucinations, and thought broadcasting",
+          "Avoidance, checking rituals, and reassurance seeking"
+        ],
+        "correctIndex": 1,
+        "explanation": "Beck's cognitive triad describes negative automatic beliefs about oneself ('worthless'), current experiences/world ('unfair'), and the future ('hopeless')."
+      },
+      {
+        "id": "vid-cbt-beck-q2",
+        "prompt": "In the CBT hierarchy, which level sits deepest and is most global and enduring?",
+        "options": [
+          "Situation-specific automatic thoughts",
+          "Between-session action plans",
+          "Core beliefs (schemas)",
+          "Single daily mood ratings"
+        ],
+        "correctIndex": 2,
+        "explanation": "Core beliefs/schemas are enduring, broad assumptions that shape intermediate rules ('if-then') and trigger moment-to-moment automatic thoughts."
+      },
+      {
+        "id": "vid-cbt-beck-q3",
+        "prompt": "Which statement best captures the style of a standard CBT session?",
+        "options": [
+          "Unstructured free association with silent therapist interpretation",
+          "Collaborative agenda-setting, Socratic questioning, and practical action plans",
+          "Telling the patient their thoughts are wrong without evidence testing",
+          "Eliminating all emotional distress before addressing behaviour"
+        ],
+        "correctIndex": 1,
+        "explanation": "CBT relies on collaborative empiricism: setting a clear agenda, exploring evidence with Socratic questions, and testing new responses between sessions."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Beck Institute · CBT Framework (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "vid-ect-ucdavis",
+    "packVersion": 2,
+    "youtubeId": "eP83fh2FswU",
+    "title": "Electroconvulsive Therapy (ECT) Explained",
+    "channel": "UC Davis Health",
+    "category": "therapy_ect",
+    "durationHint": "Patient & team guide",
+    "summary": "Demystifies modern modified ECT — anaesthesia, muscle relaxation, monitoring, high-value indications, transient cognitive side effects — paired with India's MHCA 2017 safeguards.",
+    "keyTakeaways": [
+      "Modified ECT always uses short general anaesthesia, muscle relaxant, oxygenation, and physiological monitoring.",
+      "High-priority indications include severe/psychotic depression, acute suicidality, catatonia, and treatment-resistant mood or psychotic episodes.",
+      "In India, MHCA 2017 Section 95 prohibits unmodified ECT outright and requires guardian consent plus MHRB permission before ECT for minors."
+    ],
+    "linkedEntityIds": [
+      "pyq-p4-03",
+      "pyq-p4-04",
+      "ward-ect-rtms"
+    ],
+    "quiz": [
+      {
+        "id": "vid-ect-ucdavis-q1",
+        "prompt": "Why is a muscle relaxant (such as succinylcholine) routinely given during modified ECT?",
+        "options": [
+          "To prevent severe motor convulsions, fractures, and muscle injury",
+          "To lengthen the duration of tonic-clonic limb shaking",
+          "To replace the need for anaesthesia completely",
+          "To raise blood pressure during the procedure"
+        ],
+        "correctIndex": 0,
+        "explanation": "Short-acting muscle relaxation allows the therapeutic central brain seizure to occur safely while preventing physical trauma and musculoskeletal injury."
+      },
+      {
+        "id": "vid-ect-ucdavis-q2",
+        "prompt": "What are the most common transient side effects discussed during ECT informed consent?",
+        "options": [
+          "Permanent paralysis and chronic renal failure",
+          "Severe agranulocytosis requiring weekly CBC",
+          "Brief post-ictal confusion, headache, muscle ache, and transient memory gaps",
+          "Irreversible parkinsonism and tardive dyskinesia"
+        ],
+        "correctIndex": 2,
+        "explanation": "Short-lived headache, myalgia, mild nausea, brief confusion, and transient anterograde/retrograde memory effects are the typical side effects; electrode placement and pulse width help reduce cognitive burden."
+      },
+      {
+        "id": "vid-ect-ucdavis-q3",
+        "prompt": "Under India's MHCA 2017 Section 95, what is required before administering modified ECT to a minor?",
+        "options": [
+          "Verbal request from a ward attendant only",
+          "No special approval beyond adult consent forms",
+          "Written informed consent from the guardian plus prior permission from the MHRB",
+          "Using unmodified ECT without anaesthesia instead"
+        ],
+        "correctIndex": 2,
+        "explanation": "Section 95 bans unmodified ECT for everyone and permits ECT in minors only when the treating psychiatrist deems it necessary, with guardian informed consent and prior MHRB approval."
+      }
+    ],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "UC Davis Health · MHCA 2017 Sec 95 Safeguards (YouTube oEmbed verified)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  }
+]

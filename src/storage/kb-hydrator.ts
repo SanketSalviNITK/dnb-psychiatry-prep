@@ -28,6 +28,7 @@ export async function hydrateKnowledgeBase(
       'kb_osce_stations',
       'kb_legal_cards',
       'kb_ward_cards',
+      'kb_videos',
     ],
     'readwrite',
   );
@@ -36,6 +37,7 @@ export async function hydrateKnowledgeBase(
   const osceStore = tx.objectStore('kb_osce_stations');
   const legalStore = tx.objectStore('kb_legal_cards');
   const wardStore = tx.objectStore('kb_ward_cards');
+  const videoStore = tx.objectStore('kb_videos');
   const metaStore = tx.objectStore('kb_meta');
 
   await Promise.all([
@@ -43,6 +45,7 @@ export async function hydrateKnowledgeBase(
     osceStore.clear(),
     legalStore.clear(),
     wardStore.clear(),
+    videoStore.clear(),
   ]);
 
   await Promise.all([
@@ -52,6 +55,7 @@ export async function hydrateKnowledgeBase(
     ...bundle.mhcaFlows.map((item) => legalStore.put(item)),
     ...bundle.ipsCpgs.map((item) => legalStore.put(item)),
     ...bundle.wardCards.map((item) => wardStore.put(item)),
+    ...bundle.videos.map((item) => videoStore.put(item)),
   ]);
 
   await Promise.all([

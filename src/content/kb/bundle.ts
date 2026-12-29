@@ -9,6 +9,7 @@ import statuteCards from './legal/statutes-crosswalk.json';
 import mhcaFlows from './legal/mhca-flows.json';
 import ipsCpgs from './legal/ips-cpgs.json';
 import wardCards from './ward-cards/ward-cards.json';
+import videos from './videos/videos.json';
 
 export const KB_BUNDLE: KbBundle = {
   manifest,
@@ -18,4 +19,5 @@ export const KB_BUNDLE: KbBundle = {
   mhcaFlows,
   ipsCpgs,
   wardCards,
+  videos,
 } as KbBundle;

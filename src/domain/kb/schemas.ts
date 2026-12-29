@@ -293,6 +293,53 @@ export const WardCardSchema = z.object({
 });
 export type WardCard = z.infer<typeof WardCardSchema>;
 
+export const VideoCategorySchema = z.enum([
+  'law_forensic',
+  'neurobiology_mse',
+  'psychopharm_disorders',
+  'emergencies',
+  'therapy_ect',
+]);
+export type VideoCategory = z.infer<typeof VideoCategorySchema>;
+
+export const VideoQuizQuestionSchema = z.object({
+  id: z.string().min(1),
+  prompt: z.string().min(8),
+  options: z.array(z.string().min(1)).length(4),
+  correctIndex: z.number().int().min(0).max(3),
+  explanation: z.string().min(10),
+});
+export type VideoQuizQuestion = z.infer<typeof VideoQuizQuestionSchema>;
+
+export const VideoLessonSchema = z
+  .object({
+    id: z.string().min(3),
+    packVersion: z.number().int().positive(),
+    youtubeId: z
+      .string()
+      .regex(/^[A-Za-z0-9_-]{11}$/, 'Must be an 11-character YouTube video ID'),
+    title: z.string().min(5),
+    channel: z.string().min(2),
+    category: VideoCategorySchema,
+    durationHint: z.string().min(2),
+    summary: z.string().min(10),
+    keyTakeaways: z.array(z.string().min(5)).min(2),
+    linkedEntityIds: z.array(z.string().min(3)).min(1),
+    quiz: z
+      .array(VideoQuizQuestionSchema)
+      .length(3, 'Each video lesson MUST have exactly 3 post-watch questions'),
+    editorial: EditorialMetaSchema,
+  })
+  .refine(
+    (v) => new Set(v.quiz.map((q) => q.id)).size === v.quiz.length,
+    { message: 'Video quiz question IDs must be unique within a video lesson' },
+  )
+  .refine(
+    (v) => new Set(v.linkedEntityIds).size === v.linkedEntityIds.length,
+    { message: 'Video linkedEntityIds must be unique within a video lesson' },
+  );
+export type VideoLesson = z.infer<typeof VideoLessonSchema>;
+
 export const KbManifestSchema = z.object({
   kbVersion: z.number().int().positive(),
   publishedAt: z.string().regex(/^\d{4}-\d{2}$/, 'Must be YYYY-MM'),
@@ -303,6 +350,7 @@ export const KbManifestSchema = z.object({
     mhcaFlows: z.number().int().nonnegative(),
     ipsCpgs: z.number().int().nonnegative(),
     wardCards: z.number().int().nonnegative(),
+    videoLessons: z.number().int().nonnegative(),
   }),
 });
 export type KbManifest = z.infer<typeof KbManifestSchema>;
@@ -411,6 +459,30 @@ export const StudyAnnotationBackupSchema = SyncEnvelopeSchema.extend({
   personalTips: z.array(z.string()),
 });
 
+export const VideoProgressBackupSchema = SyncEnvelopeSchema.extend({
+  videoId: z.string().min(1),
+  watchedFlag: z.union([z.literal(0), z.literal(1)]),
+  watchedAt: z.string().nullable(),
+  quizAttemptsCount: z.number().int().nonnegative(),
+  lastQuizAnswers: z.record(z.string(), z.number().int().min(0).max(3)),
+  bestScore: z.number().int().nonnegative(),
+  lastScore: z.number().int().nonnegative(),
+  totalQuestions: z.number().int().nonnegative(),
+  quizPassedFlag: z.union([z.literal(0), z.literal(1)]),
+  lastQuizAt: z.string().nullable(),
+});
+
+export const CustomVideoBackupSchema = SyncEnvelopeSchema.extend({
+  entityKey: z.string().min(1),
+  youtubeId: z
+    .string()
+    .regex(/^[A-Za-z0-9_-]{11}$/, 'Must be an 11-character YouTube video ID'),
+  title: z.string().min(1),
+  watchedFlag: z.union([z.literal(0), z.literal(1)]),
+  watchedAt: z.string().nullable(),
+  reflectionNote: z.string().nullable(),
+});
+
 export const UserBackupSnapshotSchema = z.object({
   backupSchemaVersion: z.literal(1),
   exportedAt: z.string().min(10),
@@ -420,6 +492,8 @@ export const UserBackupSnapshotSchema = z.object({
   wardCardStates: z.array(WardCardStateBackupSchema),
   ideasAssessments: z.array(IdeasAssessmentBackupSchema),
   studyAnnotations: z.array(StudyAnnotationBackupSchema),
+  videoProgress: z.array(VideoProgressBackupSchema).optional().default([]),
+  customVideos: z.array(CustomVideoBackupSchema).optional().default([]),
 });
 export type UserBackupSnapshot = z.infer<typeof UserBackupSnapshotSchema>;
 
@@ -431,4 +505,5 @@ export interface KbBundle {
   mhcaFlows: MhcaFlowCard[];
   ipsCpgs: IpsCpgBrief[];
   wardCards: WardCard[];
+  videos: VideoLesson[];
 }
