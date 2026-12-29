@@ -8,6 +8,7 @@ import {
   PriorityPicker,
   QuickSummaryAndTips,
 } from '@/components/common/StudyToolkit';
+import { SuggestedVideosSection } from '@/components/video/SuggestedVideosSection';
 import type { StudyPriorityLevel } from '@/domain/analytics/pyq-analysis';
 import type { IpsCpgBrief } from '@/domain/kb/schemas';
 import type { StudyEntityType } from '@/storage/db';
@@ -221,6 +222,14 @@ export function IpsCpgTab({ briefs, onPriorityChange }: IpsCpgTabProps) {
                   ))}
                 </ul>
               </section>
+
+              <SuggestedVideosSection
+                entityType="cpg"
+                entityId={brief.id}
+                topicTitle={brief.title}
+                collapsible
+                defaultExpanded={false}
+              />
 
               <div className="border-t border-[var(--border)]/80 pt-3">
                 <AuditStampBadge editorial={brief.editorial} />

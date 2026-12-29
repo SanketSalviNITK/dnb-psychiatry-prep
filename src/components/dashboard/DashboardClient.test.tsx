@@ -275,6 +275,7 @@ describe('DashboardClient', () => {
       ['4-Min OSCE', '/osce/'],
       ['Laws & IDEAS', '/medico-legal/'],
       ['Ward Cards', '/ward-cards/'],
+      ['Videos', '/videos/'],
       ['Settings', '/settings/'],
     ];
     for (const [label, href] of expectedNav) {

@@ -6,6 +6,7 @@ import {
   PriorityPicker,
   QuickSummaryAndTips,
 } from '@/components/common/StudyToolkit';
+import { SuggestedVideosSection } from '@/components/video/SuggestedVideosSection';
 import type { StudyPriorityLevel } from '@/domain/analytics/pyq-analysis';
 import type { MhcaFlowCard } from '@/domain/kb/schemas';
 import type { StudyEntityType } from '@/storage/db';
@@ -187,6 +188,14 @@ export function MhcaFlowsTab({ flows, onPriorityChange }: MhcaFlowsTabProps) {
                 </ul>
               </section>
             )}
+
+            <SuggestedVideosSection
+              entityType="mhca"
+              entityId={flow.id}
+              topicTitle={flow.title}
+              collapsible
+              defaultExpanded={false}
+            />
 
             <div className="border-t border-[var(--border)]/80 pt-3">
               <AuditStampBadge editorial={flow.editorial} />

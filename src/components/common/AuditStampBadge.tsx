@@ -21,6 +21,11 @@ export function AuditStampBadge({
   compact = false,
 }: AuditStampBadgeProps) {
   const statusLabel = formatReviewLabel(editorial.reviewStatus, compact);
+  const displayStandardRef = editorial.standardRef
+    .replace(/\s*\(YouTube oEmbed verified\)/gi, '')
+    .replace(/\boEmbed\b/gi, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
 
   return (
     <div className="flex flex-col gap-1.5">
@@ -31,7 +36,7 @@ export function AuditStampBadge({
       >
         <span className="tabular-nums">Updated {editorial.lastVerified}</span>
         <span aria-hidden="true">·</span>
-        <span>{editorial.standardRef}</span>
+        <span>{displayStandardRef}</span>
         <span aria-hidden="true">·</span>
         <span>{statusLabel}</span>
       </p>

@@ -23,6 +23,7 @@ import {
   PriorityPicker,
   QuickSummaryAndTips,
 } from '@/components/common/StudyToolkit';
+import { SuggestedVideosSection } from '@/components/video/SuggestedVideosSection';
 import { computeSectionMarks } from '@/domain/analytics/pyq-analysis';
 import type { PyqQuestion } from '@/domain/kb/schemas';
 import {
@@ -752,6 +753,14 @@ function PyqDrillWorkspace({
                 </div>
               </section>
             </div>
+
+            <SuggestedVideosSection
+              entityType="pyq"
+              entityId={pyq.id}
+              topicTitle={pyq.title}
+              collapsible
+              defaultExpanded={true}
+            />
           </div>
         )}
       </div>

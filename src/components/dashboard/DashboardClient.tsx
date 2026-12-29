@@ -11,6 +11,7 @@ import {
   Play,
   Scale,
   Star,
+  Video,
 } from 'lucide-react';
 import { AppShell } from '@/components/common/AppShell';
 import { useKbReady } from '@/components/common/KbBootProvider';
@@ -39,6 +40,7 @@ import { osceRepo } from '@/storage/repositories/osce.repo';
 import { profileRepo } from '@/storage/repositories/profile.repo';
 import { pyqRepo } from '@/storage/repositories/pyq.repo';
 import { timerRepo } from '@/storage/repositories/timer.repo';
+import { videoRepo } from '@/storage/repositories/video.repo';
 import { wardRepo } from '@/storage/repositories/ward.repo';
 
 interface StudyPillarCard {
@@ -178,6 +180,9 @@ interface DashboardData {
     osce: number;
     legal: number;
     ward: number;
+    videosTotal: number;
+    videosWatched: number;
+    videosQuizDone: number;
   };
 }
 
@@ -193,6 +198,9 @@ const EMPTY_DASHBOARD_DATA: DashboardData = {
     osce: 0,
     legal: 0,
     ward: 0,
+    videosTotal: 0,
+    videosWatched: 0,
+    videosQuizDone: 0,
   },
 };
 
@@ -241,6 +249,8 @@ export function DashboardClient() {
           statutes,
           mhcaFlows,
           ipsCpgs,
+          videos,
+          videoProgressMap,
         ] = await Promise.all([
           timerRepo.listActiveTimers(),
           pyqRepo.listAllAttempts(),
@@ -253,9 +263,19 @@ export function DashboardClient() {
           legalRepo.listStatutes(),
           legalRepo.listMhcaFlows(),
           legalRepo.listIpsCpgs(),
+          videoRepo.listVideos(),
+          videoRepo.getProgressMap(),
         ]);
 
         if (!active) return;
+
+        let videosWatched = 0;
+        let videosQuizDone = 0;
+        for (const video of videos) {
+          const vp = videoProgressMap[video.id];
+          if (vp?.watchedFlag === 1) videosWatched += 1;
+          if ((vp?.quizAttemptsCount ?? 0) > 0) videosQuizDone += 1;
+        }
 
         const nextTitleMap: Record<string, string> = {};
         for (const q of pyqs) nextTitleMap[`pyq:${q.id}`] = q.title;
@@ -278,6 +298,9 @@ export function DashboardClient() {
             osce: stations.length,
             legal: statutes.length + mhcaFlows.length + ipsCpgs.length,
             ward: wardCards.length,
+            videosTotal: videos.length,
+            videosWatched,
+            videosQuizDone,
           },
         });
         setNowMs(Date.now());
@@ -653,6 +676,38 @@ export function DashboardClient() {
             );
           })}
         </div>
+      </section>
+
+      {/* Suggested Videos & Quizzes Card */}
+      <section aria-label="Suggested videos and quizzes">
+        <Link
+          href="/videos/"
+          className="group flex flex-col gap-3 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 shadow-sm transition-colors hover:border-[var(--primary)]/50 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <div className="flex items-start gap-3.5">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--primary-soft)] text-[var(--primary)]">
+              <Video className="h-5 w-5" aria-hidden="true" />
+            </div>
+            <div className="flex flex-col gap-1">
+              <h2 className="text-base font-semibold text-[var(--text)]">
+                Suggested Videos &amp; Quizzes
+              </h2>
+              <p className="text-sm leading-relaxed text-[var(--muted)]">
+                Watch focused psychiatry lectures and unlock 3-question checks
+                saved on this device.
+              </p>
+              <p className="text-xs font-semibold text-[var(--primary)] tabular-nums">
+                {counts.videosWatched} / {counts.videosTotal} watched ·{' '}
+                {counts.videosQuizDone} quizzes done
+              </p>
+            </div>
+          </div>
+
+          <span className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-xl bg-[var(--primary-soft)] px-4 text-sm font-semibold text-[var(--primary)] transition-transform group-hover:translate-x-0.5">
+            <span>Browse Videos</span>
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </span>
+        </Link>
       </section>
 
       {/* High-Priority & Highlights Strip */}

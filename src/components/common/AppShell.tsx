@@ -10,11 +10,19 @@ import {
   Scale,
   Settings,
   Sun,
+  Video,
 } from 'lucide-react';
 import { DisclaimerFooter } from './DisclaimerFooter';
 import { useTheme } from './ThemeProvider';
 
-export type NavKey = 'home' | 'pyq' | 'osce' | 'legal' | 'ward' | 'settings';
+export type NavKey =
+  | 'home'
+  | 'pyq'
+  | 'osce'
+  | 'legal'
+  | 'ward'
+  | 'videos'
+  | 'settings';
 
 export interface AppShellProps {
   activeNav: NavKey;
@@ -65,6 +73,13 @@ const PRIMARY_NAV: NavItem[] = [
 
 const SIDEBAR_NAV: NavItem[] = [
   ...PRIMARY_NAV,
+  {
+    key: 'videos',
+    label: 'Videos',
+    mobileLabel: 'Videos',
+    href: '/videos/',
+    icon: Video,
+  },
   {
     key: 'settings',
     label: 'Settings',

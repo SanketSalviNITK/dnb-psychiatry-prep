@@ -278,7 +278,7 @@ test.describe('Subpath PWA airplane-mode verification', () => {
     // Backdate the persisted Station 1 wall-clock anchor in IndexedDB so it is expired.
     await page.evaluate(async (sessionId) => {
       await new Promise<void>((resolve, reject) => {
-        const openReq = indexedDB.open('dnb_psych_v1', 1);
+        const openReq = indexedDB.open('dnb_psych_v1');
         openReq.onerror = () => reject(openReq.error);
         openReq.onsuccess = () => {
           const db = openReq.result;
@@ -401,5 +401,68 @@ test.describe('Subpath PWA airplane-mode verification', () => {
     await page.reload({ waitUntil: 'load' });
     await expect(page.getByText('Offline Case GDS 7')).toBeVisible();
     await expect(page.getByText('Meets ≥40%', { exact: true })).toBeVisible();
+  });
+
+  test('6. /videos/ library opens offline, unlocks 3-question quiz via "I finished watching — Unlock Questions", scores 3 / 3, and persists completion across offline reload', async ({
+    page,
+    context,
+  }) => {
+    await bootstrapOnlineApp(page);
+    await completeOnboarding(page);
+    await enableAirplaneMode(context, page);
+
+    await page.goto('./videos/', { waitUntil: 'load' });
+    await expect(
+      page.getByRole('heading', { name: 'Suggested Videos & Quizzes' }),
+    ).toBeVisible();
+    await expect(page.getByText('Showing 15 of 15 videos')).toBeVisible();
+
+    const mhcaCard = page.locator('article[data-video-id="vid-mhca-nimhans"]');
+    await expect(mhcaCard).toBeVisible();
+
+    // Tapping Watch Video offline must show calm Wi-Fi notice (no live iframe).
+    await mhcaCard.getByRole('button', { name: 'Watch Video' }).click();
+    await expect(
+      mhcaCard.getByText(/Connect to Wi-Fi to stream video/i),
+    ).toBeVisible();
+    await expect(mhcaCard.locator('iframe')).toHaveCount(0);
+
+    // Unlock quiz via "I finished watching — Unlock Questions".
+    await mhcaCard
+      .getByRole('button', { name: 'I finished watching — Unlock Questions' })
+      .click();
+    await expect(
+      mhcaCard.getByRole('heading', { name: 'Check Your Understanding' }),
+    ).toBeVisible();
+
+    // Answer all 3 questions correctly.
+    await mhcaCard
+      .getByRole('radio', {
+        name: 'Only when the adult lacks capacity to make the treatment decision',
+      })
+      .click();
+    await mhcaCard.getByRole('radio', { name: '30 days' }).click();
+    await mhcaCard
+      .getByRole('radio', {
+        name: 'MHCA Section 115 presumes severe stress and directs care rather than prosecution',
+      })
+      .click();
+
+    await mhcaCard.getByRole('button', { name: 'Check Answers' }).click();
+    await expect(mhcaCard.getByText('3 / 3').first()).toBeVisible();
+    await expect(mhcaCard.getByText(/Quiz Done · Best 3 \/ 3/i)).toBeVisible();
+
+    // Reload offline and confirm watch & quiz completion persist.
+    await page.reload({ waitUntil: 'load' });
+    await expect(
+      page.getByRole('heading', { name: 'Suggested Videos & Quizzes' }),
+    ).toBeVisible();
+    await expect(page.getByText('1 / 15 watched')).toBeVisible();
+    await expect(page.getByText('1 / 15 quizzes done')).toBeVisible();
+    await expect(
+      page
+        .locator('article[data-video-id="vid-mhca-nimhans"]')
+        .getByText(/Quiz Done · Best 3 \/ 3/i),
+    ).toBeVisible();
   });
 });

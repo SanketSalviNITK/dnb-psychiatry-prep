@@ -9,6 +9,7 @@ import {
   PriorityPicker,
   QuickSummaryAndTips,
 } from '@/components/common/StudyToolkit';
+import { SuggestedVideosSection } from '@/components/video/SuggestedVideosSection';
 import type { StudyPriorityLevel } from '@/domain/analytics/pyq-analysis';
 import type { StatuteCrosswalkCard } from '@/domain/kb/schemas';
 import type { StudyAnnotationRecord, StudyEntityType } from '@/storage/db';
@@ -318,6 +319,14 @@ export function StatuteCrosswalkTab({
                     </ul>
                   </section>
                 )}
+
+                <SuggestedVideosSection
+                  entityType="statute"
+                  entityId={card.id}
+                  topicTitle={card.title}
+                  collapsible
+                  defaultExpanded={false}
+                />
 
                 <div className="border-t border-[var(--border)]/80 pt-3">
                   <AuditStampBadge editorial={card.editorial} />

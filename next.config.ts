@@ -20,6 +20,7 @@ const APP_STATIC_ROUTES = [
   '/osce/session/',
   '/medico-legal/',
   '/ward-cards/',
+  '/videos/',
   '/settings/',
   '/manifest.webmanifest',
 ];
