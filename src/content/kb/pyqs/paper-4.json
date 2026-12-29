@@ -170,7 +170,7 @@
     "editorial": {
       "lastVerified": "2026-12",
       "standardRef": "MHCA 2017 Sec 95 · IPS Neuromodulation Principles",
-      "confidenceTier": "VERIFIED_PRIMARY",
+      "confidenceTier": "VERIFIED_SECONDARY",
       "reviewStatus": "pending_sme_signoff",
       "disclaimerKey": "edu_prep_only",
       "caveatNote": "Statutory bans under MHCA Sec 95 are primary-verified; clinical dosing/anaesthesia parameters are exam-prep synthesis pending SME review."

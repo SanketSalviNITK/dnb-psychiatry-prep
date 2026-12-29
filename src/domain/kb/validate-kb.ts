@@ -78,6 +78,11 @@ function main(): void {
           `${file} (${q.id}): sessionRef must be "Representative NBEMS-pattern prompt (${q.paper})"`,
         );
       }
+      if (q.editorial.confidenceTier === 'VERIFIED_PRIMARY') {
+        errors.push(
+          `${file} (${q.id}): representative PYQ prompts must not use confidenceTier "VERIFIED_PRIMARY"`,
+        );
+      }
     }
     allPyqs.push(...parsed.data);
   }
@@ -87,6 +92,13 @@ function main(): void {
     errors.push(`osce/stations.json: ${JSON.stringify(osceResult.error.issues, null, 2)}`);
   }
   const allOsce = osceResult.success ? osceResult.data : [];
+  for (const station of allOsce) {
+    if (station.editorial.confidenceTier === 'VERIFIED_PRIMARY') {
+      errors.push(
+        `osce/stations.json (${station.id}): representative OSCE stations must not use confidenceTier "VERIFIED_PRIMARY"`,
+      );
+    }
+  }
 
   const statuteResult = z
     .array(StatuteCrosswalkSchema)

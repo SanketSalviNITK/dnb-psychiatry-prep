@@ -284,7 +284,7 @@
     "editorial": {
       "lastVerified": "2026-12",
       "standardRef": "MHCA 2017 Sec 95 · Interventional Psychiatry",
-      "confidenceTier": "VERIFIED_PRIMARY",
+      "confidenceTier": "VERIFIED_SECONDARY",
       "reviewStatus": "pending_sme_signoff",
       "disclaimerKey": "edu_prep_only",
       "caveatNote": "MHCA Sec 95 prohibition is primary-verified; stimulation parameters are exam-prep synthesis pending SME sign-off."
@@ -316,7 +316,7 @@
     "editorial": {
       "lastVerified": "2026-12",
       "standardRef": "MHCA 2017 Sec 115 · Suicide Prevention Practice",
-      "confidenceTier": "VERIFIED_PRIMARY",
+      "confidenceTier": "VERIFIED_SECONDARY",
       "reviewStatus": "pending_sme_signoff",
       "disclaimerKey": "edu_prep_only",
       "caveatNote": "MHCA 115/BNS 226 legal framework is primary-verified; triage steps are exam-prep synthesis pending SME review."

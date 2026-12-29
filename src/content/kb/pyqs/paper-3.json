@@ -168,7 +168,7 @@
     "editorial": {
       "lastVerified": "2026-12",
       "standardRef": "MHCA 2017 (Sections 4, 5, 14, 86, 89, 90)",
-      "confidenceTier": "VERIFIED_PRIMARY",
+      "confidenceTier": "VERIFIED_SECONDARY",
       "reviewStatus": "pending_sme_signoff",
       "disclaimerKey": "edu_prep_only"
     }
@@ -229,7 +229,7 @@
     "editorial": {
       "lastVerified": "2026-12",
       "standardRef": "BNS 2023 · BNSS 2023 · BSA 2023",
-      "confidenceTier": "VERIFIED_PRIMARY",
+      "confidenceTier": "VERIFIED_SECONDARY",
       "reviewStatus": "pending_sme_signoff",
       "disclaimerKey": "edu_prep_only"
     }
@@ -280,7 +280,7 @@
     "editorial": {
       "lastVerified": "2026-12",
       "standardRef": "MoHFW NMHP/DMHP · Tele-MANAS · NMHS",
-      "confidenceTier": "VERIFIED_PRIMARY",
+      "confidenceTier": "VERIFIED_SECONDARY",
       "reviewStatus": "pending_sme_signoff",
       "disclaimerKey": "edu_prep_only"
     }
