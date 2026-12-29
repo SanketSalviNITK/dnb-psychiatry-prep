@@ -345,10 +345,10 @@ describe('MedicoLegalClient', () => {
     await waitFor(async () => {
       const savedAfter = await legalRepo.listIdeasAssessments();
       expect(savedAfter).toHaveLength(0);
+      expect(
+        screen.queryByText('Long Case Practice #1 — Schizophrenia'),
+      ).not.toBeInTheDocument();
     });
-    expect(
-      screen.queryByText('Long Case Practice #1 — Schizophrenia'),
-    ).not.toBeInTheDocument();
   });
 
   it('opens IPS Guidelines directly from ?tab=cpg and renders all 6 briefs with highlightable monitoring tables', async () => {

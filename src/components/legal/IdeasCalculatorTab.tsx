@@ -455,7 +455,7 @@ export function IdeasCalculatorTab({
                   disabled={deletingId === item.id}
                   aria-label={`Delete ${item.caseLabel}`}
                   onClick={() => handleDelete(item.id)}
-                  className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center gap-1.5 self-start rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-semibold text-[var(--muted)] transition-colors hover:border-[var(--crimson)]/40 hover:bg-[var(--crimson-soft)] hover:text-[var(--crimson)] sm:self-center"
+                  className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center gap-1.5 self-start rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-semibold text-[var(--muted)] transition-colors hover:border-[var(--amber)]/40 hover:bg-[var(--amber-soft)] hover:text-[var(--amber)] sm:self-center"
                 >
                   <Trash2 className="h-4 w-4" aria-hidden="true" />
                   <span className="sm:hidden">Delete</span>
