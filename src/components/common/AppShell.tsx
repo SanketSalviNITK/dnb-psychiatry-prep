@@ -51,14 +51,14 @@ const PRIMARY_NAV: NavItem[] = [
     key: 'legal',
     label: 'Laws & IDEAS',
     mobileLabel: 'Laws',
-    href: '/legal/',
+    href: '/medico-legal/',
     icon: Scale,
   },
   {
     key: 'ward',
     label: 'Ward Cards',
     mobileLabel: 'Ward',
-    href: '/ward/',
+    href: '/ward-cards/',
     icon: Layers,
   },
 ];

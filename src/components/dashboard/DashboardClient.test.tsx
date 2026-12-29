@@ -188,14 +188,34 @@ describe('DashboardClient', () => {
     });
 
     const firstPyq = KB_BUNDLE.pyqs[0];
-    await annotationsRepo.setPriority('pyq', firstPyq.id, 'high');
+    const firstStatute = KB_BUNDLE.statuteCards[0];
+    const firstMhca = KB_BUNDLE.mhcaFlows[0];
+    const firstCpg = KB_BUNDLE.ipsCpgs[0];
+    const firstWard = KB_BUNDLE.wardCards[0];
+
     await annotationsRepo.toggleHighlight(
-      'pyq',
-      firstPyq.id,
-      'intro',
-      'Key anchor phrase.',
+      'statute',
+      firstStatute.id,
+      'rule',
+      'Crosswalk highlight.',
       'sage',
     );
+    await annotationsRepo.setPriority('mhca', firstMhca.id, 'medium');
+    await annotationsRepo.toggleHighlight(
+      'cpg',
+      firstCpg.id,
+      'dose',
+      'Monitoring note.',
+      'amber',
+    );
+    await annotationsRepo.toggleHighlight(
+      'ward',
+      firstWard.id,
+      'row',
+      'Ward card cue.',
+      'lavender',
+    );
+    await annotationsRepo.setPriority('pyq', firstPyq.id, 'high');
 
     renderDashboard();
 
@@ -204,6 +224,96 @@ describe('DashboardClient', () => {
         screen.getByRole('heading', { name: 'High-Priority & Highlights' }),
       ).toBeInTheDocument();
     });
+
+    const strip = screen.getByRole('region', {
+      name: 'High-priority and highlighted study items',
+    });
+    const stripLinks = Array.from(strip.querySelectorAll('a'));
+    // High-priority item comes first, followed by medium, then highlight-only items.
+    expect(stripLinks[0]).toHaveAttribute(
+      'href',
+      `/pyq/drill/?id=${encodeURIComponent(firstPyq.id)}`,
+    );
+    expect(stripLinks[1]).toHaveAttribute(
+      'href',
+      '/medico-legal/?tab=mhca',
+    );
     expect(screen.getByText(firstPyq.title)).toBeInTheDocument();
+    expect(
+      stripLinks.some((a) => a.getAttribute('href') === '/medico-legal/?tab=crosswalk'),
+    ).toBe(true);
+    expect(
+      stripLinks.some((a) => a.getAttribute('href') === '/medico-legal/?tab=cpg'),
+    ).toBe(true);
+    expect(
+      stripLinks.some((a) => a.getAttribute('href') === '/ward-cards/'),
+    ).toBe(true);
+  });
+
+  it('links AppShell navigation and Study Pillar cards to canonical routes', async () => {
+    await profileRepo.saveProfile({
+      track: '3yr_primary',
+      joiningDateIso: '2026-01-15',
+      targetSession: 'December',
+      themePreference: 'light',
+    });
+
+    renderDashboard();
+
+    await waitFor(() => {
+      expect(
+        screen.getByRole('heading', { name: 'PYQ 10-Mark Essays' }),
+      ).toBeInTheDocument();
+    });
+
+    const sidebar = screen.getByRole('complementary', {
+      name: 'Study navigation',
+    });
+    const expectedNav: Array<[string, string]> = [
+      ['Home', '/'],
+      ['PYQ Essays', '/pyq/'],
+      ['4-Min OSCE', '/osce/'],
+      ['Laws & IDEAS', '/medico-legal/'],
+      ['Ward Cards', '/ward-cards/'],
+      ['Settings', '/settings/'],
+    ];
+    for (const [label, href] of expectedNav) {
+      const link = Array.from(sidebar.querySelectorAll('a')).find(
+        (el) => el.textContent?.trim() === label,
+      );
+      expect(link, `sidebar link "${label}"`).toHaveAttribute('href', href);
+    }
+
+    const mobileNav = screen.getByRole('navigation', {
+      name: 'Primary study tabs',
+    });
+    const expectedMobileNav: Array<[string, string]> = [
+      ['Home', '/'],
+      ['Essays', '/pyq/'],
+      ['OSCE', '/osce/'],
+      ['Laws', '/medico-legal/'],
+      ['Ward', '/ward-cards/'],
+    ];
+    for (const [label, href] of expectedMobileNav) {
+      const link = Array.from(mobileNav.querySelectorAll('a')).find(
+        (el) => el.textContent?.trim() === label,
+      );
+      expect(link, `mobile link "${label}"`).toHaveAttribute('href', href);
+    }
+
+    const pillars = screen.getByRole('region', { name: 'Study modules' });
+    const expectedPillars: Array<[string, string]> = [
+      ['PYQ 10-Mark Essays', '/pyq/'],
+      ['4-Min OSCE Practice', '/osce/'],
+      ['Indian Laws & IDEAS', '/medico-legal/'],
+      ['Ward Quick-Cards', '/ward-cards/'],
+    ];
+    for (const [heading, href] of expectedPillars) {
+      const anchor = screen
+        .getByRole('heading', { name: heading })
+        .closest('a');
+      expect(pillars.contains(anchor)).toBe(true);
+      expect(anchor).toHaveAttribute('href', href);
+    }
   });
 });

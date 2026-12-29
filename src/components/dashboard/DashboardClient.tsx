@@ -148,13 +148,23 @@ function resolveEntityHref(entityType: StudyEntityType, entityId: string): strin
     case 'osce':
       return '/osce/';
     case 'statute':
+      return '/medico-legal/?tab=crosswalk';
     case 'mhca':
+      return '/medico-legal/?tab=mhca';
     case 'cpg':
-      return '/legal/';
+      return '/medico-legal/?tab=cpg';
     case 'ward':
-      return '/ward/';
+      return '/ward-cards/';
   }
 }
+
+const HIGHLIGHT_PRIORITY_RANK: Record<StudyAnnotationRecord['priority'], number> = {
+  high: 0,
+  medium: 1,
+  low: 2,
+  none: 3,
+  mastered: 4,
+};
 
 interface DashboardData {
   activeTimers: PersistedTimerAnchor[];
@@ -339,6 +349,12 @@ export function DashboardClient() {
           record.highlights.length > 0 ||
           record.personalTips.length > 0,
       )
+      .sort(
+        (a, b) =>
+          HIGHLIGHT_PRIORITY_RANK[a.priority] -
+            HIGHLIGHT_PRIORITY_RANK[b.priority] ||
+          b.highlights.length - a.highlights.length,
+      )
       .slice(0, 6)
       .map((record) => ({
         key: record.id,
@@ -410,7 +426,7 @@ export function DashboardClient() {
       title: 'Indian Laws & IDEAS',
       description:
         'New Law (2023) vs Old Law crosswalks, MHCA pathways, and disability scoring.',
-      href: '/legal/',
+      href: '/medico-legal/',
       meta: counts.legal > 0 ? `${counts.legal} guides` : 'BNS · MHCA · IDEAS',
       icon: Scale,
     },
@@ -419,7 +435,7 @@ export function DashboardClient() {
       title: 'Ward Quick-Cards',
       description:
         'Monitoring ranges, scales, and Quick Review cards for short OPD breaks.',
-      href: '/ward/',
+      href: '/ward-cards/',
       meta:
         dueQuickReviews > 0
           ? `${dueQuickReviews} due today`
