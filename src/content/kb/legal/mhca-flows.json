@@ -1,0 +1,345 @@
+[
+  {
+    "id": "mhca-sec-05",
+    "kind": "mhca_workflow",
+    "packVersion": 1,
+    "title": "Advance Directive (AD) Activation & Override Flow",
+    "statuteRef": "MHCA 2017 · Section 5 (read with Sec 10–12)",
+    "triggerScenario": "Patient arrives needing mental healthcare and states — or family reports — a registered Advance Directive detailing treatment preferences or refusals.",
+    "summary": "Any adult (not a minor) can specify in advance how they wish or do not wish to be treated when capacity is later lost; clinicians must honour valid ADs unless emergency life-saving care applies or the MHRB modifies it.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Verify AD Validity & Scope",
+        "statuteRef": "MHCA Sec 5 & Sec 10",
+        "requirement": "Confirm the document was executed by an adult, covers lawful mental healthcare preferences/NR choice, and check the MHRB register where available.",
+        "decisionNote": {
+          "question": "Does the AD request something illegal or harmful outside accepted practice?",
+          "ifYes": "Illegal requests are void; document rationale and escalate to MHRB if contested.",
+          "ifNo": "Proceed to capacity assessment."
+        }
+      },
+      {
+        "stepNumber": 2,
+        "title": "Assess Current Decision-Making Capacity",
+        "statuteRef": "MHCA Sec 4 & Sec 10",
+        "requirement": "Evaluate understand, appreciate consequences, and communicate decision for the specific treatment choice.",
+        "decisionNote": {
+          "question": "Does the patient currently HAVE capacity?",
+          "ifYes": "AD does NOT activate — follow the patient's present informed decision.",
+          "ifNo": "AD activates and guides treating psychiatrist alongside the Nominated Representative."
+        }
+      },
+      {
+        "stepNumber": 3,
+        "title": "Screen for Emergency Treatment Exception",
+        "statuteRef": "MHCA Sec 94",
+        "requirement": "Check whether immediate life-saving intervention or preventing irreversible harm/danger is needed for up to 72 hours.",
+        "timelineOrLimit": "Max 72 hours emergency window",
+        "decisionNote": {
+          "question": "Is there an immediate life-threatening emergency?",
+          "ifYes": "Emergency treatment may proceed with NR consent (where available) even if an AD resists routine intervention — excluding prohibited acts like unmodified ECT.",
+          "ifNo": "Honour valid AD preferences strictly; treating psychiatrist is protected from liability if acting in good faith without knowledge of an unregistered AD."
+        }
+      },
+      {
+        "stepNumber": 4,
+        "title": "MHRB Review if Treating Team Objects",
+        "statuteRef": "MHCA Sec 11",
+        "requirement": "If following the AD appears unsafe or clinically untenable in a non-emergency, apply to the Mental Health Review Board (MHRB) to review, alter, or cancel the AD.",
+        "timelineOrLimit": "Pending MHRB decision"
+      }
+    ],
+    "prohibitedActions": [
+      "Ignoring a valid known Advance Directive simply because family disagrees.",
+      "Allowing a minor to register an independent Advance Directive (a guardian handles interim decisions)."
+    ],
+    "memoryTips": [
+      "AD stays dormant while capacity is intact; it wakes up only when capacity is lost.",
+      "No one can force a psychiatrist via AD to deliver illegal or non-accepted treatments."
+    ],
+    "searchTokens": ["MHCA 5", "advance directive", "Sec 10", "Sec 11", "Sec 94", "MHRB"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 · Section 5 (AD Framework)",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "mhca-sec-14",
+    "kind": "mhca_workflow",
+    "packVersion": 1,
+    "title": "Nominated Representative (NR) Hierarchy & Duties",
+    "statuteRef": "MHCA 2017 · Section 14 (read with Sec 17)",
+    "triggerScenario": "A patient lacks decision-making capacity or requests support for admission, consent, or discharge decisions and an authorized NR must be identified.",
+    "summary": "Section 14 establishes a clear legally binding hierarchy for appointing a Nominated Representative who supports the patient's wishes, values, and best interests — not simply overriding them.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Check Patient's Explicit Written Appointment",
+        "statuteRef": "MHCA Sec 14(1)–(3)",
+        "requirement": "Confirm whether the adult appointed a consenting major person in writing (or via Advance Directive).",
+        "decisionNote": {
+          "question": "Is a valid self-appointed NR available and willing?",
+          "ifYes": "Recognize this person as NR (need not be a blood relative).",
+          "ifNo": "Move down the statutory fallback order."
+        }
+      },
+      {
+        "stepNumber": 2,
+        "title": "Apply Statutory Fallback Order",
+        "statuteRef": "MHCA Sec 14(4)",
+        "requirement": "Proceed sequentially: (a) relative -> (b) caregiver -> (c) suitable person appointed by the State Mental Health Authority / MHRB Board."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Confirm NR Eligibility & Core Duties",
+        "statuteRef": "MHCA Sec 17",
+        "requirement": "Verify the NR is an adult, competent to act, and applies supported decision-making considering the patient's past and present wishes, values, and rights — not mere convenience."
+      },
+      {
+        "stepNumber": 4,
+        "title": "Revocation or Unfitness Safeguard",
+        "statuteRef": "MHCA Sec 16",
+        "requirement": "Patient may revoke/alter an NR at any time; if an NR acts against the patient's best interests, apply to the MHRB to revoke and substitute."
+      }
+    ],
+    "prohibitedActions": [
+      "Assuming a spouse or parent automatically outranks a validly written NR chosen by the patient.",
+      "Letting a minor serve as Nominated Representative."
+    ],
+    "memoryTips": [
+      "Order mnemonic: Written Choice -> Relative -> Caregiver -> Board Nominee."
+    ],
+    "searchTokens": ["MHCA 14", "nominated representative", "NR hierarchy", "Sec 16", "Sec 17"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 · Section 14 (NR Hierarchy)",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "mhca-sec-89",
+    "kind": "mhca_workflow",
+    "packVersion": 1,
+    "title": "Supported Admission — Up to 30 Days",
+    "statuteRef": "MHCA 2017 · Section 89",
+    "triggerScenario": "Patient lacks capacity to decide independently about admission, requires high support, and presents recent threat/risk of harm to self, others, or severe self-neglect.",
+    "summary": "Initial non-independent admission pathway capped strictly at 30 days, requiring an NR request, two independent examinations, and prompt MHRB notification.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Confirm Sec 89 Risk & Least-Restrictive Need",
+        "statuteRef": "MHCA Sec 89(1)",
+        "requirement": "Verify inability to make independent admission decision plus severe illness with recent threat/harm to self, violence/threat to others, or inability to care for self placing patient at risk of harm.",
+        "decisionNote": {
+          "question": "Could less restrictive outpatient/home support manage the risk safely?",
+          "ifYes": "Do not use supported admission — offer community/outpatient treatment.",
+          "ifNo": "Proceed to NR application and independent exams."
+        }
+      },
+      {
+        "stepNumber": 2,
+        "title": "NR Application & Dual Independent Assessments",
+        "statuteRef": "MHCA Sec 89(1)–(2)",
+        "requirement": "Obtain written NR application and independent examinations on the day of admission (or preceding 7 days) by 1 psychiatrist + 1 mental health professional (or 2 psychiatrists)."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Enforce 30-Day Cap & Notify MHRB",
+        "statuteRef": "MHCA Sec 89(4)–(9)",
+        "requirement": "Admission lasts up to 30 days maximum; Medical Officer/in-charge MUST notify the MHRB of admission.",
+        "timelineOrLimit": "Notify MHRB within 7 days (3 days for women or minors)"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Review Transition Before Day 30",
+        "statuteRef": "MHCA Sec 89(11)",
+        "requirement": "If patient regains capacity, convert to independent admission (Sec 86) or discharge. If ongoing high-support admission is still needed past 30 days, initiate Sec 90.",
+        "timelineOrLimit": "Review before Day 30 expires"
+      }
+    ],
+    "prohibitedActions": [
+      "Admitting a refusing patient as an 'independent' admission under Sec 86.",
+      "Exceeding 30 days without fresh Sec 90 independent psychiatric evaluations."
+    ],
+    "memoryTips": [
+      "Sec 89 = '1 Psych + 1 MHP (or 2 Psych) · 30d cap · MHRB 7d (3d women/minors)'."
+    ],
+    "searchTokens": ["MHCA 89", "supported admission", "30 days", "MHRB 7 days", "women minors 3 days"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 · Section 89",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "mhca-sec-90",
+    "kind": "mhca_workflow",
+    "packVersion": 1,
+    "title": "Extended Supported Admission — Beyond 30 Days",
+    "statuteRef": "MHCA 2017 · Section 90",
+    "triggerScenario": "A patient admitted under Section 89 continues to lack capacity and needs high-support inpatient care beyond Day 30.",
+    "summary": "Extending supported admission beyond 30 days raises the clinical bar to two independent psychiatrists and triggers structured MHRB oversight across 90-, 120-, and 180-day cycles.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Two Independent Psychiatrist Examinations",
+        "statuteRef": "MHCA Sec 90(1)–(2)",
+        "requirement": "Before Day 30 expires, TWO psychiatrists must independently examine the patient and confirm continuing severe illness, impaired capacity, and persistent high-support risk criteria.",
+        "decisionNote": {
+          "question": "Do both psychiatrists agree extended high-support admission is necessary?",
+          "ifYes": "Proceed with NR-supported continuation and notify MHRB.",
+          "ifNo": "Discharge or transition to independent admission (Sec 86)."
+        }
+      },
+      {
+        "stepNumber": 2,
+        "title": "First Extension Window (Up to 90 Days)",
+        "statuteRef": "MHCA Sec 90(3)–(4)",
+        "requirement": "Continue inpatient care with informed consent of NR where applicable, active review of recovery plan, and mandatory report to the MHRB within 7 days.",
+        "timelineOrLimit": "Initial extension up to 90 days"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Subsequent Statutory Extension Cycles",
+        "statuteRef": "MHCA Sec 90(4)",
+        "requirement": "Further extensions require fresh dual psychiatrist certifications: up to 120 days next, and up to 180 days at a time thereafter, with continuous MHRB oversight.",
+        "timelineOrLimit": "90d -> 120d -> 180d cycles"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Right to Review & Least-Restrictive Discharge",
+        "statuteRef": "MHCA Sec 90(6)–(10)",
+        "requirement": "Inform patient and NR of right to apply to MHRB for review at any time; release promptly whenever criteria cease to apply."
+      }
+    ],
+    "prohibitedActions": [
+      "Renewing past 30 days with only a single psychiatrist note.",
+      "Blocking patient or NR access to MHRB review."
+    ],
+    "memoryTips": [
+      "Step-up rule from Sec 89 -> 90: assessor bar rises to 2 PSYCHIATRISTS; time blocks step 30 -> 90 -> 120 -> 180 days."
+    ],
+    "searchTokens": ["MHCA 90", "extended admission", "beyond 30 days", "90 days", "120 days", "180 days"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 · Section 90",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "mhca-sec-95",
+    "kind": "mhca_workflow",
+    "packVersion": 1,
+    "title": "Prohibited Treatments, Modified ECT & Minor ECT Approval",
+    "statuteRef": "MHCA 2017 · Section 95",
+    "triggerScenario": "Clinician plans electroconvulsive therapy (ECT) or encounters a request for sterilization, psychosurgery, or physical restraint in a mental health establishment.",
+    "summary": "Section 95 strictly bans unmodified ECT, chaining, and sterilization as treatment for mental illness, and requires formal Board permission before performing ECT on minors or psychosurgery.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Screen Absolutely Prohibited Procedures",
+        "statuteRef": "MHCA Sec 95(1)",
+        "requirement": "Ensure NO unmodified ECT (must always use muscle relaxants AND general anaesthesia), NO sterilization for mental illness, and NO chaining in any manner."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Verify Adult vs Minor ECT Pathway",
+        "statuteRef": "MHCA Sec 95(2)",
+        "requirement": "Confirm patient age and obtain valid informed consent (or NR consent where capacity is lacking) for modified ECT.",
+        "decisionNote": {
+          "question": "Is the patient a MINOR (<18 years)?",
+          "ifYes": "Stop routine scheduling: ECT is prohibited unless treating psychiatrist deems it necessary, guardian gives informed consent, AND prior MHRB permission is obtained.",
+          "ifNo": "Proceed with modified ECT under anaesthesia/relaxant with standard pre-ECT safety checklist."
+        }
+      },
+      {
+        "stepNumber": 3,
+        "title": "Psychosurgery & Seclusion/Restraint Rules",
+        "statuteRef": "MHCA Sec 96–97",
+        "requirement": "Psychosurgery requires informed consent AND MHRB approval; seclusion/solitary confinement is prohibited; physical restraint is strictly last-resort, time-limited, and reported monthly to MHRB."
+      }
+    ],
+    "prohibitedActions": [
+      "Performing ECT without anaesthesia and muscle relaxants (unmodified ECT).",
+      "Chaining, solitary confinement, or sterilization for mental illness.",
+      "Administering ECT to a minor without prior MHRB approval."
+    ],
+    "memoryTips": [
+      "Sec 95 Big 3 Bans: Unmodified ECT, Sterilization, Chaining.",
+      "Minor ECT needs 3 ticks: Treating Psychiatrist + Guardian Consent + MHRB Prior Permission."
+    ],
+    "searchTokens": ["MHCA 95", "unmodified ECT", "minor ECT", "sterilization", "chaining", "psychosurgery", "restraint"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 · Sections 95–97",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "mhca-sec-115",
+    "kind": "mhca_workflow",
+    "packVersion": 1,
+    "title": "Attempted Suicide Care Flow (MHCA Sec 115 + BNS Sec 226)",
+    "statuteRef": "MHCA 2017 · Section 115 & BNS 2023 · Section 226",
+    "triggerScenario": "Patient presents to emergency or psychiatry OPD following a suicide attempt or severe self-harm crisis.",
+    "summary": "Replace punitive reactions with immediate medical stabilization, severe-stress presumption under MHCA Sec 115, structured suicide risk assessment, and compassionate rehabilitation planning.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Medical Stabilization & Non-Judgmental Care",
+        "statuteRef": "Clinical Priority · MHCA Sec 115",
+        "requirement": "Ensure airway, toxin management, or wound care first; reassure patient and family neutrally without blame or threat of arrest."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Apply Statutory Context Accurately",
+        "statuteRef": "MHCA Sec 115 & BNS Sec 226",
+        "requirement": "Recognize presumption of severe stress under MHCA 115 directing care and rehabilitation rather than prosecution.",
+        "decisionNote": {
+          "question": "Was the attempt specifically intended to compel or restrain a public servant from lawful duty?",
+          "ifYes": "That narrow factual circumstance falls within BNS Sec 226; still prioritize urgent medical & psychiatric care and objective documentation.",
+          "ifNo": "Protected under MHCA Sec 115 severe-stress presumption — focus entirely on treatment and rehabilitation."
+        }
+      },
+      {
+        "stepNumber": 3,
+        "title": "Structured Risk Assessment & Admission Check",
+        "statuteRef": "Clinical Safety · MHCA Sec 86/89",
+        "requirement": "Evaluate persistent suicidal intent, plan, access to lethal means, psychosis/severe depression, substance use, and family support to decide safe inpatient observation vs supervised outpatient care."
+      },
+      {
+        "stepNumber": 4,
+        "title": "Safety Plan, Means Restriction & Follow-Up",
+        "statuteRef": "MHCA Sec 115(2)",
+        "requirement": "Restrict lethal means at home, engage family/NR safely, arrange early psychiatry review, and share 24/7 Tele-MANAS / crisis contact numbers."
+      }
+    ],
+    "prohibitedActions": [
+      "Threatening routine distress-overdose patients with arrest under repealed IPC 309.",
+      "Discharging immediately after gastric lavage without a documented psychiatric risk assessment and safety plan."
+    ],
+    "memoryTips": [
+      "Stabilize -> Presume Severe Stress (MHCA 115) -> Risk & Means Safety -> Written Follow-up + Tele-MANAS."
+    ],
+    "searchTokens": ["MHCA 115", "BNS 226", "IPC 309", "suicide attempt", "severe stress", "safety plan"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 Sec 115 · BNS 2023 Sec 226",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  }
+]

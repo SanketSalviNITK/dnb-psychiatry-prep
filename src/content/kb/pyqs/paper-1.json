@@ -1,0 +1,294 @@
+[
+  {
+    "id": "pyq-p1-01",
+    "packVersion": 1,
+    "paper": "Paper I",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper I)",
+    "topic": "Neurobiology of Schizophrenia",
+    "title": "Dopamine and Glutamate Hypotheses of Schizophrenia",
+    "frequencyTier": "high",
+    "subpartPattern": "5+5",
+    "totalMarks": 10,
+    "summary": "Schizophrenia involves presynaptic striatal dopamine hyperactivity driving positive symptoms alongside prefrontal dopamine deficits and cortical NMDA receptor hypofunction contributing to negative and cognitive symptoms.",
+    "memoryTips": [
+      "Think 'mesolimbic too high = positive, mesocortical too low = negative & cognitive'.",
+      "Link NMDA blockade on parvalbumin GABA interneurons to downstream glutamate surge and striatal dopamine rise.",
+      "Mention the therapeutic D2 occupancy window (~60–75% efficacy vs >80% EPS/prolactin rise)."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Describe the revised dopamine hypothesis of schizophrenia, linking major dopaminergic pathways to clinical symptom domains and antipsychotic effects.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p1-01-a1", "text": "Maps mesolimbic, mesocortical, nigrostriatal, and tuberoinfundibular pathways to symptom and side-effect profiles", "marks": 2 },
+          { "id": "p1-01-a2", "text": "Highlights revised emphasis on presynaptic striatal dopamine synthesis and release capacity", "marks": 1.5 },
+          { "id": "p1-01-a3", "text": "Explains D2 receptor occupancy thresholds (~60–75% response, >80% EPS) and salience dysregulation", "marks": 1.5 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Outline the glutamate/NMDA hypofunction model and explain how it integrates with dopamine dysregulation.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p1-01-b1", "text": "Explains hypofunction of NMDA receptors on cortical parvalbumin-positive GABAergic interneurons leading to pyramidal disinhibition", "marks": 2 },
+          { "id": "p1-01-b2", "text": "Cites pharmacological challenge evidence (ketamine/phencyclidine reproducing positive, negative, and cognitive symptoms)", "marks": 1.5 },
+          { "id": "p1-01-b3", "text": "Connects downstream glutamate projections to ventral tegmental area modulation of mesolimbic and mesocortical dopamine", "marks": 1.5 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a neat two-box pathway diagram: left box showing the four classic dopamine tracts with +/- arrows; right box showing Cortical Pyramidal -> Parvalbumin GABA (NMDA down) -> VTA -> Striatum/PFC loop.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Neurobiology Synthesis",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "Representative practice prompt authored in NBEMS Paper I style; verify weightage against current session bulletin."
+    }
+  },
+  {
+    "id": "pyq-p1-02",
+    "packVersion": 1,
+    "paper": "Paper I",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper I)",
+    "topic": "Limbic & Prefrontal Circuits in Mood",
+    "title": "Limbic-Cortical-Striatal-Pallidal-Thalamic Circuits in Emotion & Depression",
+    "frequencyTier": "high",
+    "subpartPattern": "3+3+4",
+    "totalMarks": 10,
+    "summary": "Mood regulation depends on balanced top-down control from the dorsolateral and ventromedial prefrontal cortex over hyper-reactive limbic nodes, particularly the amygdala and subgenual anterior cingulate cortex (sgACC).",
+    "memoryTips": [
+      "Remember 'PFC brakes, Amygdala accelerates': depression reflects weakened dorsal brakes and overactive ventral threat circuits.",
+      "Anchor sgACC (Brodmann area 25) as a core hub targeted in neuromodulation studies.",
+      "Distinguish dlPFC (cognitive control/executive function) from OFC/vmPFC (value appraisal and emotion modulation)."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Identify the key prefrontal subdivisions and specify their distinct roles in emotion regulation.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p1-02-a1", "text": "Defines dorsolateral prefrontal cortex (dlPFC) role in executive appraisal and cognitive control", "marks": 1 },
+          { "id": "p1-02-a2", "text": "Defines ventromedial PFC / orbitofrontal cortex (vmPFC/OFC) role in value assignment and extinction learning", "marks": 1 },
+          { "id": "p1-02-a3", "text": "Describes anterior cingulate cortex (especially dorsal vs rostral/subgenual sgACC, BA25) integration of conflict and affect", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Describe the limbic and subcortical nodes involved in affective processing and stress reactivity.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p1-02-b1", "text": "Outlines amygdala nuclei (basolateral input, central output) mediating salience, fear, and autonomic arousal", "marks": 1 },
+          { "id": "p1-02-b2", "text": "Explains hippocampus role in contextual gating and HPA-axis negative feedback", "marks": 1 },
+          { "id": "p1-02-b3", "text": "Mentions ventral striatum/nucleus accumbens in reward prediction and anhedonia", "marks": 1 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Relate circuit dysfunction to clinical manifestations and therapeutic targets in major depressive disorder.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p1-02-c1", "text": "Links hypoactive dlPFC and hyperactive sgACC/amygdala to rumination, negativity bias, and poor concentration", "marks": 1.5 },
+          { "id": "p1-02-c2", "text": "Links ventral striatal blunting to motivational anhedonia and HPA hyperactivity to hippocampal volume reduction", "marks": 1.5 },
+          { "id": "p1-02-c3", "text": "Connects circuit targets to CBT top-down reappraisal, left dlPFC rTMS, and investigational sgACC DBS", "marks": 1 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Sketch a clean dorsal-vs-ventral balance schematic: top box 'Dorsal Control (dlPFC/dACC) down', bottom box 'Ventral Affect (Amygdala/sgACC BA25) up', with arrows for CBT/rTMS.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Affective Neuroanatomy",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p1-03",
+    "packVersion": 1,
+    "paper": "Paper I",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper I)",
+    "topic": "Descriptive Psychopathology",
+    "title": "Formal Thought Disorder vs Disorders of Thought Content",
+    "frequencyTier": "high",
+    "subpartPattern": "2+4+4",
+    "totalMarks": 10,
+    "summary": "Precision in descriptive psychopathology separates how a person thinks and connects ideas (form) from what they believe or preoccupy over (content), which directly underpins accurate MSE reporting and diagnosis.",
+    "memoryTips": [
+      "Form = grammar and rails of the train; Content = cargo carried on the train.",
+      "Contrast obsession (intrusive, ego-dystonic, resisted) vs overvalued idea (understandable, dominant) vs delusion (fixed, false, unshared).",
+      "Always give a short clinical verbatim example for each phenomenon to earn full marks."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Define thought form and thought content, and clarify how stream (tempo/continuity) differs from form.",
+        "marks": 2,
+        "suggestedMinutes": 3.6,
+        "rubricItems": [
+          { "id": "p1-03-a1", "text": "Clearly distinguishes stream (speed/continuity such as flight or blocking) from form (logical structure/associations)", "marks": 1 },
+          { "id": "p1-03-a2", "text": "Defines content as the themes, beliefs, preoccupations, or ruminations expressed in thought", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Classify four major formal thought disorders with concise clinical examples and diagnostic associations.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p1-03-b1", "text": "Differentiates derailment/loosening of associations vs tangentiality with clear illustrative phrasing", "marks": 1 },
+          { "id": "p1-03-b2", "text": "Contrasts circumstantiality (eventually returns to goal) vs tangentiality (never returns to goal)", "marks": 1 },
+          { "id": "p1-03-b3", "text": "Defines word salad/schizophasia and neologisms accurately", "marks": 1 },
+          { "id": "p1-03-b4", "text": "Notes negative formal thought disorder (poverty of content of speech / alogia) and distinguishes it from poverty of speech", "marks": 1 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Differentiate obsession, overvalued idea, and delusion across key phenomenological criteria.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p1-03-c1", "text": "Compares sense of ownership/agency (self-generated vs alien) and resistance/ego-dystonicity", "marks": 1.5 },
+          { "id": "p1-03-c2", "text": "Compares conviction strength, cultural sharing, and modifiability by counter-evidence", "marks": 1.5 },
+          { "id": "p1-03-c3", "text": "Notes clinical edge cases (OCD with poor/absent insight vs delusional disorder; primary vs secondary delusions)", "marks": 1 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Include a crisp 3-column comparison table (Obsession | Overvalued Idea | Delusion) across rows: Ownership, Ego-dystonic, Insight, Resistance, Cultural Context, Example.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Descriptive Psychopathology",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p1-04",
+    "packVersion": 1,
+    "paper": "Paper I",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper I)",
+    "topic": "Principles of Psychometry",
+    "title": "Reliability, Validity, and Bias in Psychiatric Rating Scales",
+    "frequencyTier": "medium",
+    "subpartPattern": "3+3+4",
+    "totalMarks": 10,
+    "summary": "A psychometric instrument can be consistently reproducible (reliable) without measuring the true construct (valid), making both metrics plus cultural adaptation and rater-bias control essential in psychiatry research.",
+    "memoryTips": [
+      "Reliability is necessary for validity, never sufficient: a consistently off-target arrow cluster is reliable, not valid.",
+      "Use Cronbach's alpha for internal consistency and Cohen's kappa / ICC for inter-rater reliability.",
+      "Mention floor/ceiling effects, Halo effect, and social desirability bias on Indian cross-cultural translation."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Define reliability and describe three major subtypes with their statistical indices.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p1-04-a1", "text": "Explains test-retest reliability (temporal stability) and intra-class correlation (ICC) or Pearson r", "marks": 1 },
+          { "id": "p1-04-a2", "text": "Explains inter-rater reliability (Cohen's kappa for categorical, weighted kappa/ICC for ordinal/continuous)", "marks": 1 },
+          { "id": "p1-04-a3", "text": "Explains internal consistency (Cronbach's alpha / Kuder-Richardson 20) and item redundancy caution (>0.90)", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Differentiate content, criterion, and construct validity in psychiatric tool evaluation.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p1-04-b1", "text": "Defines face and content validity (expert panel coverage of clinical domain)", "marks": 1 },
+          { "id": "p1-04-b2", "text": "Contrasts concurrent vs predictive criterion validity against a reference standard", "marks": 1 },
+          { "id": "p1-04-b3", "text": "Explains convergent and discriminant construct validity (e.g., factor analysis / correlation matrix)", "marks": 1 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Discuss sources of measurement bias and steps required for valid Indian cross-cultural adaptation.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p1-04-c1", "text": "Identifies rater biases (halo, central tendency, leniency/severity) and respondent biases (social desirability, recall, acquiescence)", "marks": 1.5 },
+          { "id": "p1-04-c2", "text": "Outlines forward-translation, synthesis, blind back-translation, expert committee review, and cognitive pre-testing", "marks": 1.5 },
+          { "id": "p1-04-c3", "text": "Notes ROC curve sensitivity/specificity cut-off recalibration in the target clinical population", "marks": 1 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a 2x2 bullseye dartboard box showing High/Low Reliability vs High/Low Validity, plus a 5-step horizontal arrow chain for translation and validation.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Psychometry",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p1-05",
+    "packVersion": 1,
+    "paper": "Paper I",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper I)",
+    "topic": "Biostatistics & Clinical Trial Design",
+    "title": "Randomized Controlled Trials, Bias Mitigation, and Effect Size Interpretation",
+    "frequencyTier": "medium",
+    "subpartPattern": "2+8",
+    "totalMarks": 10,
+    "summary": "High-quality psychiatric trials prevent selection, performance, and attrition biases through concealed randomization, blinding, and intention-to-treat analysis, and should report clinical effect sizes alongside p-values.",
+    "memoryTips": [
+      "Random allocation protects against known and unknown confounders; allocation concealment prevents recruitment tampering.",
+      "NNT = 1 / ARR (always round up clinically); NNH = 1 / ARI.",
+      "Keep p-value distinct from clinical importance — always mention confidence intervals and Cohen's d."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "State the difference between statistical significance (p-value) and clinical significance in psychiatric trials.",
+        "marks": 2,
+        "suggestedMinutes": 3.6,
+        "rubricItems": [
+          { "id": "p1-05-a1", "text": "Defines p-value correctly (probability of observed or more extreme data assuming null hypothesis is true, not probability H0 is true)", "marks": 1 },
+          { "id": "p1-05-a2", "text": "Contrasts statistical significance in large samples with minimal clinically important difference (MCID) and 95% confidence intervals", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Describe key methodological safeguards in a psychiatric RCT, sample-size drivers, and clinically useful effect-size measures.",
+        "marks": 8,
+        "suggestedMinutes": 14.4,
+        "rubricItems": [
+          { "id": "p1-05-b1", "text": "Explains random sequence generation and allocation concealment (e.g., central IVRS/opaque envelopes) to reduce selection bias", "marks": 2 },
+          { "id": "p1-05-b2", "text": "Covers double-blinding, active placebo challenges in psychopharmacology, and rater training/CONSORT reporting", "marks": 2 },
+          { "id": "p1-05-b3", "text": "Explains Intention-to-Treat (ITT) vs Per-Protocol analysis and handling of high psychiatric dropout rates (MMRM/multiple imputation)", "marks": 2 },
+          { "id": "p1-05-b4", "text": "Lists sample-size inputs (alpha, power 1-beta, expected effect size, variance, attrition) and defines ARR, NNT, NNH, and Cohen's d", "marks": 2 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a compact CONSORT trial flow box (Assessed -> Randomized -> Allocated -> Follow-up -> Analyzed via ITT) beside a formula strip for ARR, NNT = 1/ARR, and Type I vs Type II error 2x2 table.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Biostatistics",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  }
+]

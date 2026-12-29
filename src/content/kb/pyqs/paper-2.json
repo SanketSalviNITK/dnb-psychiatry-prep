@@ -1,0 +1,290 @@
+[
+  {
+    "id": "pyq-p2-01",
+    "packVersion": 1,
+    "paper": "Paper II",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper II)",
+    "topic": "Treatment-Resistant Schizophrenia & Clozapine",
+    "title": "Criteria for TRS and Safe Clozapine Initiation, Monitoring & Side-Effect Management",
+    "frequencyTier": "high",
+    "subpartPattern": "2+4+4",
+    "totalMarks": 10,
+    "summary": "Treatment-resistant schizophrenia requires confirming two failed adequate antipsychotic trials with verified adherence before starting clozapine, supported by structured ANC, cardiac, metabolic, and bowel monitoring.",
+    "memoryTips": [
+      "TRRIP rule: 2 different antipsychotics, >=6 weeks each, adequate dose, confirmed adherence (>=80%).",
+      "Stop-now emergencies on clozapine: ANC <1,000/uL (or <500 in benign ethnic neutropenia), myocarditis, bowel obstruction, NMS.",
+      "Smoking induces CYP1A2 — quitting smoking sharply spikes clozapine levels."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Define treatment-resistant schizophrenia (TRS) using consensus criteria before declaring non-response.",
+        "marks": 2,
+        "suggestedMinutes": 3.6,
+        "rubricItems": [
+          { "id": "p2-01-a1", "text": "Specifies >=2 adequate trials of different antipsychotics at therapeutic dose for >=6 weeks each with persistent moderate-severe symptoms", "marks": 1 },
+          { "id": "p2-01-a2", "text": "Highlights ruling out pseudo-resistance (non-adherence, substance use, CYP interactions, wrong diagnosis) via plasma levels or LAI check", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Outline baseline workup, titration principles, and haematological monitoring thresholds for clozapine.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p2-01-b1", "text": "Lists baseline CBC/ANC, ECG/QTc, troponin/CRP, metabolic panel, weight/BMI, and bowel habit assessment", "marks": 1.5 },
+          { "id": "p2-01-b2", "text": "Gives safe slow titration (e.g., 12.5 mg OD/BD with gradual increases) monitoring orthostasis and sedation; notes re-titration after >48h missed doses", "marks": 1 },
+          { "id": "p2-01-b3", "text": "Details weekly x18w, fortnightly x34w, then monthly CBC/ANC schedule and action zones (normal >=1,500; moderate 1,000–1,499; critical <1,000 /uL)", "marks": 1.5 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Describe major non-haematological adverse effects of clozapine and practical ward management.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p2-01-c1", "text": "Covers myocarditis (first 4–8 weeks, fever/tachycardia/chest pain, CRP & troponin) and cardiomyopathy", "marks": 1.5 },
+          { "id": "p2-01-c2", "text": "Covers gastrointestinal hypomotility/paralytic ileus prevention, sialorrhoea, and dose-related seizures (valproate prophylaxis consider >600 mg/day or level >600–1,000 ug/L)", "marks": 1.5 },
+          { "id": "p2-01-c3", "text": "Notes metabolic syndrome management (metformin option) and smoking/CYP1A2 dose impact", "marks": 1 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Include a clean ANC traffic-light monitoring box (Green >=1,500 | Amber 1,000–1,499 | Red <1,000 /uL) and a '48-hour missed dose -> restart low' reminder callout.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 CPG · Maudsley Prescribing Principles",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p2-02",
+    "packVersion": 1,
+    "paper": "Paper II",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper II)",
+    "topic": "Bipolar Maintenance & Lithium Toxicity",
+    "title": "Lithium Maintenance Monitoring and Recognition & Management of Toxicity",
+    "frequencyTier": "high",
+    "subpartPattern": "5+5",
+    "totalMarks": 10,
+    "summary": "Lithium remains the benchmark mood stabilizer for bipolar relapse prevention and suicide-risk reduction, but its narrow therapeutic window necessitates 12-hour trough checks and rapid recognition of renal- or drug-triggered toxicity.",
+    "memoryTips": [
+      "Draw blood strictly 12 hours after the last evening dose (trough), 5 days after a dose change.",
+      "Toxicity ladder: >1.2–1.5 GI/coarse tremor -> 1.5–2.0 ataxia/slurred speech/nystagmus -> >2.5 seizures/coma/dialysis trigger.",
+      "Avoid the classic drug-interaction trio: NSAIDs, thiazide diuretics, and ACEi/ARBs."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Outline pre-lithium evaluation, target serum trough levels across phases, and long-term organ surveillance.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p2-02-a1", "text": "Lists baseline eGFR/creatinine, electrolytes, TSH/T4, calcium, ECG (if >40y or cardiac risk), BMI, and pregnancy test in reproductive-age women", "marks": 1.5 },
+          { "id": "p2-02-a2", "text": "States acute mania range (~0.8–1.2 mEq/L) vs maintenance (~0.6–0.8 mEq/L; lower ~0.4–0.6 mEq/L in older adults) at 12-hour trough", "marks": 2 },
+          { "id": "p2-02-a3", "text": "Schedules 3–6 monthly lithium level, renal function/eGFR, TSH, and serum calcium (hyperparathyroidism screening) plus nephrogenic DI counseling", "marks": 1.5 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Detail clinical grading, precipitating factors, and acute emergency management of lithium toxicity.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p2-02-b1", "text": "Lists precipitants: dehydration, vomiting/diarrhea, low-sodium intake, acute kidney injury, NSAIDs, thiazides, ACE inhibitors/ARBs", "marks": 1.5 },
+          { "id": "p2-02-b2", "text": "Grades mild (nausea, diarrhea, coarse tremor), moderate (ataxia, dysarthria, confusion, hyperreflexia), and severe (seizures, stupor, arrhythmias, coma)", "marks": 1.5 },
+          { "id": "p2-02-b3", "text": "Covers emergency care: stop lithium, IV isotonic 0.9% saline hydration, serial levels/electrolytes/ECG, avoid forced loop diuretics, and haemodialysis indications (e.g., severe neurotoxicity, renal failure, level >4.0 mEq/L or >2.5 with clinical toxicity)", "marks": 2 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a horizontal lithium serum concentration bar (0.4–0.6 elderly | 0.6–0.8 maint | 0.8–1.2 acute | 1.5+ toxic | >2.5–4.0 dialysis consideration) with key red-flag symptoms underneath.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Bipolar CPG · Toxicology Consensus",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p2-03",
+    "packVersion": 1,
+    "paper": "Paper II",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper II)",
+    "topic": "OCD Neurobiology & Management",
+    "title": "CSTC Circuitry, SSRI Optimization, and ERP in Obsessive-Compulsive Disorder",
+    "frequencyTier": "high",
+    "subpartPattern": "3+3+4",
+    "totalMarks": 10,
+    "summary": "OCD is anchored in hyperactivity of the cortico-striato-thalamo-cortical (CSTC) error-detection loop; optimal first-line care combines higher-dose, longer-duration SSRIs with structured exposure and response prevention (ERP).",
+    "memoryTips": [
+      "Think CSTC loop stuck on 'something is wrong': OFC -> Caudate -> Thalamus -> back to OFC.",
+      "OCD SSRIs need 'high dose, longer wait': often upper licensed doses for 10–12 weeks before calling failure.",
+      "ERP rule: provoke feared stimulus in graded steps and block neutralizing rituals until habituation/expectancy violation occurs."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Explain the cortico-striato-thalamo-cortical (CSTC) model of OCD including direct vs indirect pathways.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p2-03-a1", "text": "Traces OFC/ACC -> striatum (caudate/ventral striatum) -> globus pallidus -> thalamus -> cortex loop", "marks": 1.5 },
+          { "id": "p2-03-a2", "text": "Explains excess direct-pathway tone over indirect braking causing persistent error signal and repetitive rituals", "marks": 1.5 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Outline pharmacological management from first-line SSRIs to refractory augmentation strategies.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p2-03-b1", "text": "States first-line SSRIs titrated to higher anti-obsessional doses over an adequate 10–12 week trial", "marks": 1 },
+          { "id": "p2-03-b2", "text": "Includes switching SSRI or clomipramine (monitoring anticholinergic/cardiac/seizure risks) for partial/non-response", "marks": 1 },
+          { "id": "p2-03-b3", "text": "Mentions low-dose antipsychotic augmentation (e.g., risperidone/aripiprazole, especially with tics) and glutamatergic/neuromodulation options", "marks": 1 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Describe the principles and practical delivery of Exposure and Response Prevention (ERP) in OCD.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p2-03-c1", "text": "Explains functional assessment (triggers, obsessions, overt and covert mental compulsions, avoidance)", "marks": 1 },
+          { "id": "p2-03-c2", "text": "Details building a SUDS-rated graded hierarchy (in vivo and imaginal exposures)", "marks": 1.5 },
+          { "id": "p2-03-c3", "text": "Explains response prevention, inhibitory learning/expectancy violation, homework, and involving family to reduce accommodation", "marks": 1.5 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw the closed circular CSTC loop with Direct (+) vs Indirect (-) arrows, plus a small ascending SUDS ladder (20 -> 50 -> 80) beside 'Block Ritual'.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 OCD CPG · ICD-11 Synthesis",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p2-04",
+    "packVersion": 1,
+    "paper": "Paper II",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper II)",
+    "topic": "Alcohol Withdrawal & Delirium Tremens",
+    "title": "Timeline, Severity Assessment, and Evidence-Based Management of Alcohol Withdrawal & DT",
+    "frequencyTier": "high",
+    "subpartPattern": "2+4+4",
+    "totalMarks": 10,
+    "summary": "Alcohol withdrawal progresses predictably from autonomic tremor (6–12h) to seizures (12–48h) and potentially fatal delirium tremens (48–96h), demanding proactive thiamine before glucose and symptom-triggered benzodiazepines.",
+    "memoryTips": [
+      "Always give parenteral thiamine BEFORE dextrose to prevent precipitating Wernicke encephalopathy.",
+      "Timeline mnemonic: 6h tremor -> 12–24h alcoholic hallucinosis -> 12–48h seizures -> 48–96h Delirium Tremens.",
+      "Prefer lorazepam (LOT: Lorazepam, Oxazepam, Temazepam) in cirrhosis or severe hepatic impairment."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Outline the clinical timeline of alcohol withdrawal syndromes from minor withdrawal to delirium tremens.",
+        "marks": 2,
+        "suggestedMinutes": 3.6,
+        "rubricItems": [
+          { "id": "p2-04-a1", "text": "Lists onset windows for uncomplicated tremor/autonomic signs (6–12h) and alcoholic hallucinosis (12–24h/48h)", "marks": 1 },
+          { "id": "p2-04-a2", "text": "Lists withdrawal seizures (12–48h) and delirium tremens peak (48–96h, up to 5–7 days)", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Describe risk stratification, CIWA-Ar monitoring, and choice of benzodiazepine regimen.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p2-04-b1", "text": "Identifies high-risk predictors: prior DT/seizures, medical comorbidity, tachycardia/fever, hyponatremia, thrombocytopenia, hypomagnesemia", "marks": 1 },
+          { "id": "p2-04-b2", "text": "Explains CIWA-Ar thresholds (<8–10 mild, 10–19 moderate, >=20 severe) and notes caveat that DT/delirium reduces verbal reliability", "marks": 1 },
+          { "id": "p2-04-b3", "text": "Compares symptom-triggered vs fixed-taper dosing and diazepam/chlordiazepoxide vs lorazepam/oxazepam in liver disease or elderly patients", "marks": 2 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Detail emergency management of delirium tremens, Wernicke prevention, and supportive stabilization.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p2-04-c1", "text": "Specifies high-dose parenteral thiamine prophylaxis (and Wernicke triad treatment doses) strictly prior to IV glucose", "marks": 1.5 },
+          { "id": "p2-04-c2", "text": "Covers aggressive titrated benzodiazepines for calm-but-arousable sedation, phenobarbital/ICU escalation for refractory DT, and avoiding antipsychotic monotherapy", "marks": 1.5 },
+          { "id": "p2-04-c3", "text": "Covers hydration, electrolyte repletion (potassium, magnesium, phosphate), sepsis/trauma/head-injury workup, and quiet well-lit monitoring", "marks": 1 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a horizontal 0h–120h withdrawal timeline bar showing tremor, hallucinosis, seizures, and DT peak zone, with a bold box stating 'Parenteral Thiamine -> THEN Glucose'.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Addiction Emergencies",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p2-05",
+    "packVersion": 1,
+    "paper": "Paper II",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper II)",
+    "topic": "Major Depressive Disorder & ICD-11 vs DSM-5-TR",
+    "title": "ICD-11 vs DSM-5-TR Diagnostic Shifts in Depression and Stepped Management",
+    "frequencyTier": "emerging",
+    "subpartPattern": "5+5",
+    "totalMarks": 10,
+    "summary": "ICD-11 reorganizes depressive symptoms into three clinically intuitive clusters (affective, cognitive-behavioural, neurovegetative) with hopelessness highlighted and dimensional specifiers, while acute management aligns severity with psychotherapy and pharmacotherapy.",
+    "memoryTips": [
+      "ICD-11 needs >=5 of 10 symptoms across 3 clusters including at least 1 affective symptom (sad mood or anhedonia).",
+      "Unique ICD-11 symptom cluster twist: 'hopelessness' is explicitly listed in the cognitive-behavioural cluster.",
+      "Always screen bipolar history and suicide risk before starting antidepressant monotherapy."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Compare ICD-11 and DSM-5-TR diagnostic frameworks for a depressive episode, highlighting specifiers and grief handling.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p2-05-a1", "text": "Compares 2-week duration and symptom count (ICD-11 >=5/10 across 3 clusters incl. affective cluster; DSM-5-TR >=5/9 incl. depressed mood or anhedonia)", "marks": 2 },
+          { "id": "p2-05-a2", "text": "Notes ICD-11 inclusion of hopelessness, removal of rigid ICD-10 somatic/non-somatic tally, and dimensional qualifiers (with anxious distress, melancholia, psychotic features)", "marks": 1.5 },
+          { "id": "p2-05-a3", "text": "Contrasts bereavement handling and separates Prolonged Grief Disorder in both systems", "marks": 1.5 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Outline stepped clinical management of adult depressive episodes including acute, continuation, and maintenance phases.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p2-05-b1", "text": "Matches mild depression to structured psychotherapy/behavioural activation and moderate-to-severe depression to SSRI/SNRI plus psychotherapy", "marks": 2 },
+          { "id": "p2-05-b2", "text": "Covers pre-treatment bipolar and suicide screening, early activation/agitation monitoring, and 4–6 week adequacy review", "marks": 1.5 },
+          { "id": "p2-05-b3", "text": "Defines continuation (6–9 months after remission) vs longer maintenance for recurrent/severe/psychotic episodes and taper guidance", "marks": 1.5 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Include a side-by-side table comparing ICD-11 vs DSM-5-TR (Symptom Pool, Mandatory Core, Hopelessness, Bereavement, Qualifiers/Specifiers).",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "WHO ICD-11 CDDR · DSM-5-TR · IPS 2025 Depression CPG",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  }
+]

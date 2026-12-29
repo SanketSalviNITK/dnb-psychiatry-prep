@@ -1,0 +1,746 @@
+[
+  {
+    "id": "ward-clozapine",
+    "packVersion": 1,
+    "category": "psychopharm_emergency",
+    "title": "Clozapine ANC & Safety Monitoring",
+    "subtitle": "Hematological zones, schedule, myocarditis & 48h rule",
+    "summary": "Gold-standard antipsychotic for TRS requiring structured ANC surveillance, early myocarditis detection (weeks 1–8), bowel-motility care, and re-titration after >48h missed doses.",
+    "keyRows": [
+      { "label": "CBC / ANC schedule", "value": "Weekly x18w -> Fortnightly x34w -> Monthly thereafter", "tone": "normal" },
+      { "label": "Normal / Green ANC", "value": ">=1,500 /uL (routine monitoring)", "tone": "calm" },
+      { "label": "Moderate / Amber ANC", "value": "1,000–1,499 /uL — check infection, intensify CBC frequency", "tone": "caution" },
+      { "label": "Critical / Red ANC", "value": "<1,000 /uL (<500 confirmed BEN) — STOP immediately", "tone": "critical" },
+      { "label": "Missed dose >48 hours", "value": "Restart at 12.5 mg OD/BD and re-titrate safely", "tone": "critical" },
+      { "label": "Early myocarditis check", "value": "Weeks 1–8: baseline & weekly CRP/troponin if fever/HR spike", "tone": "caution" }
+    ],
+    "clinicalPearls": [
+      "Smoking induces CYP1A2: abrupt smoking cessation can markedly increase clozapine levels and trigger seizures or sedation.",
+      "Proactively prevent severe constipation/ileus with hydration, fibre, and scheduled laxatives.",
+      "Benign ethnic neutropenia (BEN) carries lower ANC cutoffs — confirm with haematology before interrupting."
+    ],
+    "memoryTips": [
+      "Three C's of clozapine vigilance: Counts (ANC), Cardiac (myocarditis), Constipation (ileus).",
+      "18w -> 34w -> Monthly adds neatly to 52 weeks (1 full year) before monthly checks."
+    ],
+    "searchTokens": ["clozapine", "ANC", "neutropenia", "agranulocytosis", "myocarditis", "48h", "CYP1A2", "TRS"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Schizophrenia CPG · Maudsley Principles",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "Verify exact local registry ANC hold/stop bands against institutional protocol."
+    }
+  },
+  {
+    "id": "ward-lithium",
+    "packVersion": 1,
+    "category": "psychopharm_emergency",
+    "title": "Lithium Levels & Toxicity",
+    "subtitle": "12-hour trough ranges, organ monitoring & emergency triggers",
+    "summary": "Narrow therapeutic index mood stabilizer that reduces suicide risk in bipolar disorder; check 12-hour troughs and watch NSAID, diuretic, and dehydration toxicity triggers.",
+    "keyRows": [
+      { "label": "Blood draw timing", "value": "12 hours after evening dose (5 days post-change)", "tone": "normal" },
+      { "label": "Elderly / Maintenance", "value": "0.4–0.6 mEq/L (elderly) | 0.6–0.8 mEq/L (adult maint)", "tone": "calm" },
+      { "label": "Acute mania target", "value": "0.8–1.2 mEq/L", "tone": "normal" },
+      { "label": "Mild toxicity", "value": "1.2–1.5 mEq/L — nausea, diarrhea, coarse tremor", "tone": "caution" },
+      { "label": "Moderate-Severe toxicity", "value": "1.5–2.5+ mEq/L — ataxia, dysarthria, confusion, seizures", "tone": "critical" },
+      { "label": "Dialysis trigger", "value": "Level >4.0 (or >2.5 + clinical toxicity / AKI)", "tone": "critical" }
+    ],
+    "clinicalPearls": [
+      "NSAIDs, thiazide diuretics, and ACEi/ARBs reduce renal lithium clearance — warn patients explicitly.",
+      "Routine labs every 3–6 months: Lithium level, eGFR/creatinine, TSH, and serum calcium.",
+      "Treat toxicity with STOP lithium + IV 0.9% saline + serial levels/ECG; avoid forced loop diuretics."
+    ],
+    "memoryTips": [
+      "12h trough · Check 4 labs (Li, Kidney, Thyroid, Calcium).",
+      "Coarse tremor + unsteady gait + slurred speech = Toxicity until proven otherwise."
+    ],
+    "searchTokens": ["lithium", "trough", "0.6", "0.8", "1.2", "toxicity", "dialysis", "NSAID"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Bipolar CPG · Toxicology Synthesis",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-valproate",
+    "packVersion": 1,
+    "category": "psychopharm_emergency",
+    "title": "Valproate Monitoring & Teratogenicity",
+    "subtitle": "Levels, LFT/platelets & reproductive-age safety",
+    "summary": "Effective broad-spectrum mood stabilizer for mania and mixed states, but carries the highest teratogenic and neurodevelopmental risk in women of childbearing potential.",
+    "keyRows": [
+      { "label": "Target serum level", "value": "50–100 (up to 125) ug/mL (12h trough)", "tone": "normal" },
+      { "label": "Baseline labs", "value": "LFT, CBC/platelets, weight/BMI, pregnancy test", "tone": "normal" },
+      { "label": "Reproductive-age risk", "value": "~10%+ major congenital defects; 30–40% neurodevelopmental risk", "tone": "critical" },
+      { "label": "Hyperammonaemia cue", "value": "Check ammonia if drowsy/confused even with normal LFTs", "tone": "caution" },
+      { "label": "Rare severe alerts", "value": "Hepatotoxicity, acute pancreatitis, severe thrombocytopenia", "tone": "critical" }
+    ],
+    "clinicalPearls": [
+      "Valproate inhibits lamotrigine glucuronidation — cut lamotrigine dose in half and titrate extra slowly if combined.",
+      "Avoid routinely in females of childbearing potential; if strictly unavoidable, document contraception, testing, and annual consent.",
+      "Screen for weight gain, alopecia, benign tremor, and polycystic ovary syndrome features."
+    ],
+    "memoryTips": [
+      "Valproate double-hit in pregnancy: Structural (neural tube) + Cognitive (IQ drop).",
+      "Normal LFT + sleepy patient on valproate -> check serum ammonia!"
+    ],
+    "searchTokens": ["valproate", "divalproex", "teratogenicity", "NTD", "ammonia", "platelets", "PCOS"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Bipolar CPG · Safety Reference",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-ap-qtc-metabolic",
+    "packVersion": 1,
+    "category": "psychopharm_emergency",
+    "title": "Antipsychotics: QTc & Metabolic Monitoring",
+    "subtitle": "Cardiometabolic schedule and Torsades risk cutoffs",
+    "summary": "Prevents premature cardiovascular mortality and sudden arrhythmia through systematic baseline/serial weight, glucose, lipid, and QTc surveillance.",
+    "keyRows": [
+      { "label": "Weight / BMI / Waist", "value": "Baseline, 4w, 8w, 12w, then quarterly/annual", "tone": "normal" },
+      { "label": "BP, Fasting Glucose, Lipids", "value": "Baseline, 12w, then annual (more often if elevated)", "tone": "normal" },
+      { "label": "Higher metabolic burden", "value": "Clozapine, Olanzapine > Quetiapine, Risperidone", "tone": "caution" },
+      { "label": "Lower metabolic burden", "value": "Aripiprazole, Lurasidone, Ziprasidone, Cariprazine", "tone": "calm" },
+      { "label": "QTc critical ceiling", "value": ">500 ms or >60 ms jump from baseline -> act immediately", "tone": "critical" }
+    ],
+    "clinicalPearls": [
+      "Highest QTc prolongation risk: thioridazine, IV haloperidol, ziprasidone, sertindole (avoid combining QTc prolongers).",
+      "Always correct hypokalaemia and hypomagnesaemia when QTc rises.",
+      "Prolactin monitoring is symptom-guided (galactorrhoea, amenorrhoea, sexual dysfunction), especially on risperidone/amisulpride."
+    ],
+    "memoryTips": [
+      "Metabolic timeline: Weight 4–8–12w · Labs at 12w & yearly.",
+      "500 ms / +60 ms rule triggers drug stop/switch + K+/Mg2+ correction."
+    ],
+    "searchTokens": ["QTc", "500 ms", "Torsades", "metabolic syndrome", "olanzapine", "aripiprazole", "prolactin"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Schizophrenia CPG · Cardiometabolic Safety",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-nms",
+    "packVersion": 1,
+    "category": "psychopharm_emergency",
+    "title": "Neuroleptic Malignant Syndrome (NMS)",
+    "subtitle": "FEVER triad, CK spikes & ICU rescue steps",
+    "summary": "Life-threatening idiosyncratic reaction to dopamine-receptor blockade marked by hyperthermia, lead-pipe rigidity, autonomic instability, altered sensorium, and high CK.",
+    "keyRows": [
+      { "label": "Typical onset", "value": "Days to 2 weeks after antipsychotic start/dose jump", "tone": "caution" },
+      { "label": "Core features (FEVER)", "value": "Fever, Encephalopathy, Vitals labile, Elevated CK, Rigidity", "tone": "critical" },
+      { "label": "Motor tone & reflexes", "value": "Diffuse lead-pipe rigidity + bradyreflexia", "tone": "critical" },
+      { "label": "Key labs", "value": "Marked CK rise (>1,000+ U/L), high WBC, low serum iron", "tone": "caution" },
+      { "label": "Immediate action", "value": "STOP all D2 blockers + ICU hydration/cooling + renal watch", "tone": "critical" },
+      { "label": "Rescue options", "value": "Lorazepam, bromocriptine, dantrolene; ECT if refractory", "tone": "normal" }
+    ],
+    "clinicalPearls": [
+      "Do not forget non-psychiatric D2 blockers such as metoclopramide or prochlorperazine.",
+      "Always exclude meningitis, encephalitis, sepsis, and heat stroke before settling on NMS.",
+      "Wait at least 2 weeks post-resolution before cautious re-challenge with a lower-potency agent if clinically necessary."
+    ],
+    "memoryTips": [
+      "FEVER + lead-pipe + low iron + high CK = NMS."
+    ],
+    "searchTokens": ["NMS", "neuroleptic malignant", "CK", "lead-pipe", "bromocriptine", "dantrolene"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS Psychiatry Emergencies · Clinical Synthesis",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-serotonin-vs-nms",
+    "packVersion": 1,
+    "category": "psychopharm_emergency",
+    "title": "Serotonin Syndrome vs NMS",
+    "subtitle": "Fast bedside differentiation using onset, reflexes & clonus",
+    "summary": "Serotonin syndrome evolves rapidly (<24h) with neuromuscular excitation (clonus, hyperreflexia, myoclonus), whereas NMS evolves over days with slow lead-pipe rigidity and low reflexes.",
+    "keyRows": [
+      { "label": "Trigger", "value": "SS: serotonergics (SSRI+linezolid/tramadol/MAOI) | NMS: D2 blockers", "tone": "normal" },
+      { "label": "Onset speed", "value": "SS: <24 hours (rapid) | NMS: days–weeks (gradual)", "tone": "caution" },
+      { "label": "Reflexes / Clonus", "value": "SS: hyperreflexia + inducible/ocular clonus | NMS: hyporeflexia", "tone": "critical" },
+      { "label": "Muscle tone", "value": "SS: hypertonia > legs | NMS: universal lead-pipe rigidity", "tone": "normal" },
+      { "label": "Pupils / Gut", "value": "SS: dilated + hyperactive bowel sounds | NMS: normal/variable", "tone": "normal" },
+      { "label": "Targeted antidote", "value": "SS: stop agents + benzos + cyproheptadine | NMS: bromocriptine/dantrolene", "tone": "calm" }
+    ],
+    "clinicalPearls": [
+      "Hunter Serotonin Toxicity Criteria rely heavily on spontaneous, inducible, or ocular clonus plus agitation/diaphoresis/hyperthermia.",
+      "Avoid bromocriptine/dantrolene in pure Serotonin Syndrome; avoid succinylcholine if high CK/hyperkalaemia.",
+      "Watch hidden Indian ward triggers: tramadol, linezolid, dextromethorphan, triptans, and St John's wort."
+    ],
+    "memoryTips": [
+      "SS = Speedy + Shaky (clonus/hyperreflexia). NMS = Slow + Stiff (lead-pipe/hyporeflexia)."
+    ],
+    "searchTokens": ["serotonin syndrome", "NMS", "clonus", "Hunter criteria", "cyproheptadine", "tramadol", "linezolid"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS Psychiatry Emergencies · Differential Matrix",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-catatonia",
+    "packVersion": 1,
+    "category": "psychopharm_emergency",
+    "title": "Catatonia: Lorazepam Challenge & Bush-Francis",
+    "subtitle": "Bedside signs, lorazepam test & malignant catatonia",
+    "summary": "A treatable psychomotor syndrome across mood, psychotic, medical, and autoimmune disorders; benzodiazepines and modified ECT remain first-line while potent D2 blockers risk worsening.",
+    "keyRows": [
+      { "label": "BFCRS screen", "value": "First 14 items screen (>=2 positive = suspect catatonia); 23 total score", "tone": "normal" },
+      { "label": "Hallmark signs", "value": "Stupor, mutism, staring, posturing, waxy flexibility, negativism, echophenomena", "tone": "normal" },
+      { "label": "Lorazepam challenge", "value": "1–2 mg IV/IM; re-score in 5–10 min (expect >=50% drop)", "tone": "calm" },
+      { "label": "Malignant red flags", "value": "Fever, autonomic instability, rigidity -> urgent modified ECT", "tone": "critical" },
+      { "label": "Medication warning", "value": "Avoid high-potency D2 blockers (NMS precipitation risk)", "tone": "critical" }
+    ],
+    "clinicalPearls": [
+      "Most adult catatonia is linked to mood disorders (mania/depression) or medical/autoimmune illness, not just schizophrenia.",
+      "Always provide hydration, nutrition, turning, and DVT prophylaxis in stuporous patients.",
+      "Always screen anti-NMDAR encephalitis in young patients with subacute catatonia + psychosis/seizures."
+    ],
+    "memoryTips": [
+      "Bush-Francis 14/23: >=2 of first 14 triggers full 23-item scoring + lorazepam test."
+    ],
+    "searchTokens": ["catatonia", "Bush-Francis", "BFCRS", "lorazepam challenge", "waxy flexibility", "ECT"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS Psychiatry Emergencies · Catatonia Synthesis",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-alcohol-dt",
+    "packVersion": 1,
+    "category": "psychopharm_emergency",
+    "title": "Alcohol Withdrawal & Delirium Tremens",
+    "subtitle": "Timeline, thiamine-before-glucose & liver-safe benzos",
+    "summary": "Time-sensitive withdrawal progression peaking in Delirium Tremens (48–96h); parenteral thiamine precedes dextrose and symptom-triggered benzodiazepines save lives.",
+    "keyRows": [
+      { "label": "6–12 hours", "value": "Minor withdrawal: tremor, sweating, anxiety, tachycardia", "tone": "normal" },
+      { "label": "12–24 / 48 hours", "value": "Alcoholic hallucinosis (clear sensorium) & withdrawal seizures", "tone": "caution" },
+      { "label": "48–96 hours (peak)", "value": "Delirium Tremens: confusion, hallucinations, fever, autonomic storm", "tone": "critical" },
+      { "label": "Wernicke rule", "value": "High-dose parenteral THIAMINE BEFORE any IV glucose", "tone": "critical" },
+      { "label": "Benzodiazepine choice", "value": "Diazepam/chlordiazepoxide (healthy liver) | Lorazepam/oxazepam (cirrhosis/elderly)", "tone": "calm" }
+    ],
+    "clinicalPearls": [
+      "Replete magnesium, potassium, and phosphate proactively alongside thiamine.",
+      "Do NOT treat DT with antipsychotic monotherapy — antipsychotics lower seizure threshold and fail to replace GABA tone.",
+      "Phenobarbital/ICU protocol may be needed for benzodiazepine-refractory DT."
+    ],
+    "memoryTips": [
+      "LOT in bad Liver: Lorazepam, Oxazepam, Temazepam (glucuronidation only).",
+      "6 -> 12–48 -> 48–96 hours (Tremor -> Seizure -> DT)."
+    ],
+    "searchTokens": ["alcohol withdrawal", "delirium tremens", "DT", "thiamine", "Wernicke", "lorazepam", "CIWA"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS Addiction Emergencies · Clinical Synthesis",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-ect-rtms",
+    "packVersion": 1,
+    "category": "psychopharm_emergency",
+    "title": "ECT & rTMS Quick Parameters",
+    "subtitle": "MHCA Sec 95, electrode placements & rTMS montage",
+    "summary": "Core neuromodulation comparison covering modified ECT seizure targets and legal rules alongside non-convulsive left/right dlPFC rTMS parameters.",
+    "keyRows": [
+      { "label": "MHCA 2017 Sec 95", "value": "Unmodified ECT strictly BANNED; minor ECT needs prior MHRB approval", "tone": "critical" },
+      { "label": "ECT placements", "value": "Bitemporal (fastest, x1.5 ST) | RUL ultra-brief (spares memory, x5–6 ST)", "tone": "normal" },
+      { "label": "Adequate ECT seizure", "value": "Generally >=20–25s EEG quality; >120s prolonged -> IV lorazepam", "tone": "caution" },
+      { "label": "rTMS left dlPFC", "value": "High-frequency (10 Hz) or iTBS — excitatory (first-line depression)", "tone": "calm" },
+      { "label": "rTMS right dlPFC", "value": "Low-frequency (1 Hz) — inhibitory alternative", "tone": "normal" }
+    ],
+    "clinicalPearls": [
+      "No absolute contraindications to ECT — weigh recent MI, raised ICP, and unstable aneurysms with anaesthesia.",
+      "Hold/reduce morning benzodiazepines and review anticonvulsants before ECT; place BP cuff before succinylcholine.",
+      "Screen metallic head implants and cochlear implants before rTMS."
+    ],
+    "memoryTips": [
+      "RUL = Remember better; Bitemporal = Better speed in emergencies.",
+      "rTMS: Left = Lift (10 Hz / iTBS); Right = Relax (1 Hz)."
+    ],
+    "searchTokens": ["ECT", "MHCA 95", "rTMS", "iTBS", "dlPFC", "bitemporal", "RUL", "seizure threshold"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 Sec 95 · Interventional Psychiatry",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "MHCA Sec 95 prohibition is primary-verified; stimulation parameters are exam-prep synthesis pending SME sign-off."
+    }
+  },
+  {
+    "id": "ward-suicide-triage",
+    "packVersion": 1,
+    "category": "psychopharm_emergency",
+    "title": "Acute Suicide Risk Triage & Safety Plan",
+    "subtitle": "Structured risk inquiry, means restriction & Indian legal frame",
+    "summary": "Systematic assessment separates passive ideation from imminent intent/plan while combining lethal-means restriction, safe observation, and compassionate MHCA Sec 115 care.",
+    "keyRows": [
+      { "label": "High imminent risk", "value": "Active intent + specific plan + access to lethal means + recent attempt", "tone": "critical" },
+      { "label": "Top modifiable drivers", "value": "Uncontrolled depression/psychosis, substance intoxication, severe insomnia, agitation", "tone": "caution" },
+      { "label": "Immediate intervention", "value": "1:1 safe observation, remove sharp/hanging/tablet access, consider admission", "tone": "critical" },
+      { "label": "Legal context", "value": "MHCA 2017 Sec 115 (care, severe stress) | BNS 226 (public-servant coercion only)", "tone": "normal" },
+      { "label": "Evidence-based care", "value": "Lithium (BPAD), clozapine (TRS), collaborative safety plan, Tele-MANAS", "tone": "calm" }
+    ],
+    "clinicalPearls": [
+      "Asking directly about suicidal thoughts does NOT plant the idea — it opens life-saving care.",
+      "Never rely on 'no-suicide contracts' as a substitute for risk assessment and real safety planning.",
+      "Always involve caregivers in removing pesticides, stored tablets, and lethal means from the home."
+    ],
+    "memoryTips": [
+      "Ask 4 things directly: Desire -> Plan -> Means -> Intent/Preparation."
+    ],
+    "searchTokens": ["suicide risk", "triage", "safety plan", "MHCA 115", "BNS 226", "means restriction"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 Sec 115 · Suicide Prevention Practice",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "MHCA 115/BNS 226 legal framework is primary-verified; triage steps are exam-prep synthesis pending SME review."
+    }
+  },
+  {
+    "id": "ward-scale-panss",
+    "packVersion": 1,
+    "category": "rating_scale",
+    "title": "PANSS (Positive & Negative Syndrome Scale)",
+    "subtitle": "30 items · 30–210 range · schizophrenia severity & response",
+    "summary": "Gold-standard structured clinician scale measuring positive, negative, and general psychopathology symptom severity in schizophrenia over the past week.",
+    "keyRows": [
+      { "label": "Items & Scoring", "value": "30 items, each scored 1 (absent) to 7 (extreme)", "tone": "normal" },
+      { "label": "Subscales", "value": "Positive P1–P7 (7–49) | Negative N1–N7 (7–49) | General G1–G16 (16–112)", "tone": "normal" },
+      { "label": "Total score range", "value": "30 to 210 (minimum is 30, NOT 0!)", "tone": "caution" },
+      { "label": "Floor-corrected % change", "value": "(Baseline - Follow-up) / (Baseline - 30) x 100", "tone": "calm" },
+      { "label": "Admin time / Window", "value": "~30–45 minutes · past 7 days", "tone": "normal" }
+    ],
+    "clinicalPearls": [
+      "Common viva trap: forgetting to subtract 30 when reporting percent improvement from baseline.",
+      "Item P4/P7 vs N1/N4 shifts guide whether residual distress reflects positive psychosis, EPS, or primary deficit."
+    ],
+    "memoryTips": [
+      "7 + 7 + 16 = 30 items · Scale starts at 1, so floor = 30, ceiling = 210."
+    ],
+    "searchTokens": ["PANSS", "rating scale", "30-210", "positive", "negative", "general"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Standard Psychiatric Rating Scales · Psychometry",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-scale-hamd",
+    "packVersion": 1,
+    "category": "rating_scale",
+    "title": "HAM-D / HDRS (Hamilton Depression Rating Scale)",
+    "subtitle": "17-item standard · severity bands & remission cutoff",
+    "summary": "Clinician-rated benchmark emphasizing somatic, sleep, anxiety, and melancholic symptoms of depression (less sensitive to atypical hypersomnia/hyperphagia).",
+    "keyRows": [
+      { "label": "Standard version", "value": "HAM-D 17 (scored items 0–4 or 0–2; max 52)", "tone": "normal" },
+      { "label": "Normal / Remission", "value": "0–7", "tone": "calm" },
+      { "label": "Mild depression", "value": "8–13 (some guides up to 16)", "tone": "normal" },
+      { "label": "Moderate depression", "value": "14–18 (or 17–23 in trial bands)", "tone": "caution" },
+      { "label": "Severe / Very severe", "value": "19–22 severe | >=23–24 very severe", "tone": "critical" }
+    ],
+    "clinicalPearls": [
+      "Response = >=50% reduction from baseline score; Remission = total score <=7.",
+      "Heavily weights insomnia (3 separate items = 6 points) and somatic anxiety — caution in medical inpatients."
+    ],
+    "memoryTips": [
+      "HAM-D magic numbers: <=7 Remission | >=50% drop Response."
+    ],
+    "searchTokens": ["HAM-D", "HDRS", "Hamilton depression", "remission 7", "50% response"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Standard Psychiatric Rating Scales · Psychometry",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-scale-hama",
+    "packVersion": 1,
+    "category": "rating_scale",
+    "title": "HAM-A (Hamilton Anxiety Rating Scale)",
+    "subtitle": "14 items · psychic vs somatic anxiety · range 0–56",
+    "summary": "Clinician-rated measure distinguishing psychic worry/tension from somatic autonomic anxiety across 14 items scored 0–4.",
+    "keyRows": [
+      { "label": "Items & Range", "value": "14 items (0–4 each); total 0–56", "tone": "normal" },
+      { "label": "Domains", "value": "Psychic anxiety (Items 1–6 & 14) | Somatic anxiety (Items 7–13)", "tone": "normal" },
+      { "label": "Mild severity", "value": "<=17", "tone": "calm" },
+      { "label": "Mild to Moderate", "value": "18–24", "tone": "caution" },
+      { "label": "Moderate to Severe", "value": "25–30 (>=31 severe)", "tone": "critical" }
+    ],
+    "clinicalPearls": [
+      "Not a diagnostic tool — measures symptom severity and treatment change, especially in GAD trials.",
+      "Somatic items overlap strongly with hyperthyroidism, cardiac arrhythmia, and caffeine excess."
+    ],
+    "memoryTips": [
+      "HAM-A cutoffs: <=17 mild | 18–24 mild-mod | 25–30 mod-severe."
+    ],
+    "searchTokens": ["HAM-A", "Hamilton anxiety", "56", "17", "24", "psychic", "somatic"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Standard Psychiatric Rating Scales · Psychometry",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-scale-ybocs",
+    "packVersion": 1,
+    "category": "rating_scale",
+    "title": "Y-BOCS (Yale-Brown Obsessive Compulsive Scale)",
+    "subtitle": "10 scored items · range 0–40 · bands jump by 8",
+    "summary": "Gold-standard clinician scale assessing OCD severity independently of specific symptom themes across time, interference, distress, resistance, and control.",
+    "keyRows": [
+      { "label": "Core total", "value": "Items 1–5 (Obsessions 0–20) + Items 6–10 (Compulsions 0–20) = 0–40", "tone": "normal" },
+      { "label": "Subclinical / Mild", "value": "0–7 subclinical | 8–15 mild", "tone": "calm" },
+      { "label": "Moderate", "value": "16–23", "tone": "normal" },
+      { "label": "Severe", "value": "24–31", "tone": "caution" },
+      { "label": "Extreme", "value": "32–40", "tone": "critical" }
+    ],
+    "clinicalPearls": [
+      "Item 11 (Insight) and avoidance items are clinically valuable but NOT added into the 0–40 total.",
+      "Clinical trial response is typically defined as >=25%–35% reduction from baseline."
+    ],
+    "memoryTips": [
+      "Add 8 every band: 0–7 | 8–15 | 16–23 | 24–31 | 32–40."
+    ],
+    "searchTokens": ["Y-BOCS", "YBOCS", "OCD scale", "0-40", "insight item 11"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 OCD CPG · Standard Rating Scales",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-scale-ymrs",
+    "packVersion": 1,
+    "category": "rating_scale",
+    "title": "YMRS (Young Mania Rating Scale)",
+    "subtitle": "11 items · double-weighted core mania items · range 0–60",
+    "summary": "Clinician-rated mania severity scale weighting irritability, speech, thought content, and disruptive-aggressive behaviour at double points (0–8).",
+    "keyRows": [
+      { "label": "Items & Weights", "value": "11 items: 7 items (0–4) + 4 double-weighted items (0–8)", "tone": "normal" },
+      { "label": "Total range", "value": "0 to 60", "tone": "normal" },
+      { "label": "Euthymia / Remission", "value": "<=12 (many acute trials use <=7–12)", "tone": "calm" },
+      { "label": "Typical trial entry", "value": ">=20 indicates moderate-to-severe acute mania", "tone": "caution" },
+      { "label": "Double-weighted 4", "value": "Irritability, Speech rate, Content (grandiosity/psychosis), Disruptive behaviour", "tone": "normal" }
+    ],
+    "clinicalPearls": [
+      "Acute mania response = >=50% reduction in YMRS score from baseline.",
+      "Combines patient subjective report (past 48h) with direct clinician observation during interview."
+    ],
+    "memoryTips": [
+      "Double-weighted 4: I-S-C-D (Irritability, Speech, Content, Disruptive).",
+      "Total = (7 x 4) + (4 x 8) = 28 + 32 = 60."
+    ],
+    "searchTokens": ["YMRS", "Young Mania", "60", "double weighted", "remission 12", "bipolar"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Bipolar CPG · Standard Rating Scales",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-scale-mmse-moca",
+    "packVersion": 1,
+    "category": "rating_scale",
+    "title": "MMSE vs MoCA Screening Comparison",
+    "subtitle": "30-point tools · executive sensitivity & education bias",
+    "summary": "MoCA outperforms MMSE for detecting mild cognitive impairment and subcortical/executive decline, while both require education and cultural/language adjustment in India.",
+    "keyRows": [
+      { "label": "MMSE normal / bands", "value": "24–30 normal | 18–23 mild | 0–17 moderate-severe", "tone": "normal" },
+      { "label": "MoCA normal cutoff", "value": ">=26 / 30 (+1 point if <=12 years of schooling)", "tone": "calm" },
+      { "label": "Executive / Visuospatial", "value": "MoCA stronger (trail-making, cube, clock, abstraction)", "tone": "calm" },
+      { "label": "Delayed recall weight", "value": "MMSE: 3 words | MoCA: 5 words (more sensitive)", "tone": "normal" },
+      { "label": "Indian clinical note", "value": "Consider HMSE / regional language tools & informant IADLs", "tone": "caution" }
+    ],
+    "clinicalPearls": [
+      "High-education patients can score 27–28 on MMSE while harbouring early executive MCI caught by MoCA.",
+      "Neither tool diagnoses dementia alone — always establish functional IADL decline and rule out delirium/depression."
+    ],
+    "memoryTips": [
+      "MoCA catches MCI earlier: 5-word recall + trails/clock + >=26 cutoff (+1 if <=12y edu)."
+    ],
+    "searchTokens": ["MMSE", "MoCA", "HMSE", "MCI", "dementia", "26", "24", "ceiling effect"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Cognition CPG · Screening Scales",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-scale-ciwa",
+    "packVersion": 1,
+    "category": "rating_scale",
+    "title": "CIWA-Ar (Alcohol Withdrawal Scale)",
+    "subtitle": "10 items · max 67 · symptom-triggered dosing guide",
+    "summary": "Rapid bedside scale guiding symptom-triggered benzodiazepine dosing in uncomplicated alcohol withdrawal — not reliable once patient is severely delirious or mute.",
+    "keyRows": [
+      { "label": "Items & Max score", "value": "10 items (9 scored 0–7; Orientation 0–4); max 67", "tone": "normal" },
+      { "label": "Mild / Minimal", "value": "<8–10 (supportive monitoring; often no scheduled benzo needed)", "tone": "calm" },
+      { "label": "Moderate withdrawal", "value": "10–19 (symptom-triggered benzodiazepine dosing)", "tone": "caution" },
+      { "label": "Severe / High risk", "value": ">=20 (aggressive titration, watch seizures & DT)", "tone": "critical" },
+      { "label": "Key caveat", "value": "Does NOT measure vitals directly; poor validity in delirium/psychosis", "tone": "caution" }
+    ],
+    "clinicalPearls": [
+      "Always pair CIWA-Ar with BP, HR, temperature, SpO2, and neurological exam.",
+      "Do not score anxiety caused by pain, sepsis, or hypoxia as 'alcohol withdrawal' blindly."
+    ],
+    "memoryTips": [
+      "CIWA-Ar = 9 items x 7 + 1 Orientation x 4 = 67 max! Cutoffs: <10 | 10–19 | >=20."
+    ],
+    "searchTokens": ["CIWA-Ar", "CIWA", "67", "alcohol withdrawal", "symptom-triggered", "10", "20"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Addiction Psychiatry Ward Reference",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-diff-scz",
+    "packVersion": 1,
+    "category": "nosology_diff",
+    "title": "ICD-11 vs DSM-5-TR: Schizophrenia",
+    "subtitle": "Duration threshold, subtypes removed & course qualifiers",
+    "summary": "Both systems dropped traditional schizophrenia subtypes (paranoid, hebephrenic, catatonic); their biggest exam distinction remains 1-month vs 6-month total duration.",
+    "keyRows": [
+      { "label": "Minimum duration", "value": "ICD-11: >=1 month | DSM-5-TR: >=6 months total (incl. >=1m active)", "tone": "critical" },
+      { "label": "Classic subtypes", "value": "REMOVED in both (ICD-11 uses symptom domain specifiers)", "tone": "calm" },
+      { "label": "First-rank symptoms", "value": "De-emphasized in both (no single symptom alone suffices)", "tone": "normal" },
+      { "label": "Functional decline", "value": "DSM-5-TR requires marked impairment | ICD-11 notes it (not strict gate)", "tone": "caution" },
+      { "label": "Catatonia coding", "value": "Separate specifier/category in both systems", "tone": "normal" }
+    ],
+    "clinicalPearls": [
+      "ICD-11 includes 6 dimensional symptom specifiers (positive, negative, depressive, manic, psychomotor, cognitive) rated 0–3.",
+      "ICD-11 also includes course qualifiers (first episode, multiple episodes, continuous) and current status (symptomatic, partial/full remission)."
+    ],
+    "memoryTips": [
+      "1 month (ICD-11) vs 6 months (DSM-5-TR) — always lead Paper II answers with this!"
+    ],
+    "searchTokens": ["ICD-11", "DSM-5-TR", "schizophrenia", "1 month", "6 months", "subtypes removed"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "WHO ICD-11 CDDR · DSM-5-TR Comparison",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-diff-bpad",
+    "packVersion": 1,
+    "category": "nosology_diff",
+    "title": "ICD-11 vs DSM-5-TR: Bipolar I & II",
+    "subtitle": "Increased energy/activity gate & antidepressant-induced switches",
+    "summary": "Both manuals require elevated mood PLUS increased energy/activity for mania/hypomania, and ICD-11 separates Bipolar I and II cleanly for the first time.",
+    "keyRows": [
+      { "label": "Mania duration", "value": ">=7 days (or any duration if hospitalized / severe impairment)", "tone": "normal" },
+      { "label": "Hypomania duration", "value": "ICD-11: 'several days' | DSM-5-TR: >=4 consecutive days", "tone": "caution" },
+      { "label": "Antidepressant switch", "value": "Both accept persistent mania/hypomania post-physiological effect", "tone": "normal" },
+      { "label": "Mixed features", "value": "ICD-11: mixed episode retained | DSM-5-TR: 'with mixed features' specifier", "tone": "caution" },
+      { "label": "Bipolar II", "value": "Recognized separately in ICD-11 (unlike ICD-10)", "tone": "calm" }
+    ],
+    "clinicalPearls": [
+      "ICD-11 aligns mania's Gate-A closely with DSM-5-TR by requiring increased activity/energy alongside elevated/irritable mood.",
+      "Psychotic symptoms during a mood elevation automatically upgrade to Mania (Bipolar I), never hypomania."
+    ],
+    "memoryTips": [
+      "Key contrast: ICD-11 keeps 'Mixed Episode'; DSM-5-TR uses 'With Mixed Features' specifier."
+    ],
+    "searchTokens": ["ICD-11", "DSM-5-TR", "bipolar", "hypomania", "4 days", "mixed episode", "several days"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "WHO ICD-11 CDDR · DSM-5-TR Comparison",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-diff-mdd",
+    "packVersion": 1,
+    "category": "nosology_diff",
+    "title": "ICD-11 vs DSM-5-TR: Depression & PDD",
+    "subtitle": "Symptom clusters, hopelessness & dysthymia naming",
+    "summary": "ICD-11 uses 10 symptoms across 3 clusters explicitly including hopelessness, while DSM-5-TR uses 9 symptoms and consolidates chronic depression into Persistent Depressive Disorder.",
+    "keyRows": [
+      { "label": "Symptom count (2w)", "value": "ICD-11: >=5 of 10 (3 clusters) | DSM-5-TR: >=5 of 9", "tone": "normal" },
+      { "label": "Unique symptom", "value": "ICD-11 adds 'Hopelessness' explicitly in cognitive cluster", "tone": "calm" },
+      { "label": "Chronic depression", "value": "ICD-11: Dysthymic disorder (>=2y) | DSM-5-TR: Persistent Depressive Disorder (>=2y)", "tone": "caution" },
+      { "label": "Prolonged Grief", "value": "ICD-11: >6 months | DSM-5-TR: >=12 months (6m in youth)", "tone": "critical" },
+      { "label": "Qualifiers", "value": "Both include anxious distress, melancholia, psychotic & peripartum/seasonal", "tone": "normal" }
+    ],
+    "clinicalPearls": [
+      "ICD-11 drops ICD-10's rigid mild/moderate/severe symptom-count grid (4/6/8) in favour of clinical severity + functional impairment.",
+      "High-yield exam trap: Prolonged Grief Disorder cutoff is >6 months in ICD-11 vs >=12 months (adults) in DSM-5-TR."
+    ],
+    "memoryTips": [
+      "ICD-11 remembers 'Hope' (adds hopelessness) and spots Prolonged Grief twice as early (6m vs 12m)."
+    ],
+    "searchTokens": ["ICD-11", "DSM-5-TR", "depression", "hopelessness", "PDD", "dysthymia", "prolonged grief"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "WHO ICD-11 CDDR · DSM-5-TR Comparison",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-diff-ptsd",
+    "packVersion": 1,
+    "category": "nosology_diff",
+    "title": "ICD-11 vs DSM-5-TR: PTSD & Complex PTSD",
+    "subtitle": "Streamlined core triad vs broad 20-symptom model + DSO",
+    "summary": "ICD-11 streamlines PTSD to 3 core clusters and introduces Complex PTSD (adding Disturbances in Self-Organization), whereas DSM-5-TR keeps a single broader 4-cluster PTSD diagnosis.",
+    "keyRows": [
+      { "label": "PTSD structure", "value": "ICD-11: 3 core clusters (6 symptoms) | DSM-5-TR: 4 clusters (20 symptoms)", "tone": "caution" },
+      { "label": "Complex PTSD (CPTSD)", "value": "ICD-11: YES (separate sibling diagnosis) | DSM-5-TR: NO separate code", "tone": "critical" },
+      { "label": "DSO triad (CPTSD)", "value": "Affect dysregulation, negative self-concept, relationship disturbance", "tone": "calm" },
+      { "label": "Duration", "value": "ICD-11: 'several weeks' | DSM-5-TR: >1 month", "tone": "normal" },
+      { "label": "Acute stress note", "value": "ICD-11: Acute stress reaction = non-disorder factor | DSM-5-TR: Acute Stress Disorder", "tone": "normal" }
+    ],
+    "clinicalPearls": [
+      "CPTSD typically follows prolonged, repeated inescapable trauma (e.g., chronic abuse, captivity).",
+      "Because ICD-11 excludes non-specific sleep/concentration symptoms from PTSD, comorbidity rates with depression differ from DSM-5-TR."
+    ],
+    "memoryTips": [
+      "CPTSD = PTSD + DSO (Emotion, Self, Others) — exclusive to ICD-11!"
+    ],
+    "searchTokens": ["ICD-11", "DSM-5-TR", "PTSD", "Complex PTSD", "CPTSD", "DSO", "acute stress"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "WHO ICD-11 CDDR · DSM-5-TR Comparison",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-diff-ocd",
+    "packVersion": 1,
+    "category": "nosology_diff",
+    "title": "ICD-11 vs DSM-5-TR: OCD & Related Disorders",
+    "subtitle": "New OCRD umbrella, olfactory reference & insight specifiers",
+    "summary": "ICD-11 creates a dedicated Obsessive-Compulsive or Related Disorders grouping aligning closely with DSM-5-TR, adding Olfactory Reference Disorder and Hypochondriasis inside it.",
+    "keyRows": [
+      { "label": "Chapter placement", "value": "Both group OCD, BDD, Hoarding, Trichotillomania & Excoriation together", "tone": "calm" },
+      { "label": "Hypochondriasis", "value": "ICD-11: in OCRD | DSM-5-TR: Illness Anxiety/Somatic Symptom chapters", "tone": "caution" },
+      { "label": "Olfactory Reference", "value": "ICD-11: standalone Olfactory Reference Disorder | DSM-5-TR: Other Specified OCRD", "tone": "normal" },
+      { "label": "Insight tiers", "value": "ICD-11: Fair-to-good vs Poor-to-absent | DSM-5-TR: 3-tier (Good/Fair, Poor, Absent)", "tone": "normal" },
+      { "label": "Tourette placement", "value": "ICD-11: Neurology (cross-listed) | DSM-5-TR: Neurodevelopmental", "tone": "caution" }
+    ],
+    "clinicalPearls": [
+      "Remember mental compulsions (counting, silent praying, mentally reviewing) count equally as overt rituals.",
+      "Absent insight in OCD still remains OCD (with absent insight/delusional beliefs), not automatically schizophrenia."
+    ],
+    "memoryTips": [
+      "ICD-11 OCRD surprise guests: Hypochondriasis + Olfactory Reference Disorder!"
+    ],
+    "searchTokens": ["ICD-11", "DSM-5-TR", "OCD", "OCRD", "hypochondriasis", "olfactory reference", "insight"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "WHO ICD-11 CDDR · DSM-5-TR Comparison",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-diff-personality",
+    "packVersion": 1,
+    "category": "nosology_diff",
+    "title": "ICD-11 vs DSM-5-TR: Personality Disorders",
+    "subtitle": "Dimensional severity + 5 trait domains vs 10 categories",
+    "summary": "ICD-11 makes its boldest reform in personality disorders by replacing 10 discrete categories with a single severity spectrum plus 5 trait qualifiers and a borderline pattern.",
+    "keyRows": [
+      { "label": "Core model", "value": "ICD-11: Dimensional (1 diagnosis) | DSM-5-TR Sec II: 10 categorical types (3 clusters)", "tone": "critical" },
+      { "label": "ICD-11 severity", "value": "Personality Difficulty (non-disorder) | Mild | Moderate | Severe", "tone": "normal" },
+      { "label": "ICD-11 5 trait domains", "value": "Negative Affectivity, Detachment, Dissociality, Disinhibition, Anankastia", "tone": "calm" },
+      { "label": "Borderline pattern", "value": "Retained as optional pattern qualifier in ICD-11", "tone": "caution" },
+      { "label": "Schizotypal placement", "value": "ICD-11: Schizophrenia spectrum | DSM-5-TR: both Personality & Schizophrenia", "tone": "caution" }
+    ],
+    "clinicalPearls": [
+      "Note the 5th domain difference: ICD-11 uses Anankastia (obsessional rigidity), whereas DSM-5-TR Section III Alternative Model uses Psychoticism.",
+      "ICD-11 drops the strict age-18 floor when pervasive features persist >=2 years (careful clinical judgment required)."
+    ],
+    "memoryTips": [
+      "ICD-11 5 traits: N-D-D-D-A (Negative affect, Detachment, Dissociality, Disinhibition, Anankastia)."
+    ],
+    "searchTokens": ["ICD-11", "DSM-5-TR", "personality disorder", "anankastia", "borderline pattern", "dimensional", "psychoticism"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "WHO ICD-11 CDDR · DSM-5-TR Comparison",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "ward-diff-substance-gaming",
+    "packVersion": 1,
+    "category": "nosology_diff",
+    "title": "ICD-11 vs DSM-5-TR: Substance Use & Gaming Disorder",
+    "subtitle": "Harmful use vs dependence vs continuum + Gaming Disorder",
+    "summary": "ICD-11 preserves the classic Harmful Use vs Dependence split and officially adopts Gaming Disorder, while DSM-5-TR collapses abuse/dependence into one 11-criterion severity continuum.",
+    "keyRows": [
+      { "label": "Substance framework", "value": "ICD-11: Episode / Harmful Pattern / Dependence | DSM-5-TR: Mild/Mod/Severe SUD (11 criteria)", "tone": "caution" },
+      { "label": "DSM-5-TR SUD bands", "value": "Mild: 2–3 | Moderate: 4–5 | Severe: >=6 criteria (past 12m)", "tone": "normal" },
+      { "label": "Gaming Disorder", "value": "ICD-11: OFFICIAL disorder (>=12m typical) | DSM-5-TR: Sec III research condition", "tone": "critical" },
+      { "label": "Single episode of harm", "value": "Recognized in ICD-11 (captures acute binge/overdose harm)", "tone": "calm" },
+      { "label": "Gambling placement", "value": "Classified under Addictive Behaviours / Non-substance addictions in both", "tone": "normal" }
+    ],
+    "clinicalPearls": [
+      "DSM-5-TR added 'craving' and dropped 'legal problems' compared with older DSM-IV.",
+      "ICD-11 Dependence requires >=2 of 3 core features (impaired control, increasing priority, physiological features) — typically >=12m (or >=3m if continuous)."
+    ],
+    "memoryTips": [
+      "Gaming Disorder is live in ICD-11, still 'Conditions for Further Study' in DSM-5-TR!"
+    ],
+    "searchTokens": ["ICD-11", "DSM-5-TR", "gaming disorder", "SUD", "substance dependence", "harmful use", "2-3 4-5 6"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "WHO ICD-11 CDDR · DSM-5-TR Comparison",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  }
+]

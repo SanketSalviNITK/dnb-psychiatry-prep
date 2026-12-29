@@ -1,0 +1,760 @@
+[
+  {
+    "id": "osce-psy-01",
+    "packVersion": 1,
+    "title": "Acute Catatonia & Lorazepam Challenge",
+    "bucket": "psychopathology_vignette",
+    "durationSec": 240,
+    "candidateStem": "A 24-year-old woman is brought to the emergency bay with 4 days of mutism, staring, refusal of food, and holding her arm raised for minutes after the examiner positions it. Vitals: HR 98/min, BP 126/78 mmHg, Temp 37.2°C.",
+    "taskInstructions": [
+      "Identify the core syndrome and name four bedside signs you will elicit.",
+      "Outline the immediate diagnostic challenge test and initial safe management."
+    ],
+    "stimulus": { "kind": "none" },
+    "rubricItems": [
+      { "id": "psy01-r1", "order": 1, "criterion": "Identifies catatonia and names waxy flexibility / posturing", "examinerAnchor": "Correctly labels syndrome as catatonia (not mere 'uncooperative behaviour') and notes waxy flexibility or catalepsy", "marks": 1 },
+      { "id": "psy01-r2", "order": 2, "criterion": "Lists at least 3 additional Bush-Francis catatonia signs", "examinerAnchor": "Names signs such as mutism, stupor, negativism, echolalia/echopraxia, ambitendency, or gegenhalten", "marks": 1 },
+      { "id": "psy01-r3", "order": 3, "criterion": "Plans structured lorazepam challenge test", "examinerAnchor": "Gives 1–2 mg IV/IM lorazepam and re-scores Bush-Francis after 5–10 min (or 30–60 min if PO/IM) expecting >=50% reduction", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "psy01-r4", "order": 4, "criterion": "Avoids premature high-potency D2 antipsychotics", "examinerAnchor": "States risk of precipitating malignant catatonia / NMS and prioritizes medical workup (metabolic, autoimmune encephalitis)", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "psy01-r5", "order": 5, "criterion": "Escalates to hydration, DVT prophylaxis, and modified ECT readiness", "examinerAnchor": "Covers IV fluids/nutrition, thromboprophylaxis, and early modified ECT if lorazepam fails or malignant features emerge", "marks": 1 }
+    ],
+    "summary": "Always screen stuporous or mute patients for catatonia using Bush-Francis signs and treat first with lorazepam before risking D2 blockade.",
+    "memoryTips": [
+      "Classic bedside triad: Mutism + Staring/Posturing + Waxy flexibility (check ambitendency with an outstretched hand).",
+      "Malignant catatonia mimics NMS — fever + autonomic instability demands urgent modified ECT planning."
+    ],
+    "modelTakeaway": "Recognize catatonia early, challenge with lorazepam, investigate medical/autoimmune triggers, and hold potent D2 blockers.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS OSCE Blueprint · Catatonia Clinical Synthesis",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "Representative 4-minute station; NBEMS Psychiatry OSCE station counts may vary (10–20) across exam centres."
+    }
+  },
+  {
+    "id": "osce-psy-02",
+    "packVersion": 1,
+    "title": "Acute Dystonia vs Akathisia vs Tardive Dyskinesia",
+    "bucket": "psychopathology_vignette",
+    "durationSec": 240,
+    "candidateStem": "A 22-year-old man received intramuscular haloperidol 5 mg 18 hours ago for acute agitation. He now has sudden painful upward deviation of both eyes, arched neck posture, and marked distress, but remains fully alert.",
+    "taskInstructions": [
+      "State the exact movement emergency and differentiate it from two other antipsychotic EPS syndromes.",
+      "Give the immediate bedside treatment and relapse-prevention step."
+    ],
+    "stimulus": { "kind": "none" },
+    "rubricItems": [
+      { "id": "psy02-r1", "order": 1, "criterion": "Diagnoses acute dystonia (oculogyric crisis + torticollis)", "examinerAnchor": "Correctly recognizes oculogyric crisis as acute dystonic reaction, not malingering or seizure", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "psy02-r2", "order": 2, "criterion": "Identifies young male + high-potency FGA IM as top risk profile", "examinerAnchor": "Links onset hours-to-days after parenteral haloperidol with sudden sustained muscle spasm", "marks": 1 },
+      { "id": "psy02-r3", "order": 3, "criterion": "Administers parenteral anticholinergic/antihistamine immediately", "examinerAnchor": "Recommends IM/IV promethazine or biperiden/benztropine (or diphenhydramine) with airway monitoring for rare laryngospasm", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "psy02-r4", "order": 4, "criterion": "Differentiates akathisia and tardive dyskinesia cleanly", "examinerAnchor": "Contrasts inner restlessness/pacing (akathisia: propranolol) and late orobuccolingual movements (TD: reduce/switch, VMAT2 inhibitor)", "marks": 1 },
+      { "id": "psy02-r5", "order": 5, "criterion": "Adds short-course oral prophylaxis and reviews antipsychotic choice", "examinerAnchor": "Continues short oral anticholinergic cover (days) and considers lowering dose or switching to a lower-EPS antipsychotic", "marks": 1 }
+    ],
+    "summary": "Oculogyric crisis is an acute dystonic emergency after high-potency dopamine blockade that reverses rapidly with parenteral anticholinergics.",
+    "memoryTips": [
+      "4 A's of EPS timeline: Acute dystonia (hours–days) -> Akathisia (days–weeks) -> Parkinsonism (weeks) -> Tardive dyskinesia (months–years).",
+      "Never mistake oculogyric crisis for conversion disorder or worsening psychosis."
+    ],
+    "modelTakeaway": "Treat acute dystonia immediately with parenteral promethazine or biperiden and adjust the offending antipsychotic.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS OSCE Blueprint · Acute EPS Recognition",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-psy-03",
+    "packVersion": 1,
+    "title": "Formal Thought Disorder Interview Excerpt",
+    "bucket": "psychopathology_vignette",
+    "durationSec": 240,
+    "candidateStem": "Asked why she came to the hospital, a patient replies: 'The buses run on yellow time because rain melts copper coins, and my uncle painted the kitchen Tuesday so television mirrors watch my knees.'",
+    "taskInstructions": [
+      "Name the psychopathology in the quoted sample and contrast it with two similar terms.",
+      "State the MSE domain you would document it under and a key organic mimic to exclude."
+    ],
+    "stimulus": { "kind": "none" },
+    "rubricItems": [
+      { "id": "psy03-r1", "order": 1, "criterion": "Identifies loosening of associations / derailment (with possible word salad)", "examinerAnchor": "Names formal thought disorder characterized by loss of logical linkage between clauses", "marks": 1 },
+      { "id": "psy03-r2", "order": 2, "criterion": "Places finding accurately under Thought Form (not Content)", "examinerAnchor": "Explicitly distinguishes abnormal structure/association (form) from belief theme (content)", "marks": 1 },
+      { "id": "psy03-r3", "order": 3, "criterion": "Differentiates from flight of ideas", "examinerAnchor": "Notes flight of ideas shows pressured speech with rapid jumps linked by puns/clang/understandable associations", "marks": 1 },
+      { "id": "psy03-r4", "order": 4, "criterion": "Differentiates from circumstantiality and tangentiality", "examinerAnchor": "Explains circumstantiality returns to the point after detour, while tangentiality diverges without returning", "marks": 1 },
+      { "id": "psy03-r5", "order": 5, "criterion": "Excludes delirium and receptive (Wernicke) aphasia", "examinerAnchor": "Checks attention/orientation, repetition, and naming before attributing fluent incoherent speech purely to psychosis", "marks": 1, "isCriticalSafetyPoint": true }
+    ],
+    "summary": "Unlinked clauses in clear sensorium point to loosening of associations (thought form), but always check attention and aphasia first.",
+    "memoryTips": [
+      "Quick aphasia screen: test naming and simple 2-step comprehension when speech makes zero sense.",
+      "Flight of ideas usually stays fast and playfully linked; derailment snaps the logical thread abruptly."
+    ],
+    "modelTakeaway": "Document exact verbatim speech under MSE Thought Form and verify orientation/comprehension to exclude delirium or Wernicke aphasia.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS OSCE Blueprint · Descriptive Psychopathology",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-psy-04",
+    "packVersion": 1,
+    "title": "Hypoactive Delirium vs Late-Life Depression",
+    "bucket": "psychopathology_vignette",
+    "durationSec": 240,
+    "candidateStem": "A 74-year-old man admitted 3 days ago for hip fracture repair lies quietly, gives slow one-word answers, misidentifies the nurse as his daughter each evening, and stares blankly during daytime rounds. Staff think he is 'depressed'.",
+    "taskInstructions": [
+      "Identify the most likely acute condition and explain why it is commonly missed.",
+      "List targeted bedside screening and immediate diagnostic priorities."
+    ],
+    "stimulus": {
+      "kind": "schematic",
+      "schematicId": "neuro_pathway",
+      "caption": "Schematic cue: Reticular-cortical arousal & attention network disruption vs affective-limbic slowing.",
+      "attribution": "Original vector schematic — DNB Psych Starter Pack (non-diagnostic teaching aid)."
+    },
+    "rubricItems": [
+      { "id": "psy04-r1", "order": 1, "criterion": "Identifies hypoactive delirium (not primary depression)", "examinerAnchor": "Recognizes quiet withdrawal with evening fluctuation/sun-downing and acute 3-day onset post-surgery", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "psy04-r2", "order": 2, "criterion": "Uses a structured attention/delirium tool (CAM or 4AT)", "examinerAnchor": "Tests sustained attention (months backwards / digit span) and applies Confusion Assessment Method criteria", "marks": 1 },
+      { "id": "psy04-r3", "order": 3, "criterion": "Searches reversible medical/iatrogenic precipitants", "examinerAnchor": "Checks pain, hypoxia, infection/UTI, electrolytes, constipation, retention, and anticholinergic/opioid/benzo meds", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "psy04-r4", "order": 4, "criterion": "Contrasts key features against late-life depression", "examinerAnchor": "Notes subacute onset, intact attention/orientation, and pervasive low mood/anhedonia without circadian confusion in depression", "marks": 1 },
+      { "id": "psy04-r5", "order": 5, "criterion": "Prioritizes non-pharmacological reorientation and avoids routine benzos/anticholinergics", "examinerAnchor": "Covers glasses/hearing aids, daylight cues, sleep protection, family presence, and avoiding sedating delirium-worsening drugs", "marks": 1 }
+    ],
+    "summary": "Quiet withdrawn older adults after surgery frequently have hypoactive delirium, which carries high mortality if dismissed as depression.",
+    "memoryTips": [
+      "Post-op quiet + evening confusion = hypoactive delirium until proven otherwise.",
+      "Avoid starting benzodiazepines or anticholinergic antidepressants for 'calmness' in delirium."
+    ],
+    "modelTakeaway": "Test attention immediately with CAM/4AT, reverse underlying medical triggers, and optimize sensory/environmental reorientation.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Cognition CPG · Delirium Bedside Care",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-rsc-01",
+    "packVersion": 1,
+    "title": "PANSS Subscale Profile & Treatment Response",
+    "bucket": "rating_scale_psychometry",
+    "durationSec": 240,
+    "candidateStem": "Review this excerpt of a patient's baseline and Week 6 PANSS scores during inpatient schizophrenia treatment.",
+    "taskInstructions": [
+      "Compute the baseline and Week 6 total score and percentage reduction.",
+      "State the dominant residual symptom domain and the next clinical interpretation."
+    ],
+    "stimulus": {
+      "kind": "scale_excerpt",
+      "scaleName": "PANSS (30 items; range 30–210)",
+      "items": [
+        { "label": "Positive Scale (P1–P7, range 7–49)", "scoreOrFinding": "Baseline: 30  ->  Week 6: 16" },
+        { "label": "Negative Scale (N1–N7, range 7–49)", "scoreOrFinding": "Baseline: 24  ->  Week 6: 22" },
+        { "label": "General Psychopathology (G1–G16, range 16–112)", "scoreOrFinding": "Baseline: 46  ->  Week 6: 36" }
+      ]
+    },
+    "rubricItems": [
+      { "id": "rsc01-r1", "order": 1, "criterion": "Calculates baseline total (100) and Week 6 total (74)", "examinerAnchor": "Correctly sums 30+24+46 = 100 and 16+22+36 = 74", "marks": 1 },
+      { "id": "rsc01-r2", "order": 2, "criterion": "Calculates accurate percentage drop (~26% raw; notes floor-corrected note if mentioned)", "examinerAnchor": "Notes 26% raw drop (or ~37% subtracting minimum 30 points: 26/70) — clearly states how percentage response is defined", "marks": 1 },
+      { "id": "rsc01-r3", "order": 3, "criterion": "Identifies predominant persistent Negative symptoms", "examinerAnchor": "Highlights Negative subscale fell only 2 points (24->22) vs Positive falling 14 points (30->16)", "marks": 1 },
+      { "id": "rsc01-r4", "order": 4, "criterion": "Screens for secondary negative symptoms before labeling primary deficit", "examinerAnchor": "Checks EPS/akinesia, post-psychotic depression, oversedation, positive symptom withdrawal, and substance use", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "rsc01-r5", "order": 5, "criterion": "Recommends targeted psychosocial/medication review", "examinerAnchor": "Covers dose optimization, social skills/cognitive remediation, physical activity, or partial-agonist/clozapine consideration if refractory", "marks": 1 }
+    ],
+    "summary": "Always break PANSS totals into P, N, and G clusters — and subtract the floor of 30 when calculating true percentage symptom reduction in clinical trials.",
+    "memoryTips": [
+      "PANSS minimum score is 30 (not 0!), because each of the 30 items is scored 1 to 7.",
+      "True % change = (Baseline - Follow-up) / (Baseline - 30) x 100."
+    ],
+    "modelTakeaway": "Pair PANSS score math with a secondary-negative-symptom screen (EPS, depression, sedation) before escalating treatment.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS OSCE Blueprint · Rating Scales (PANSS)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-rsc-02",
+    "packVersion": 1,
+    "title": "Y-BOCS Severity Scoring & Insight Specifier",
+    "bucket": "rating_scale_psychometry",
+    "durationSec": 240,
+    "candidateStem": "A 29-year-old teacher spends 4 hours/day washing hands after intrusive contamination fears, with severe distress, moderate functional interference, minimal resistance, and almost no control.",
+    "taskInstructions": [
+      "Interpret the provided Y-BOCS subscale sheet and state severity band.",
+      "Note the insight specifier and outline first-line combined treatment."
+    ],
+    "stimulus": {
+      "kind": "scale_excerpt",
+      "scaleName": "Y-BOCS (10 scored items, 0–4 each; max 40)",
+      "items": [
+        { "label": "Obsessions Subtotal (Items 1–5)", "scoreOrFinding": "15 / 20 (Time 3, Interference 3, Distress 3, Resistance 3, Control 3)" },
+        { "label": "Compulsions Subtotal (Items 6–10)", "scoreOrFinding": "14 / 20 (Time 3, Interference 2, Distress 3, Resistance 3, Control 3)" },
+        { "label": "Item 11 — Insight (unscored in total)", "scoreOrFinding": "Grade 3: Poor insight (mostly convinced)" }
+      ]
+    },
+    "rubricItems": [
+      { "id": "rsc02-r1", "order": 1, "criterion": "Calculates Y-BOCS total = 29 / 40 (excludes Item 11)", "examinerAnchor": "Correctly adds 15 + 14 = 29 and does not add insight item 11 into the 0–40 total", "marks": 1 },
+      { "id": "rsc02-r2", "order": 2, "criterion": "Classifies score 29 as Severe OCD (24–31 band)", "examinerAnchor": "States bands accurately: 0–7 subclinical, 8–15 mild, 16–23 moderate, 24–31 severe, 32–40 extreme", "marks": 1 },
+      { "id": "rsc02-r3", "order": 3, "criterion": "Notes Poor Insight specifier and screens psychosis differential", "examinerAnchor": "Distinguishes OCD with poor insight from delusional disorder or schizophrenia while documenting ICD-11/DSM-5-TR insight qualifier", "marks": 1 },
+      { "id": "rsc02-r4", "order": 4, "criterion": "Plans higher-dose SSRI for >=10–12 weeks plus ERP", "examinerAnchor": "Recommends adequate anti-obsessional SSRI dosing combined with Exposure and Response Prevention", "marks": 1 },
+      { "id": "rsc02-r5", "order": 5, "criterion": "Defines objective response threshold on repeat Y-BOCS", "examinerAnchor": "Notes >=25–35% reduction typically defines clinical response on longitudinal Y-BOCS tracking", "marks": 1 }
+    ],
+    "summary": "Y-BOCS scores only items 1–10 (max 40); poor insight does not automatically rule out OCD and should be tracked alongside response percentages.",
+    "memoryTips": [
+      "Y-BOCS bands jump by 8s: 0–7 | 8–15 | 16–23 | 24–31 | 32–40.",
+      "Never add Item 11 (Insight) or avoidance items into the 40-point total."
+    ],
+    "modelTakeaway": "Score 10 core items cleanly, flag poor insight separately, and re-measure Y-BOCS to track >=25–35% treatment response.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 OCD CPG · Y-BOCS Psychometry",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-rsc-03",
+    "packVersion": 1,
+    "title": "MMSE vs MoCA Subdomain Interpretation",
+    "bucket": "rating_scale_psychometry",
+    "durationSec": 240,
+    "candidateStem": "A 66-year-old retired engineer (16 years of education) complains of subtle planning difficulties and forgetting appointments. Review his bedside screening sheet.",
+    "taskInstructions": [
+      "Explain the apparent discrepancy between MMSE and MoCA results.",
+      "Outline two essential clinical caveats and your next diagnostic step."
+    ],
+    "stimulus": {
+      "kind": "scale_excerpt",
+      "scaleName": "Cognitive Screening Comparison",
+      "items": [
+        { "label": "MMSE Total", "scoreOrFinding": "27 / 30 (lost 2 recall, 1 serial-7)" },
+        { "label": "MoCA Total", "scoreOrFinding": "22 / 30 (lost 2 cube/clock, 1 trail-making, 2 delayed recall, 1 abstraction)" },
+        { "label": "IADL Status (Informant)", "scoreOrFinding": "Mostly intact; mild difficulty managing complex spreadsheets" }
+      ]
+    },
+    "rubricItems": [
+      { "id": "rsc03-r1", "order": 1, "criterion": "Identifies ceiling effect on MMSE in highly educated patient", "examinerAnchor": "Explains why MMSE 27/30 misses early executive/visuospatial impairment detected by MoCA 22/30 (<26 cutoff)", "marks": 1 },
+      { "id": "rsc03-r2", "order": 2, "criterion": "Highlights MoCA's stronger executive & visuospatial sensitivity", "examinerAnchor": "Points out trail-making, clock-drawing, cube copy, and abstraction items making MoCA superior for MCI and vascular/PD patterns", "marks": 1 },
+      { "id": "rsc03-r3", "order": 3, "criterion": "Notes education, language, and sensory bias caveats", "examinerAnchor": "States +1 point adjustment for <=12y education on MoCA and need for culturally validated Hindi/regional tools (e.g., HMSE)", "marks": 1 },
+      { "id": "rsc03-r4", "order": 4, "criterion": "Differentiates Mild Cognitive Impairment vs Major Neurocognitive Disorder", "examinerAnchor": "Links largely preserved independent IADLs to MCI / mild neurocognitive disorder rather than overt dementia", "marks": 1 },
+      { "id": "rsc03-r5", "order": 5, "criterion": "Orders reversible workup & functional/depression screen", "examinerAnchor": "Checks GDS/depression, TSH, B12, folate, renal/hepatic/metabolic labs, sleep apnoea, and brain MRI/neuropsychology follow-up", "marks": 1 }
+    ],
+    "summary": "MoCA outperforms MMSE for detecting mild cognitive impairment and executive dysfunction, especially in well-educated adults.",
+    "memoryTips": [
+      "MoCA normal >=26/30 (add 1 point if <=12 years of schooling).",
+      "Diagnosis of Dementia vs MCI turns on functional independence (IADLs), not a screening number alone."
+    ],
+    "modelTakeaway": "Pair domain-level screening patterns with informant IADL history and a reversible medical workup.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Cognition CPG · Cognitive Screening",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-rsc-04",
+    "packVersion": 1,
+    "title": "IDEAS Disability Certification Calculation",
+    "bucket": "rating_scale_psychometry",
+    "durationSec": 240,
+    "candidateStem": "A 38-year-old man with schizophrenia for 7 years requires certification under the RPWD Act 2016. Family provides the verified functional profile below.",
+    "taskInstructions": [
+      "Compute TDS, DOI weight, GDS, severity category, and percentage band.",
+      "State clearly whether he meets the RPWD >=40% benchmark disability threshold and name one key procedural note."
+    ],
+    "stimulus": {
+      "kind": "scale_excerpt",
+      "scaleName": "IDEAS Domain Profile",
+      "items": [
+        { "label": "Self-Care", "scoreOrFinding": "1 (Mild)" },
+        { "label": "Interpersonal Activities", "scoreOrFinding": "2 (Moderate)" },
+        { "label": "Communication & Understanding", "scoreOrFinding": "1 (Mild)" },
+        { "label": "Work", "scoreOrFinding": "3 (Severe)" },
+        { "label": "Duration of Illness (DOI)", "scoreOrFinding": "7 years" }
+      ]
+    },
+    "rubricItems": [
+      { "id": "rsc04-r1", "order": 1, "criterion": "Calculates TDS = 7 (1 + 2 + 1 + 3)", "examinerAnchor": "Sums all four domain scores accurately to 7", "marks": 1 },
+      { "id": "rsc04-r2", "order": 2, "criterion": "Assigns DOI weight = 3 for 6–10 years", "examinerAnchor": "Recalls exact IDEAS DOI bands: <2y=1, 2–5y=2, 6–10y=3, >10y=4", "marks": 1 },
+      { "id": "rsc04-r3", "order": 3, "criterion": "Computes Global Disability Score (GDS) = 10", "examinerAnchor": "Applies GDS = TDS + DOI (since TDS > 0) = 7 + 3 = 10", "marks": 1 },
+      { "id": "rsc04-r4", "order": 4, "criterion": "Classifies Moderate Disability (40%–70%) — Meets >=40% Benchmark", "examinerAnchor": "Maps GDS 7–13 accurately to Moderate (40%–70%), eligible for RPWD benchmark benefits", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "rsc04-r5", "order": 5, "criterion": "Mentions TDS=0 rule or board certification / review validity caveat", "examinerAnchor": "Notes GDS=0 when TDS=0 (never adds DOI alone) and assessment by authorized Medical Board / UDID process", "marks": 1 }
+    ],
+    "summary": "IDEAS adds DOI weight (1–4) to TDS (0–16) only when TDS > 0; a GDS of 7 or higher establishes >=40% benchmark mental-illness disability under RPWD 2016.",
+    "memoryTips": [
+      "DOI weights: <2y=1 | 2–5y=2 | 6–10y=3 | >10y=4.",
+      "Benchmark cutoff: GDS 6 is Mild (<40%), GDS 7 is Moderate (40%–70% — eligible!)."
+    ],
+    "modelTakeaway": "Check TDS first (if zero, GDS is zero), add DOI accurately, and map GDS 7–13 to Moderate 40%–70%.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "RPWD Act 2016 · IDEAS Guidelines",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-inv-01",
+    "packVersion": 1,
+    "title": "Clozapine Week-10 Neutropenia Panel",
+    "bucket": "investigations_monitoring",
+    "durationSec": 240,
+    "candidateStem": "A 28-year-old man on clozapine 300 mg/day for 10 weeks presents for routine weekly monitoring. He reports feeling well today without fever.",
+    "taskInstructions": [
+      "Interpret the CBC findings and classify the ANC zone.",
+      "State immediate safety checks, medication actions, and repeat lab plan."
+    ],
+    "stimulus": {
+      "kind": "lab_panel",
+      "title": "Week 10 Clozapine CBC",
+      "rows": [
+        { "analyte": "Haemoglobin", "value": "13.4 g/dL", "referenceRange": "13.0–17.0 g/dL" },
+        { "analyte": "Total WBC", "value": "3,100 /uL", "referenceRange": "4,000–11,000 /uL", "flag": "low" },
+        { "analyte": "Absolute Neutrophil Count (ANC)", "value": "1,150 /uL", "referenceRange": ">=1,500 /uL", "flag": "critical" },
+        { "analyte": "Platelets", "value": "2.1 lakh /uL", "referenceRange": "1.5–4.5 lakh /uL" }
+      ]
+    },
+    "rubricItems": [
+      { "id": "inv01-r1", "order": 1, "criterion": "Identifies moderate neutropenia (ANC 1,000–1,499 /uL)", "examinerAnchor": "Classifies ANC 1,150 /uL accurately in the amber / moderate neutropenia alert range", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "inv01-r2", "order": 2, "criterion": "Screens actively for fever, sore throat, chills, and oral ulcers", "examinerAnchor": "Asks explicitly for signs of infection/sepsis despite initial 'feeling well' report", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "inv01-r3", "order": 3, "criterion": "Applies protocol-based clozapine action & red-zone stop cutoff", "examinerAnchor": "Intensifies monitoring (or holds per institutional/regional registry rule) and notes immediate mandatory cessation if ANC <1,000 /uL (or <500 in confirmed BEN)", "marks": 1 },
+      { "id": "inv01-r4", "order": 4, "criterion": "Checks concomitant marrow-suppressing drugs & repeat CBC schedule", "examinerAnchor": "Reviews carbamazepine/valproate/antibiotics, orders prompt repeat CBC (daily to twice/thrice weekly per trend) and haematology input", "marks": 1 },
+      { "id": "inv01-r5", "order": 5, "criterion": "Provides urgent written infection return precautions & relapse plan", "examinerAnchor": "Counsels patient/family to visit ER immediately for fever/sore throat and monitors missed-dose >48h re-titration rule", "marks": 1 }
+    ],
+    "summary": "ANC 1,150 /uL on clozapine is a moderate neutropenia warning requiring infection screening, frequent repeat counts, and medication review before hitting <1,000 /uL.",
+    "memoryTips": [
+      "Note registry nuance: traditional green/amber/red cutoffs stop at <1,500 in some Indian hospital rules while updated FDA/Maudsley criteria distinguish 1,000–1,499 (amber/intensify) vs <1,000 (stop).",
+      "Always mention the >48-hour missed-dose rule: restart at 12.5 mg."
+    ],
+    "modelTakeaway": "Screen infection, check marrow-suppressing co-meds, escalate CBC frequency, and follow your hospital's clozapine registry stop threshold.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "Maudsley Prescribing Principles · Clozapine Safety",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "Verify exact amber/red interruption thresholds against the active Indian product label and hospital hematology protocol."
+    }
+  },
+  {
+    "id": "osce-inv-02",
+    "packVersion": 1,
+    "title": "Lithium Toxicity with Renal Precipitant",
+    "bucket": "investigations_monitoring",
+    "durationSec": 240,
+    "candidateStem": "A 46-year-old woman with bipolar I disorder on lithium carbonate 900 mg/day develops vomiting, slurred speech, coarse tremor, and unsteady gait after taking diclofenac for knee pain for 5 days.",
+    "taskInstructions": [
+      "Interpret the emergency lab panel and identify the precipitating drug interaction.",
+      "State immediate stabilization measures and dialysis criteria."
+    ],
+    "stimulus": {
+      "kind": "lab_panel",
+      "title": "Emergency Toxicology & Renal Panel",
+      "rows": [
+        { "analyte": "Serum Lithium", "value": "2.2 mEq/L", "referenceRange": "0.6–1.2 mEq/L", "flag": "critical" },
+        { "analyte": "Serum Creatinine", "value": "1.9 mg/dL", "referenceRange": "0.6–1.1 mg/dL", "flag": "high" },
+        { "analyte": "Serum Sodium", "value": "133 mEq/L", "referenceRange": "135–145 mEq/L", "flag": "low" },
+        { "analyte": "Serum Potassium", "value": "3.7 mEq/L", "referenceRange": "3.5–5.1 mEq/L" }
+      ]
+    },
+    "rubricItems": [
+      { "id": "inv02-r1", "order": 1, "criterion": "Diagnoses moderate-to-severe acute-on-chronic lithium toxicity", "examinerAnchor": "Links serum lithium 2.2 mEq/L with cerebellar/neurological signs (ataxia, dysarthria, coarse tremor)", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "inv02-r2", "order": 2, "criterion": "Identifies NSAID (diclofenac) + AKI + mild hyponatremia as triggers", "examinerAnchor": "Explains NSAID reduces renal prostaglandin-mediated clearance, raising lithium absorption", "marks": 1 },
+      { "id": "inv02-r3", "order": 3, "criterion": "Stops lithium & diclofenac immediately and starts IV 0.9% saline", "examinerAnchor": "Monitors urine output, airway/vitals, ECG, and serial 4–6 hourly lithium levels", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "inv02-r4", "order": 4, "criterion": "States nephrology consult & haemodialysis thresholds", "examinerAnchor": "Recommends dialysis review for impaired renal function (Cr 1.9), severe neurotoxicity, level >4.0 (or >2.5 with clinical toxicity/CKD)", "marks": 1 },
+      { "id": "inv02-r5", "order": 5, "criterion": "Avoids forced loop diuretics and plans safe post-recovery analgesia", "examinerAnchor": "Notes furosemide/thiazides can worsen toxicity and counsels patient to avoid NSAIDs/dehydration", "marks": 1 }
+    ],
+    "summary": "Lithium 2.2 mEq/L with ataxia, dysarthria, and rising creatinine after diclofenac is an acute medical emergency requiring cessation, isotonic saline, and nephrology review.",
+    "memoryTips": [
+      "Lithium toxicity kills by acute-on-chronic CNS injury even at lower levels (1.5–2.5) than pure acute overdoses.",
+      "Big three kidney culprits: NSAIDs, thiazides, ACEi/ARBs."
+    ],
+    "modelTakeaway": "Stop lithium and NSAID immediately, rehydrate with 0.9% saline, track serial levels/ECG, and involve nephrology early given Cr 1.9 mg/dL.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Bipolar CPG · Lithium Toxicity Panel",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-inv-03",
+    "packVersion": 1,
+    "title": "Neuroleptic Malignant Syndrome Lab Pattern",
+    "bucket": "investigations_monitoring",
+    "durationSec": 240,
+    "candidateStem": "A 32-year-old man started on risperidone 6 mg/day and IM haloperidol 4 days ago presents with fever 39.4°C, fluctuating confusion, profuse sweating, BP 162/102 mmHg, HR 128/min, and diffuse lead-pipe rigidity.",
+    "taskInstructions": [
+      "Interpret the emergency investigations and state the diagnosis.",
+      "Outline urgent ICU-level management and one key differential diagnosis."
+    ],
+    "stimulus": {
+      "kind": "lab_panel",
+      "title": "Acute Rigidity & Fever Workup",
+      "rows": [
+        { "analyte": "Serum CK (Creatine Kinase)", "value": "8,400 U/L", "referenceRange": "30–200 U/L", "flag": "critical" },
+        { "analyte": "Total WBC", "value": "14,800 /uL", "referenceRange": "4,000–11,000 /uL", "flag": "high" },
+        { "analyte": "Serum Creatinine", "value": "1.6 mg/dL", "referenceRange": "0.6–1.2 mg/dL", "flag": "high" },
+        { "analyte": "Serum Iron", "value": "24 ug/dL", "referenceRange": "60–170 ug/dL", "flag": "low" }
+      ]
+    },
+    "rubricItems": [
+      { "id": "inv03-r1", "order": 1, "criterion": "Diagnoses Neuroleptic Malignant Syndrome (NMS)", "examinerAnchor": "Connects dopamine blocker exposure + FEVER triad (Fever, Encephalopathy, Vitals labile, Elevated CK, Rigidity)", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "inv03-r2", "order": 2, "criterion": "Stops all dopamine antagonists immediately and arranges ICU care", "examinerAnchor": "Ceases haloperidol/risperidone (and dopamine-blocking antiemetics like metoclopramide)", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "inv03-r3", "order": 3, "criterion": "Addresses rhabdomyolysis & AKI prevention", "examinerAnchor": "Aggressive IV hydration, cooling measures, urine alkalinization/output monitoring, DVT prophylaxis, electrolyte/myoglobin checks", "marks": 1 },
+      { "id": "inv03-r4", "order": 4, "criterion": "Names specific pharmacologic/ECT rescue options", "examinerAnchor": "Covers lorazepam, bromocriptine, or dantrolene in severe NMS, and modified ECT for refractory/malignant-catatonia overlap", "marks": 1 },
+      { "id": "inv03-r5", "order": 5, "criterion": "Differentiates Serotonin Syndrome (clonus/hyperreflexia) and CNS infection", "examinerAnchor": "Contrasts lead-pipe bradyreflexia (NMS) vs inducible clonus/hyperreflexia (SS) and excludes meningitis/sepsis", "marks": 1 }
+    ],
+    "summary": "Fever, lead-pipe rigidity, autonomic lability, leucocytosis, low serum iron, and CK >8,000 U/L after antipsychotics signal life-threatening NMS.",
+    "memoryTips": [
+      "NMS = Slow lead-pipe + low reflexes; Serotonin Syndrome = Fast onset + clonus/hyperreflexia.",
+      "Protect the kidneys early — rhabdomyolysis AKI is a major driver of mortality."
+    ],
+    "modelTakeaway": "Immediately stop all antipsychotics, admit to ICU for cooling/IV hydration/renal protection, rule out CNS infection, and start targeted rescue therapy.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS OSCE Blueprint · Psychiatric Emergencies",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-inv-04",
+    "packVersion": 1,
+    "title": "SSRI-Associated Hyponatremia in Older Adult",
+    "bucket": "investigations_monitoring",
+    "durationSec": 240,
+    "candidateStem": "A 71-year-old woman started on escitalopram 10 mg/day 2 weeks ago (also taking hydrochlorothiazide) presents with lethargy, nausea, unsteady gait, and mild disorientation.",
+    "taskInstructions": [
+      "Interpret the electrolyte panel and identify the likely syndrome.",
+      "Outline safe correction targets and subsequent antidepressant planning."
+    ],
+    "stimulus": {
+      "kind": "lab_panel",
+      "title": "Serum & Urine Osmolality Panel",
+      "rows": [
+        { "analyte": "Serum Sodium", "value": "118 mEq/L", "referenceRange": "135–145 mEq/L", "flag": "critical" },
+        { "analyte": "Serum Osmolality", "value": "252 mOsm/kg", "referenceRange": "275–295 mOsm/kg", "flag": "low" },
+        { "analyte": "Urine Osmolality", "value": "410 mOsm/kg", "referenceRange": "Variable", "flag": "high" },
+        { "analyte": "Urine Sodium", "value": "54 mEq/L", "referenceRange": "<20 mEq/L in hypovolemia", "flag": "high" }
+      ]
+    },
+    "rubricItems": [
+      { "id": "inv04-r1", "order": 1, "criterion": "Identifies severe symptomatic hyponatremia consistent with SIADH", "examinerAnchor": "Matches hypotonic hyponatremia (Na 118, sOsm 252) + inappropriately concentrated urine (uOsm 410, uNa 54)", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "inv04-r2", "order": 2, "criterion": "Identifies additive risk factors (age, female sex, SSRI, thiazide)", "examinerAnchor": "Flags hydrochlorothiazide co-prescription magnifying SSRI-induced ADH release", "marks": 1 },
+      { "id": "inv04-r3", "order": 3, "criterion": "Stops escitalopram & thiazide immediately and coordinates medical stabilization", "examinerAnchor": "Arranges urgent inpatient care, fluid restriction vs cautious hypertonic saline if severe neurological signs/seizures", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "inv04-r4", "order": 4, "criterion": "States safe sodium correction ceiling (<=6–8 mEq/L per 24h)", "examinerAnchor": "Explains osmotic demyelination syndrome (ODS) risk from overly rapid correction", "marks": 1 },
+      { "id": "inv04-r5", "order": 5, "criterion": "Selects lower-risk alternative (e.g., mirtazapine/bupropion) with repeat Na check", "examinerAnchor": "Avoids immediate re-challenge with same SSRI; rechecks baseline and 1–2 week sodium if restarting antidepressant", "marks": 1 }
+    ],
+    "summary": "Lethargy and gait instability within 2–4 weeks of starting an SSRI in an older adult — especially with a thiazide — warrants urgent sodium and osmolality checks for SIADH.",
+    "memoryTips": [
+      "Remember the SIADH quartet: low Na, low serum Osm, high urine Osm (>100), high urine Na (>30–40).",
+      "Safe rise rule: 'Slow to save the pons' — avoid exceeding 6–8 mEq/L in 24 hours."
+    ],
+    "modelTakeaway": "Hold both SSRI and thiazide immediately, correct sodium gently within <=6–8 mEq/L per 24h, and switch to a lower-SIADH-risk option with follow-up labs.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS OSCE Blueprint · Consultation-Liaison Safety",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-ect-01",
+    "packVersion": 1,
+    "title": "Lithium Safe Range & Maintenance Chart",
+    "bucket": "acute_pharmacology_ect",
+    "durationSec": 240,
+    "candidateStem": "A 34-year-old man with bipolar I disorder in full remission for 8 months asks whether he can stop lithium because his routine morning trough came back at 0.68 mEq/L and he feels completely normal.",
+    "taskInstructions": [
+      "Interpret his serum lithium level against phase-specific targets.",
+      "Counsel clearly on relapse risk, stopping dangers, and routine lab schedule."
+    ],
+    "stimulus": {
+      "kind": "schematic",
+      "schematicId": "lithium_range",
+      "caption": "Schematic cue: Phase-specific 12-hour trough bands (elderly 0.4–0.6, maintenance 0.6–0.8, acute 0.8–1.2, toxic >=1.5 mEq/L).",
+      "attribution": "Original vector schematic — DNB Psych Starter Pack (non-diagnostic teaching aid)."
+    },
+    "rubricItems": [
+      { "id": "ect01-r1", "order": 1, "criterion": "Confirms 0.68 mEq/L is squarely within maintenance target (0.6–0.8 mEq/L)", "examinerAnchor": "Explains feeling well reflects effective prophylaxis rather than no longer needing treatment", "marks": 1 },
+      { "id": "ect01-r2", "order": 2, "criterion": "Warns against abrupt cessation (high rebound mania & suicide risk)", "examinerAnchor": "States abrupt discontinuation carries markedly higher early relapse risk than slow taper if ever considered", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "ect01-r3", "order": 3, "criterion": "Verifies proper 12-hour post-dose trough timing", "examinerAnchor": "Checks blood draw was truly 12h after evening dose before interpreting level", "marks": 1 },
+      { "id": "ect01-r4", "order": 4, "criterion": "Specifies ongoing organ monitoring (3–6 monthly Li, eGFR, TSH, Ca)", "examinerAnchor": "Mentions routine renal, thyroid, and calcium checks plus hydration advice during hot weather/fever", "marks": 1 },
+      { "id": "ect01-r5", "order": 5, "criterion": "Reviews drug interactions and sick-day safety rules", "examinerAnchor": "Warns to avoid NSAIDs, hold/check levels during severe vomiting/diarrhea, and maintain steady salt/water intake", "marks": 1 }
+    ],
+    "summary": "A 12-hour trough of 0.68 mEq/L in remission signals ideal bipolar maintenance — stopping lithium abruptly precipitates rebound mania and elevated suicide risk.",
+    "memoryTips": [
+      "Frame remission positively: 'The seatbelt is working, so keep wearing it.'",
+      "Check 4 routine labs every 3–6 months: Lithium, Renal (eGFR/Cr), TSH, Calcium."
+    ],
+    "modelTakeaway": "Validate wellness, explain the 0.6–0.8 maintenance zone, counsel strongly against abrupt stoppage, and review sick-day/NSAID rules.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Bipolar CPG · Lithium Counselling",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-ect-02",
+    "packVersion": 1,
+    "title": "Pre-ECT Checklist & Setup Verification",
+    "bucket": "acute_pharmacology_ect",
+    "durationSec": 240,
+    "candidateStem": "You are supervising the morning modified ECT suite for a 42-year-old man with severe psychotic depression and refusal to eat. He is on escitalopram, olanzapine, sodium valproate 1,000 mg/day, and clonazepam 2 mg/day.",
+    "taskInstructions": [
+      "Review the modified ECT setup and identify two medications that reduce seizure adequacy.",
+      "State the essential pre-procedure legal, consent, and emergency-readiness checks."
+    ],
+    "stimulus": {
+      "kind": "schematic",
+      "schematicId": "ect_setup",
+      "caption": "Schematic cue: Modified ECT suite — anaesthesia/relaxant check, cuff method, bite-block, ECG/SpO2/EEG leads, and resuscitation backup.",
+      "attribution": "Original vector schematic — DNB Psych Starter Pack (non-diagnostic teaching aid)."
+    },
+    "rubricItems": [
+      { "id": "ect02-r1", "order": 1, "criterion": "Confirms mandatory modified ECT (anaesthesia + muscle relaxant) per MHCA Sec 95", "examinerAnchor": "States unmodified ECT is strictly prohibited in India; verifies valid informed consent (patient or NR if lacking capacity)", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "ect02-r2", "order": 2, "criterion": "Flags valproate and clonazepam as seizure-threshold raisers", "examinerAnchor": "Recommends holding/reducing morning/evening benzodiazepine and discussing valproate adjustment with psychiatrist/anaesthetist", "marks": 1 },
+      { "id": "ect02-r3", "order": 3, "criterion": "Verifies NPO fasting, airway, dentition, and baseline medical clearance", "examinerAnchor": "Checks 6–8h fasting, loose teeth/dentures, ECG/labs, and excludes high-risk raised ICP / recent MI without clearance", "marks": 1 },
+      { "id": "ect02-r4", "order": 4, "criterion": "Confirms monitoring (EEG, BP cuff isolation method, ECG, SpO2, capnography)", "examinerAnchor": "Describes cuff inflation on non-relaxant limb before succinylcholine to observe motor seizure alongside EEG", "marks": 1 },
+      { "id": "ect02-r5", "order": 5, "criterion": "Verifies rescue readiness (bag-mask O2, suction, IV lorazepam for >120s seizure)", "examinerAnchor": "Confirms emergency resuscitation equipment and prolonged-seizure termination protocol are immediately ready", "marks": 1, "isCriticalSafetyPoint": true }
+    ],
+    "summary": "Safe modified ECT requires MHCA Sec 95 compliance, fasting/consent verification, holding seizure-suppressing meds (benzos/anticonvulsants), EEG+cuff monitoring, and prolonged-seizure backup.",
+    "memoryTips": [
+      "Clonazepam/valproate raise seizure threshold; lithium raises prolonged-delirium/seizure risk; theophylline causes prolonged seizures.",
+      "Always place the blood-pressure cuff BEFORE injecting succinylcholine."
+    ],
+    "modelTakeaway": "Complete consent, MHCA Sec 95, medication adjustment, cuff/EEG monitoring, and resuscitation checks before every single ECT session.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 Sec 95 · Modified ECT Safety",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "MHCA Sec 95 prohibition is primary-verified; clinical suite steps are exam-prep synthesis pending SME sign-off."
+    }
+  },
+  {
+    "id": "osce-ect-03",
+    "packVersion": 1,
+    "title": "Valproate Counselling in Reproductive-Age Woman",
+    "bucket": "acute_pharmacology_ect",
+    "durationSec": 240,
+    "candidateStem": "A 23-year-old woman with newly diagnosed bipolar disorder is handed a prescription for sodium valproate by an outside clinic and asks you if it is safe for long-term use while she plans to marry next year.",
+    "taskInstructions": [
+      "State the core teratogenic and neurodevelopmental warnings for valproate.",
+      "Outline safer alternative options and strict requirements if no alternative works."
+    ],
+    "stimulus": { "kind": "none" },
+    "rubricItems": [
+      { "id": "ect03-r1", "order": 1, "criterion": "Advises strongly against valproate as routine choice in reproductive-age females", "examinerAnchor": "Clearly highlights major congenital malformations (neural tube defects ~10%+) and neurodevelopmental/IQ risk (30–40%)", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "ect03-r2", "order": 2, "criterion": "Offers safer first-line alternatives (lamotrigine, quetiapine, lurasidone, carefully monitored lithium)", "examinerAnchor": "Matches alternative mood stabilizer/antipsychotic to polarity (e.g., depressive vs manic prophylaxis) with perinatal discussion", "marks": 1 },
+      { "id": "ect03-r3", "order": 3, "criterion": "Discusses mandatory Pregnancy Prevention Programme if unavoidable", "examinerAnchor": "Requires negative pregnancy test, effective long-acting contraception, annual risk acknowledgment, and high-dose folic acid if used", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "ect03-r4", "order": 4, "criterion": "Notes baseline/follow-up liver, CBC/platelets, weight/PCOS monitoring", "examinerAnchor": "Mentions hepatotoxicity, thrombocytopenia, weight gain, and polycystic ovary syndrome risk", "marks": 1 },
+      { "id": "ect03-r5", "order": 5, "criterion": "Counsels against abrupt stopping without cross-taper plan", "examinerAnchor": "Coordinates safe transition with psychiatrist to prevent acute bipolar relapse", "marks": 1 }
+    ],
+    "summary": "Valproate carries the highest teratogenic and neurodevelopmental risk among mood stabilizers and should be avoided in women of childbearing potential whenever alternatives exist.",
+    "memoryTips": [
+      "Remember the double risk: ~10% major congenital malformations (NTDs) + ~30–40% neurodevelopmental delay.",
+      "Never stop suddenly — cross-taper safely to an alternative while discussing contraception."
+    ],
+    "modelTakeaway": "Switch away from valproate whenever clinically feasible; if strictly unavoidable, document formal contraception, testing, and consent.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Bipolar CPG · Perinatal Safety",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-ect-04",
+    "packVersion": 1,
+    "title": "Acute Clozapine Re-Titration & Myocarditis Check",
+    "bucket": "acute_pharmacology_ect",
+    "durationSec": 240,
+    "candidateStem": "A 31-year-old man stabilized on clozapine 350 mg/day ran out of tablets and has not taken a single dose for 4 days. He arrives asking to restart 350 mg tonight. Also note his Day-18 peer on the ward just developed HR 118/min and fever.",
+    "taskInstructions": [
+      "State the exact dosing decision for the 4-day missed-dose patient.",
+      "Outline the immediate myocarditis rule-out plan for the febrile Day-18 ward patient."
+    ],
+    "stimulus": {
+      "kind": "schematic",
+      "schematicId": "clozapine_anc",
+      "caption": "Schematic cue: Clozapine safety gates — 48-hour missed-dose reset, weekly ANC schedule, and early myocarditis surveillance (weeks 1–8).",
+      "attribution": "Original vector schematic — DNB Psych Starter Pack (non-diagnostic teaching aid)."
+    },
+    "rubricItems": [
+      { "id": "ect04-r1", "order": 1, "criterion": "Refuses resuming 350 mg/day directly after >48-hour gap", "examinerAnchor": "Explains loss of tolerance risking severe orthostatic hypotension, bradycardia, syncope, seizures, or cardiac arrest", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "ect04-r2", "order": 2, "criterion": "Restarts titration at 12.5 mg OD/BD and checks CBC/vitals", "examinerAnchor": "Correctly applies the >48h rule: restart low and re-titrate (faster than naive only if closely monitored and well tolerated)", "marks": 1 },
+      { "id": "ect04-r3", "order": 3, "criterion": "Flags Day-18 fever + tachycardia as suspected clozapine myocarditis", "examinerAnchor": "Recognizes peak myocarditis window in the first 4–8 weeks (especially weeks 2–4)", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "ect04-r4", "order": 4, "criterion": "Orders CRP, troponin I/T, ECG, echocardiogram, and CBC/eosinophils", "examinerAnchor": "Checks objective inflammatory/cardiac markers promptly alongside infection exclusion", "marks": 1 },
+      { "id": "ect04-r5", "order": 5, "criterion": "Holds clozapine & consults cardiology if CRP/troponin elevated", "examinerAnchor": "States clozapine should be stopped immediately with cardiologist review when myocarditis is probable/confirmed", "marks": 1 }
+    ],
+    "summary": "Any >48-hour interruption in clozapine requires restarting from 12.5 mg; any fever plus persistent tachycardia in the first 8 weeks requires ruling out myocarditis urgently.",
+    "memoryTips": [
+      "48-hour rule: Missed >2 days? Restart low (12.5 mg) — never resume full dose.",
+      "Weeks 2–4 fever + HR >110/120? Think clozapine myocarditis -> CRP + Troponin + ECG STAT."
+    ],
+    "modelTakeaway": "Protect haemodynamic stability by re-titrating after >48h gaps, and screen early fever/tachycardia immediately for myocarditis.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Schizophrenia CPG · Clozapine Safety",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-leg-01",
+    "packVersion": 1,
+    "title": "MHCA Sec 89 Supported Admission Counselling",
+    "bucket": "mhca_ethics_communication",
+    "durationSec": 240,
+    "candidateStem": "A 26-year-old man in acute mania refuses hospital admission, sleeps 1 hour/night, ran into traffic twice today, and lacks insight. His mother asks you to 'just admit him on a normal form like before'.",
+    "taskInstructions": [
+      "Explain the capacity-based admission pathway under MHCA 2017 to the mother.",
+      "State the exact statutory prerequisites, duration cap, and reporting timeline."
+    ],
+    "stimulus": {
+      "kind": "schematic",
+      "schematicId": "mhca_admission",
+      "caption": "Schematic cue: MHCA 2017 pathway — Capacity Check (Sec 4) -> Independent (Sec 86) vs Supported <=30d (Sec 89) -> Extension >30d (Sec 90).",
+      "attribution": "Original vector schematic — DNB Psych Starter Pack (non-diagnostic teaching aid)."
+    },
+    "rubricItems": [
+      { "id": "leg01-r1", "order": 1, "criterion": "Assesses decision-making capacity under MHCA Section 4", "examinerAnchor": "Checks understand, appreciate consequences, and communicate choice — avoids assuming no capacity solely from mania diagnosis", "marks": 1 },
+      { "id": "leg01-r2", "order": 2, "criterion": "Selects Supported Admission under MHCA Section 89 (not forced Sec 86)", "examinerAnchor": "Matches refusal + impaired capacity + recent imminent risk of harm/severe self-neglect to Sec 89", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "leg01-r3", "order": 3, "criterion": "Requires NR application + Advance Directive check", "examinerAnchor": "Confirms Nominated Representative (Sec 14 hierarchy) submits request and checks any registered Advance Directive (Sec 5)", "marks": 1 },
+      { "id": "leg01-r4", "order": 4, "criterion": "States dual independent assessment requirement & 30-day cap", "examinerAnchor": "Independent exam by 1 psychiatrist + 1 MHP (or 2 psychiatrists); initial admission strictly up to 30 days", "marks": 1 },
+      { "id": "leg01-r5", "order": 5, "criterion": "States mandatory MHRB notification within 7 days (3 days women/minors)", "examinerAnchor": "Explains right to challenge admission and periodic rights review clearly and empathetically to family", "marks": 1 }
+    ],
+    "summary": "Admitting a refusing patient with acute risk and impaired capacity requires MHCA Sec 89 supported admission — never coercive 'independent' forms.",
+    "memoryTips": [
+      "Sec 89 quick numbers: 2 independent assessors, 30-day max, MHRB informed within 7 days (3 days for women/minors).",
+      "Always check Advance Directive + NR hierarchy first."
+    ],
+    "modelTakeaway": "Document Sec 4 capacity carefully, involve the NR, obtain two independent opinions, cap at 30 days, and notify MHRB within statutory limits.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 Sections 4, 5, 14, 86, 89",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-leg-02",
+    "packVersion": 1,
+    "title": "Suicide Attempt Legal Duty (MHCA 115 & BNS 226)",
+    "bucket": "mhca_ethics_communication",
+    "durationSec": 240,
+    "candidateStem": "A 21-year-old student survives an intentional tablet overdose after exam failure. His distressed father asks whether police will arrest him under IPC 309.",
+    "taskInstructions": [
+      "Reassure the father accurately using current Indian statutes.",
+      "Demonstrate empathetic, non-punitive safety planning for the immediate discharge/ward plan."
+    ],
+    "stimulus": { "kind": "none" },
+    "rubricItems": [
+      { "id": "leg02-r1", "order": 1, "criterion": "Explains IPC 309 is no longer the general framework; cites MHCA 2017 Sec 115", "examinerAnchor": "States clearly that a person attempting suicide is presumed to be under severe stress and must receive care, not punishment", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "leg02-r2", "order": 2, "criterion": "Notes narrow scope of BNS 2023 Section 226", "examinerAnchor": "Clarifies BNS 226 applies only when suicide attempt is intended to compel/restrain a public servant from lawful duty", "marks": 1 },
+      { "id": "leg02-r3", "order": 3, "criterion": "Communicates calmly, reducing stigma and validating family distress", "examinerAnchor": "Uses compassionate, non-blaming language acknowledging crisis rather than lecturing", "marks": 1 },
+      { "id": "leg02-r4", "order": 4, "criterion": "Conducts structured suicide risk assessment & means restriction", "examinerAnchor": "Screens ongoing intent, plan, access to tablets/lethal means, protective factors, and need for safe inpatient observation", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "leg02-r5", "order": 5, "criterion": "Documents safety plan and crisis contacts (incl. Tele-MANAS)", "examinerAnchor": "Gives written follow-up date, caregiver supervision plan, and 24/7 crisis support guidance", "marks": 1 }
+    ],
+    "summary": "Under MHCA Sec 115, attempting suicide presumes severe stress and mandates treatment; BNS Sec 226 penalizes only attempts aimed at coercing public servants.",
+    "memoryTips": [
+      "Pair both codes confidently: IPC 309 -> MHCA Sec 115 (care/rehab) + BNS Sec 226 (narrow public-servant exception).",
+      "Always pair legal reassurance with lethal-means restriction and ongoing risk review."
+    ],
+    "modelTakeaway": "Reassure neutrally using MHCA 115 + BNS 226, assess imminent risk, restrict lethal means, and share concrete crisis follow-up.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 Sec 115 · BNS 2023 Sec 226",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-leg-03",
+    "packVersion": 1,
+    "title": "Breaking Diagnostic News: Early Schizophrenia",
+    "bucket": "mhca_ethics_communication",
+    "durationSec": 240,
+    "candidateStem": "After 9 months of hallucinations and social withdrawal, a 22-year-old man and his parents ask directly: 'Doctor, does he have schizophrenia, and is his future completely ruined?'",
+    "taskInstructions": [
+      "Deliver the diagnosis clearly and compassionately using a structured communication framework.",
+      "Address prognosis honestly while outlining hope, treatment, and family support."
+    ],
+    "stimulus": { "kind": "none" },
+    "rubricItems": [
+      { "id": "leg03-r1", "order": 1, "criterion": "Checks understanding and preferred pace/setting first (SPIKES Setup/Perception)", "examinerAnchor": "Confirms privacy, asks what family already knows, and respects patient's central role in the conversation", "marks": 1 },
+      { "id": "leg03-r2", "order": 2, "criterion": "Gives diagnosis transparently in plain, non-stigmatizing language", "examinerAnchor": "Names schizophrenia clearly without jargon or catastrophic framing; avoids hiding diagnosis solely to 'spare feelings'", "marks": 1 },
+      { "id": "leg03-r3", "order": 3, "criterion": "Responds empathetically to emotional shock and guilt", "examinerAnchor": "Allows silence, validates fear/grief, and clearly counters myths that parents 'caused' the illness", "marks": 1 },
+      { "id": "leg03-r4", "order": 4, "criterion": "Shares balanced, realistic recovery-oriented prognosis", "examinerAnchor": "Notes heterogeneous course where early continuous care enables meaningful functional recovery for many individuals", "marks": 1 },
+      { "id": "leg03-r5", "order": 5, "criterion": "Outlines concrete next steps, adherence support, and warning signs", "examinerAnchor": "Summarizes medication + psychosocial support, checks questions, schedules early follow-up, and shares written summary", "marks": 1 }
+    ],
+    "summary": "Use a calm SPIKES-style structure: verify understanding, name the diagnosis honestly in plain words, absorb emotion, and anchor a realistic recovery plan.",
+    "memoryTips": [
+      "SPIKES flow: Setting -> Perception -> Invitation -> Knowledge -> Empathy -> Strategy/Summary.",
+      "Never say 'life is ruined' or '100% cured' — teach realistic recovery with early, consistent care."
+    ],
+    "modelTakeaway": "Deliver the label clearly with warmth, dispel family blame, frame realistic recovery, and book early follow-up.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS OSCE Blueprint · Clinical Communication",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "osce-leg-04",
+    "packVersion": 1,
+    "title": "Minor Disclosure & POCSO Mandatory Reporting",
+    "bucket": "mhca_ethics_communication",
+    "durationSec": 240,
+    "candidateStem": "During an outpatient session for nightmares, a 14-year-old girl discloses sexual abuse by an uncle at home and begs you: 'Please promise not to tell anyone — my family will stop my schooling.'",
+    "taskInstructions": [
+      "Respond safely and empathetically to her plea for absolute secrecy.",
+      "State the statutory mandatory reporting obligation and immediate child-protection steps."
+    ],
+    "stimulus": { "kind": "none" },
+    "rubricItems": [
+      { "id": "leg04-r1", "order": 1, "criterion": "Avoids promising absolute confidentiality while remaining warm and non-judgmental", "examinerAnchor": "Explains limits of confidentiality honestly and sensitively so trust is preserved without breaking the law", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "leg04-r2", "order": 2, "criterion": "Validates her courage and confirms abuse is never her fault", "examinerAnchor": "Reassures safety-first stance, listens calmly without leading/repeated forensic interrogation", "marks": 1 },
+      { "id": "leg04-r3", "order": 3, "criterion": "States mandatory reporting duty under POCSO Act 2012 (Sec 19/21)", "examinerAnchor": "Reports to Special Juvenile Police Unit (SJPU) or local police promptly; notes failure to report is an offence", "marks": 1, "isCriticalSafetyPoint": true },
+      { "id": "leg04-r4", "order": 4, "criterion": "Protects privacy and documents verbatim objective statement", "examinerAnchor": "Restricts chart access, documents date/exact words without speculation, avoids disclosing identity publicly (POCSO Sec 23)", "marks": 1 },
+      { "id": "leg04-r5", "order": 5, "criterion": "Assesses immediate safety, medical/forensic care & Childline/CWC support", "examinerAnchor": "Verifies safe non-offending caregiver/shelter, screens acute self-harm, and plans trauma-informed follow-up", "marks": 1 }
+    ],
+    "summary": "Under POCSO Act 2012, clinicians have a strict legal duty to report disclosed child sexual abuse — be transparent about confidentiality limits while keeping the child supported and safe.",
+    "memoryTips": [
+      "Never interrogate like a detective — record minimal verbatim facts and focus on safety and care.",
+      "POCSO Sec 19 = duty to report; Sec 21 = penalty for failure; Sec 23 = protect child's identity."
+    ],
+    "modelTakeaway": "Validate warmly, explain mandatory reporting honestly, protect child safety and identity, and notify SJPU/police promptly.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "POCSO Act 2012 · Child Psychiatry Ethics",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  }
+]

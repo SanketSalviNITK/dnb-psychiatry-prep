@@ -1,0 +1,293 @@
+[
+  {
+    "id": "pyq-p4-01",
+    "packVersion": 1,
+    "paper": "Paper IV",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper IV)",
+    "topic": "Autoimmune Encephalitis & Organic Mimics",
+    "title": "Anti-NMDAR Autoimmune Encephalitis: Red Flags, Workup, and Psychiatric Management",
+    "frequencyTier": "emerging",
+    "subpartPattern": "3+3+4",
+    "totalMarks": 10,
+    "summary": "Anti-NMDAR encephalitis frequently presents to psychiatry with abrupt psychosis, catatonia, and agitation before seizures, dyskinesias, and autonomic instability emerge; early CSF testing and immunotherapy transform outcomes.",
+    "memoryTips": [
+      "Think 'SEARCH for AE': Seizures, Extreme antipsychotic sensitivity (NMS-like), Autonomic instability, Rapid subacute onset, Catatonia, Hypoventilation/Hyperkinesia.",
+      "CSF IgG anti-GluN1 antibodies are more sensitive and specific than serum alone.",
+      "Avoid high-potency D2 blockers when autoimmune encephalitis is suspected due to severe rigidity/NMS risk."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "List key clinical red flags that should raise suspicion for autoimmune encephalitis in a first-episode psychosis presentation.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p4-01-a1", "text": "Notes subacute onset (<3 months), viral prodrome, fluctuating catatonia, mutism, and prominent speech/memory disruption", "marks": 1 },
+          { "id": "p4-01-a2", "text": "Identifies new-onset seizures, orofacial dyskinesias/movement disorders, and autonomic instability or central hypoventilation", "marks": 1 },
+          { "id": "p4-01-a3", "text": "Flags extreme intolerance/NMS-like rigidity after routine antipsychotic exposure", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Outline diagnostic investigations differentiating anti-NMDAR encephalitis from primary psychotic illness.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p4-01-b1", "text": "Recommends paired CSF and serum cell-based assay for IgG anti-NMDAR (GluN1), emphasizing higher CSF sensitivity", "marks": 1 },
+          { "id": "p4-01-b2", "text": "Includes CSF analysis (pleocytosis/oligoclonal bands), EEG (extreme delta brush pattern/focal slowing), and contrast brain MRI", "marks": 1 },
+          { "id": "p4-01-b3", "text": "Includes systemic tumour screening (pelvic ultrasound/MRI for ovarian teratoma in young females) and exclusion of infectious encephalitis", "marks": 1 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Detail coordinated immunological and symptomatic psychiatric management principles.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p4-01-c1", "text": "Lists first-line immunotherapy (IV methylprednisolone, IVIG, or plasma exchange) and prompt tumour resection when found", "marks": 1.5 },
+          { "id": "p4-01-c2", "text": "Covers second-line escalation (rituximab, cyclophosphamide) for inadequate early response", "marks": 1 },
+          { "id": "p4-01-c3", "text": "Safe psychiatric care: benzodiazepines for catatonia/agitation, cautious low-dose quetiapine/olanzapine if unavoidable, avoiding potent D2 blockade, and multidisciplinary ICU liaison", "marks": 1.5 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a vertical 'First-Episode Psychosis -> Red-Flag Checklist -> Paired CSF/Serum + EEG + MRI + Tumour Screen -> First-line Immunotherapy + Safe Benzodiazepine Catatonia Care' algorithm.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Neuropsychiatry",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p4-02",
+    "packVersion": 1,
+    "paper": "Paper IV",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper IV)",
+    "topic": "Cognitive Behaviour Therapy (Beck's Model)",
+    "title": "Beck's Cognitive Model of Depression, Case Formulation, and Core CBT Techniques",
+    "frequencyTier": "high",
+    "subpartPattern": "5+5",
+    "totalMarks": 10,
+    "summary": "Beck's cognitive therapy maps how early schemas drive intermediate assumptions and automatic thoughts about self, world, and future, using collaborative empiricism and behavioural experiments to achieve lasting symptom change.",
+    "memoryTips": [
+      "Cognitive triad = negative view of Self ('worthless'), World ('unfair'), and Future ('hopeless').",
+      "Layer order from deep to surface: Core Beliefs/Schemas -> Conditional Rules ('if...then') -> Automatic Thoughts.",
+      "Always pair a cognitive technique (thought record) with a behavioural action (activity scheduling/experiments)."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Explain Beck's cognitive model, cognitive triad, layers of cognition, and common cognitive distortions.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p4-02-a1", "text": "Defines Beck's negative cognitive triad (self, world/experience, future) clearly", "marks": 1.5 },
+          { "id": "p4-02-a2", "text": "Differentiates core beliefs/schemas, intermediate conditional assumptions, and situational automatic thoughts", "marks": 1.5 },
+          { "id": "p4-02-a3", "text": "Illustrates >=4 cognitive distortions (catastrophizing, all-or-nothing thinking, overgeneralization, personalization, selective abstraction, mind reading)", "marks": 2 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Describe a longitudinal CBT case formulation and core session techniques used across acute treatment.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p4-02-b1", "text": "Builds longitudinal link from early experiences -> core belief -> compensatory rules -> critical incident -> maintaining cycle (thoughts, emotions, physiology, behaviour)", "marks": 2 },
+          { "id": "p4-02-b2", "text": "Covers structured session agenda, Socratic questioning/guided discovery, and 5- to 7-column dysfunctional thought records", "marks": 1.5 },
+          { "id": "p4-02-b3", "text": "Includes behavioural activation (pleasure/mastery charting), behavioural experiments, homework, and relapse-prevention blueprint", "marks": 1.5 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a top-to-bottom Beck longitudinal formulation diagram leading into a 4-node 'Hot Cross Bun' maintenance diamond (Thoughts <-> Feelings <-> Body Sensations <-> Behaviour).",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Psychotherapies",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p4-03",
+    "packVersion": 1,
+    "paper": "Paper IV",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper IV)",
+    "topic": "Modified ECT Protocols & MHCA Sec 95",
+    "title": "Indications, Technical Parameters, Safety, and Legal Framework for Modified ECT in India",
+    "frequencyTier": "high",
+    "subpartPattern": "2+4+4",
+    "totalMarks": 10,
+    "summary": "Modified ECT remains a life-saving intervention for catatonia, severe suicidality, and treatment-resistant depression/psychosis, and in India must strictly be delivered under anaesthesia and muscle relaxation per MHCA 2017 Section 95.",
+    "memoryTips": [
+      "Zero absolute contraindications — think 'relative high-risk' (recent MI, raised ICP, unstable aneurysm, pheochromocytoma).",
+      "MHCA 2017 Sec 95 strictly bans unmodified ECT and restricts ECT in minors unless approved by psychiatrist + guardian + MHRB.",
+      "Electrode placement trade-off: Right Unilateral ultra-brief minimizes memory effects; Bitemporal gives fastest life-saving response."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "State the key statutory rules governing ECT in India under MHCA 2017 Section 95.",
+        "marks": 2,
+        "suggestedMinutes": 3.6,
+        "rubricItems": [
+          { "id": "p4-03-a1", "text": "Explicitly notes prohibition of unmodified ECT — must use muscle relaxant and general anaesthesia", "marks": 1 },
+          { "id": "p4-03-a2", "text": "Notes restriction on ECT for minors (generally prohibited unless treating psychiatrist finds it essential with guardian consent and prior MHRB permission)", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Outline acute indications, high-risk medical precautions, and pre-ECT preparation.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p4-03-b1", "text": "Lists urgent first-line indications (severe suicidality, malignant/severe catatonia, depressive stupor/refusal to eat, severe perinatal psychosis)", "marks": 1.5 },
+          { "id": "p4-03-b2", "text": "Explains absence of absolute contraindications while specifying high-risk conditions (raised ICP, recent MI, severe aortic stenosis, unstable vascular aneurysm)", "marks": 1.5 },
+          { "id": "p4-03-b3", "text": "Covers informed consent, NPO fasting, medication review (holding anticonvulsants/high-dose benzodiazepines/lithium reduction as indicated), and airway/dental check", "marks": 1 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Describe stimulus delivery choices, adequate seizure monitoring, and management of post-ECT adverse effects.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p4-03-c1", "text": "Compares brief-pulse vs ultra-brief pulse and Bitemporal (faster response) vs Right Unilateral / Bifrontal (cognitive sparing) placement", "marks": 1.5 },
+          { "id": "p4-03-c2", "text": "Notes titration dosing, anaesthesia agents (methohexital/propofol/etomidate + succinylcholine), and EEG/cuff-method seizure monitoring (typically aiming ~20–25s+ quality EEG seizure)", "marks": 1.5 },
+          { "id": "p4-03-c3", "text": "Covers headache, myalgia, post-ictal agitation, prolonged seizure (>120s rescue), and anterograde/retrograde memory counselling", "marks": 1 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a neat 3-row comparative box: RUL (low cognitive load, higher x5–6 ST) vs Bifrontal vs Bitemporal (urgent speed, x1.5 ST), plus a bold MHCA Sec 95 compliance strip.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 Sec 95 · IPS Neuromodulation Principles",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "Statutory bans under MHCA Sec 95 are primary-verified; clinical dosing/anaesthesia parameters are exam-prep synthesis pending SME review."
+    }
+  },
+  {
+    "id": "pyq-p4-04",
+    "packVersion": 1,
+    "paper": "Paper IV",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper IV)",
+    "topic": "rTMS, tDCS & Ketamine in Depression",
+    "title": "Emerging Interventional Treatments in Depression: rTMS, tDCS, and Ketamine/Esketamine",
+    "frequencyTier": "emerging",
+    "subpartPattern": "3+3+4",
+    "totalMarks": 10,
+    "summary": "Non-convulsive neuromodulation (rTMS, tDCS) and rapid-acting NMDA antagonists (IV ketamine, intranasal esketamine) expand treatment-resistant depression options without requiring general anaesthesia or causing ECT-level amnesia.",
+    "memoryTips": [
+      "Classic rTMS pairing: High-frequency (10 Hz / iTBS) over LEFT dlPFC; Low-frequency (1 Hz) over RIGHT dlPFC.",
+      "tDCS uses weak 1–2 mA direct current (anode excites, cathode inhibits) without inducing action potentials directly.",
+      "Ketamine/esketamine require post-dose blood-pressure, sedation, and dissociation observation (~2 hours) and carry abuse-potential safeguards."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Outline mechanism, target montage, standard protocols, and seizure precautions for rTMS in depression.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p4-04-a1", "text": "Explains electromagnetic induction modulating cortical excitability via LTP/LTD-like neuroplasticity", "marks": 1 },
+          { "id": "p4-04-a2", "text": "States high-frequency (10 Hz) or intermittent theta-burst stimulation (iTBS) over left dlPFC vs 1 Hz right dlPFC", "marks": 1 },
+          { "id": "p4-04-a3", "text": "Lists metallic/cochlear implant contraindications, scalp discomfort, and rare seizure risk monitoring", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Compare tDCS mechanism, typical montage, and clinical evidence profile with rTMS.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p4-04-b1", "text": "Explains sub-threshold resting-membrane modulation using 1–2 mA current (~20–30 min sessions)", "marks": 1 },
+          { "id": "p4-04-b2", "text": "Gives depression montage (anode left dlPFC F3, cathode right supraorbital/dlPFC F4)", "marks": 1 },
+          { "id": "p4-04-b3", "text": "Contrasts portability/low cost and milder skin tingling against lower effect size/more variable response compared to rTMS/ECT", "marks": 1 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Describe rapid-acting antidepressant mechanism, acute clinical protocol, and monitoring risks of ketamine and esketamine.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p4-04-c1", "text": "Explains NMDA antagonism -> AMPA throughput -> BDNF release -> mTOR synaptogenesis driving rapid (hours) mood/suicidality relief", "marks": 1.5 },
+          { "id": "p4-04-c2", "text": "Notes sub-anaesthetic IV racemic ketamine (~0.5 mg/kg over 40 min) and intranasal S-ketamine (esketamine) induction-to-maintenance scheduling", "marks": 1 },
+          { "id": "p4-04-c3", "text": "Details 2-hour clinic monitoring for BP spike, dissociation, sedation, nausea, bladder/hepatic caution, and durability/substance-use governance", "marks": 1.5 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a 3-column comparison table (rTMS | tDCS | Ketamine/Esketamine) across Mechanism, Target/Route, Onset Speed, Anaesthesia Needed, Key Adverse Effects, and Monitoring.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Interventional Psychiatry",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p4-05",
+    "packVersion": 1,
+    "paper": "Paper IV",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper IV)",
+    "topic": "Motivational Interviewing & DBT",
+    "title": "Motivational Interviewing (OARS & Change Talk) and Core Modules of Dialectical Behaviour Therapy",
+    "frequencyTier": "medium",
+    "subpartPattern": "5+5",
+    "totalMarks": 10,
+    "summary": "MI resolves ambivalence toward behaviour change collaboratively through empathy and eliciting change talk, while DBT balances radical acceptance with targeted skills training across four modules to reduce self-harm and emotional dysregulation.",
+    "memoryTips": [
+      "MI toolkit = OARS (Open questions, Affirmations, Reflections, Summaries) + RULE (Resist righting reflex, Understand, Listen, Empower).",
+      "Change talk acronym DARN-CAT: Desire, Ability, Reasons, Need — Commitment, Activation, Taking steps.",
+      "DBT 4 skills modules: Mindfulness, Distress Tolerance, Emotion Regulation, Interpersonal Effectiveness."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Outline the core spirit, four processes, OARS micro-skills, and change-talk strategy of Motivational Interviewing.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p4-05-a1", "text": "States MI spirit (partnership, acceptance, compassion, evocation) and four sequential processes (engaging, focusing, evoking, planning)", "marks": 1.5 },
+          { "id": "p4-05-a2", "text": "Defines OARS skills clearly with clinical addiction-interview illustrations", "marks": 2 },
+          { "id": "p4-05-a3", "text": "Explains eliciting/reinforcing change talk (DARN-CAT) while rolling with/softening sustain talk and avoiding the righting reflex", "marks": 1.5 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Describe Linehan's biosocial theory and the four core modes/skills modules of Dialectical Behaviour Therapy in borderline personality disorder.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p4-05-b1", "text": "Explains transactional biosocial model (biological emotional vulnerability x invalidating environment) and core acceptance-vs-change dialectic", "marks": 1.5 },
+          { "id": "p4-05-b2", "text": "Summarizes all 4 skills modules: Mindfulness, Distress Tolerance (e.g., TIPP/ACCEPTS), Emotion Regulation (e.g., Opposite Action), Interpersonal Effectiveness (e.g., DEAR MAN)", "marks": 2 },
+          { "id": "p4-05-b3", "text": "States DBT target hierarchy (life-threatening -> therapy-interfering -> quality-of-life-interfering) and multi-modal format (individual, group, coaching, consult team)", "marks": 1.5 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw two side-by-side structured boxes: left 'MI Ladder (Engaging -> Focusing -> Evoking -> Planning + OARS)'; right 'DBT Target Hierarchy Pyramid + 4 Skills Modules'.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Evidence-Based Psychotherapies",
+      "confidenceTier": "INFERRED",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  }
+]

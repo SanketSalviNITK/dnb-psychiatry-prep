@@ -1,0 +1,288 @@
+[
+  {
+    "id": "pyq-p3-01",
+    "packVersion": 1,
+    "paper": "Paper III",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper III)",
+    "topic": "ADHD & Autism Spectrum Disorder",
+    "title": "Differentiating and Managing ADHD and Autism Spectrum Disorder in Children",
+    "frequencyTier": "high",
+    "subpartPattern": "5+5",
+    "totalMarks": 10,
+    "summary": "Both ADHD and ASD are early-onset neurodevelopmental conditions that frequently co-occur; careful developmental history across home and school settings guides accurate differentiation and multimodal family-centered intervention.",
+    "memoryTips": [
+      "DSM-5-TR age-of-onset cutoff for ADHD is before age 12; symptoms must span >=2 settings.",
+      "ASD core dyad: (1) persistent social-communication deficits AND (2) restricted/repetitive behaviours or sensory differences.",
+      "In children under 6 years with ADHD, lead with parent behavioural training before medication."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Outline clinical evaluation and key differences between ADHD and ASD, noting ICD-11/DSM-5-TR updates on comorbidity.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p3-01-a1", "text": "Summarizes DSM-5-TR ADHD criteria (inattention/hyperactivity >=6 symptoms for children, >=6 months, onset <12y, >=2 settings)", "marks": 1.5 },
+          { "id": "p3-01-a2", "text": "Summarizes ASD core dyad (social communication/reciprocity plus restricted/repetitive/sensory patterns) and ICD-11 intellectual/language specifiers", "marks": 1.5 },
+          { "id": "p3-01-a3", "text": "Explains multi-informant assessment (parents, teachers, rating scales), audiology/vision screen, and allowance of dual ADHD+ASD diagnosis", "marks": 2 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Design a multimodal management plan covering behavioural, school, and pharmacological interventions for ADHD and co-occurring ASD.",
+        "marks": 5,
+        "suggestedMinutes": 9,
+        "rubricItems": [
+          { "id": "p3-01-b1", "text": "Prioritizes parent-mediated behavioural training, speech/occupational therapy, and classroom accommodations", "marks": 2 },
+          { "id": "p3-01-b2", "text": "Details ADHD pharmacotherapy (methylphenidate stimulant first-line >=6y with height/weight/BP/HR/cardiac screen; atomoxetine/clonidine/guanfacine options)", "marks": 2 },
+          { "id": "p3-01-b3", "text": "Notes targeted symptomatic role of risperidone/aripiprazole strictly for severe irritability/aggression in ASD, not core social deficits", "marks": 1 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a side-by-side matrix comparing ADHD vs ASD across Social Reciprocity, Attention Pattern, Restricted Interests/Sensory, Age Threshold, First-Line Non-Drug Care, and Key Drug Roles.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NBEMS DNB Psychiatry Blueprint · Child & Adolescent Psychiatry",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p3-02",
+    "packVersion": 1,
+    "paper": "Paper III",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper III)",
+    "topic": "BPSD & Delirium vs Dementia",
+    "title": "Distinguishing Delirium from Dementia and Stepwise Management of BPSD",
+    "frequencyTier": "high",
+    "subpartPattern": "3+3+4",
+    "totalMarks": 10,
+    "summary": "In older adults, acute fluctuating inattention signals delirium until proven otherwise; once medical causes are excluded, behavioural and psychological symptoms of dementia (BPSD) warrant non-pharmacological care first to avoid antipsychotic stroke and mortality risks.",
+    "memoryTips": [
+      "Delirium = acute onset, fluctuating course, impaired attention/arousal (check 'months of the year backwards').",
+      "Search reversible triggers with PINCH-ME: Pain, Infection, Nutrition, Constipation, Hydration, Medication, Environment.",
+      "Avoid anticholinergics and dopamine-blocking antipsychotics in Dementia with Lewy Bodies."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Differentiate delirium from major neurocognitive disorder (dementia) at the bedside.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p3-02-a1", "text": "Compares onset, temporal course/fluctuation, and duration (hours–days vs months–years)", "marks": 1 },
+          { "id": "p3-02-a2", "text": "Compares core deficit (attention/arousal in delirium vs memory/executive decline in clear sensorium in dementia)", "marks": 1 },
+          { "id": "p3-02-a3", "text": "Mentions bedside tools (CAM, 4AT for delirium; MMSE/MoCA/ACE-III for cognition) and reversible medical workup", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Describe major BPSD domains and first-line non-pharmacological management steps.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p3-02-b1", "text": "Identifies agitation/aggression, psychosis, wandering, sleep-wake reversal, depression, and apathy", "marks": 1 },
+          { "id": "p3-02-b2", "text": "Applies systematic trigger hunt (pain, UTI, constipation, sensory deprivation, drug interactions)", "marks": 1 },
+          { "id": "p3-02-b3", "text": "Details environmental cues, lighting, structured routine, reminiscence/validation, and caregiver psychoeducation/respite", "marks": 1 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Outline cautious pharmacotherapy for refractory severe BPSD, including safety warnings and Indian guideline context.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p3-02-c1", "text": "Mentions cholinesterase inhibitors (donepezil/rivastigmine) and memantine roles where indicated", "marks": 1 },
+          { "id": "p3-02-c2", "text": "Limits low-dose antipsychotics (e.g., risperidone/quetiapine) strictly to severe distressing psychosis or imminent harm, starting low/going slow with regular deprescribing review", "marks": 1.5 },
+          { "id": "p3-02-c3", "text": "Documents cerebrovascular event/mortality box warning, QTc/falls monitoring, and severe neuroleptic sensitivity in Dementia with Lewy Bodies", "marks": 1.5 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Include a crisp comparison table (Delirium | Dementia | Depression/Pseudodementia) plus a 4-step BPSD pyramid (1. Rule out Delirium/Pain -> 2. Non-drug Care -> 3. ChEI/SSRI -> 4. Time-limited Antipsychotic).",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS 2025 Cognition CPG · Geriatric Psychiatry Synthesis",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p3-03",
+    "packVersion": 1,
+    "paper": "Paper III",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper III)",
+    "topic": "MHCA 2017 Supported Admissions & Rights",
+    "title": "Capacity, Advance Directives, Nominated Representatives, and Supported Admission Under MHCA 2017",
+    "frequencyTier": "high",
+    "subpartPattern": "2+4+4",
+    "totalMarks": 10,
+    "summary": "The Mental Healthcare Act 2017 replaces the paternalistic MHA 1987 model with a rights-based framework built on presumed capacity, advance directives, nominated representatives, and strict time-limited supported admissions.",
+    "memoryTips": [
+      "Key section numbers: Sec 4 (Capacity), Sec 5 (Advance Directive), Sec 14 (Nominated Representative), Sec 89 (<=30d), Sec 90 (>30d).",
+      "Supported admission requires BOTH impaired capacity AND specific harm/self-neglect risk plus NR application.",
+      "MHRB reporting window: 7 days for adults (3 days for women/minors under Sec 89)."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "State the three criteria that define mental health care capacity under Section 4 of MHCA 2017.",
+        "marks": 2,
+        "suggestedMinutes": 3.6,
+        "rubricItems": [
+          { "id": "p3-03-a1", "text": "States ability to understand relevant information and appreciate reasonably foreseeable consequences", "marks": 1 },
+          { "id": "p3-03-a2", "text": "States ability to communicate the decision clearly (verbal, non-verbal, or any means) and notes diagnosis alone does not remove capacity", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Explain Advance Directives (Section 5) and Nominated Representatives (Section 14), including limits and hierarchy.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p3-03-b1", "text": "Details Advance Directive scope (how to be treated/not treated, NR choice), exclusions (no request for illegal acts/emergency overrides under Sec 94), and MHRB review power", "marks": 2 },
+          { "id": "p3-03-b2", "text": "Gives exact NR fallback hierarchy (appointed -> family/relative -> caregiver -> State Mental Health Authority nominee) and core duties", "marks": 2 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Contrast procedural safeguards for supported admission under Section 89 (up to 30 days) versus Section 90 (beyond 30 days).",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p3-03-c1", "text": "Sec 89: NR application, independent examination by 1 psychiatrist + 1 mental health professional (or 2 psychiatrists), risk criteria, capped at 30 days, MHRB notified within 7 days (3 days for women/minors)", "marks": 2 },
+          { "id": "p3-03-c2", "text": "Sec 90: examination by 2 psychiatrists, ongoing high-support necessity, initial extension up to 90 days (then 120/180 days cycles), mandatory MHRB review and periodic rights/leave safeguards", "marks": 2 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a neat vertical flowchart: Capacity Check (Sec 4) -> Retained (Sec 86 Independent) vs Lacks (Sec 89 Supported <=30d, 2 assessors, MHRB 7d/3d) -> Still Needs High Support (Sec 90, 2 psychiatrists, 90d->120d->180d).",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 (Sections 4, 5, 14, 86, 89, 90)",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p3-04",
+    "packVersion": 1,
+    "paper": "Paper III",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper III)",
+    "topic": "Forensic Psychiatry (BNS/BNSS/BSA 2023)",
+    "title": "Criminal Responsibility, Fitness to Stand Trial, and Psychiatric Evidence Under BNS/BNSS/BSA 2023",
+    "frequencyTier": "high",
+    "subpartPattern": "3+3+4",
+    "totalMarks": 10,
+    "summary": "Indian criminal reforms preserve core forensic psychiatry principles while updating statutory citations from IPC/CrPC/IEA to BNS 2023, BNSS 2023, and BSA 2023 and removing stigmatizing colonial terminology.",
+    "memoryTips": [
+      "Memorize the core triple crosswalk: IPC 84 -> BNS 22 | CrPC 328–330 -> BNSS 367–369 | IEA 45/118 -> BSA 39/124.",
+      "Always write the NEW 2023 code first and the legacy code in brackets for examiners across transition batches.",
+      "BSA 124 drops the term 'lunatic' in favour of 'person of unsound mind'."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Explain the insanity defence under BNS 2023 Section 22 (formerly IPC 84) and distinguish medical from legal insanity.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p3-04-a1", "text": "Correctly cites BNS Section 22 (legacy IPC Section 84) and states McNaughten cognitive limbs (nature of act OR wrong/contrary to law)", "marks": 1.5 },
+          { "id": "p3-04-a2", "text": "Distinguishes psychiatric diagnosis (medical insanity) from legal insanity strictly at the time of commission of the act", "marks": 1.5 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Outline procedures for fitness to stand trial under BNSS 2023 Sections 367–369 (formerly CrPC 328–330) and acquittal under Section 373.",
+        "marks": 3,
+        "suggestedMinutes": 5.4,
+        "rubricItems": [
+          { "id": "p3-04-b1", "text": "Cites BNSS 367–368 referral to psychiatrist/clinical psychologist to assess treatable unsoundness of mind vs permanent intellectual disability", "marks": 1.5 },
+          { "id": "p3-04-b2", "text": "Covers Medical Board appeal, safe custody/bail treatment safeguards (BNSS 369), and special acquittal finding (BNSS 373, formerly CrPC 334)", "marks": 1.5 }
+        ]
+      },
+      {
+        "id": "c",
+        "label": "Part C",
+        "prompt": "Discuss the psychiatrist's role as expert witness and mental-illness witness competency under BSA 2023 Sections 39 and 124.",
+        "marks": 4,
+        "suggestedMinutes": 7.2,
+        "rubricItems": [
+          { "id": "p3-04-c1", "text": "Cites BSA Section 39 (formerly IEA Sec 45), noting Illustration (b) on psychiatric opinion regarding unsoundness of mind", "marks": 1.5 },
+          { "id": "p3-04-c2", "text": "Clarifies BSA Section 124 (formerly IEA Sec 118): replaces 'lunatic', and mental illness does not disqualify a witness able to understand questions and give rational answers", "marks": 1.5 },
+          { "id": "p3-04-c3", "text": "Emphasizes objective court testimony (not deciding guilt/innocence) and clear longitudinal documentation", "marks": 1 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a crisp 3-column Legal Crosswalk Table (Domain | 2023 Code | Legacy Code + Core Principle) covering BNS 22, BNSS 367–369/373, BSA 39, and BSA 124.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "BNS 2023 · BNSS 2023 · BSA 2023",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "pyq-p3-05",
+    "packVersion": 1,
+    "paper": "Paper III",
+    "sessionRef": "Representative NBEMS-pattern prompt (Paper III)",
+    "topic": "Community Psychiatry & National Programs",
+    "title": "NMHS Treatment Gap, Evolution of NMHP/DMHP, and the 3-Tier Tele-MANAS Architecture",
+    "frequencyTier": "emerging",
+    "subpartPattern": "2+8",
+    "totalMarks": 10,
+    "summary": "India's National Mental Health Survey revealed a 70% to over 92% treatment gap across disorders, driving integration of primary care via DMHP and scalable digital outreach through the 3-tier Tele-MANAS network.",
+    "memoryTips": [
+      "Quote NMHS treatment gap cleanly: 70% to >92% across mental disorders.",
+      "Tele-MANAS 3 tiers: Tier 1 (24/7 toll-free counselors) -> Tier 2 (specialist tele-consult) -> Tier 3 (in-person DMHP/medical college care).",
+      "Structure NMHP evolution chronologically: 1982 launch -> 1996 DMHP Bellary model -> 2003/2014 policy/revitalization -> 2022 Tele-MANAS."
+    ],
+    "subparts": [
+      {
+        "id": "a",
+        "label": "Part A",
+        "prompt": "Define the mental health treatment gap and cite key NMHS findings illustrating India's public health challenge.",
+        "marks": 2,
+        "suggestedMinutes": 3.6,
+        "rubricItems": [
+          { "id": "p3-05-a1", "text": "Defines treatment gap as percentage of individuals needing care who do not receive evidence-based services", "marks": 1 },
+          { "id": "p3-05-a2", "text": "Cites NMHS treatment gap spanning roughly 70% to >92% across disorders, driven by workforce shortages, stigma, and access inequities", "marks": 1 }
+        ]
+      },
+      {
+        "id": "b",
+        "label": "Part B",
+        "prompt": "Describe the District Mental Health Programme (DMHP) model under NMHP and evaluate how Tele-MANAS strengthens national service delivery.",
+        "marks": 8,
+        "suggestedMinutes": 14.4,
+        "rubricItems": [
+          { "id": "p3-05-b1", "text": "Summarizes NMHP (1982) objectives and the DMHP (1996, Bellary pilot) district team, training of medical officers/ASHAs, and essential psychotropic supply", "marks": 2.5 },
+          { "id": "p3-05-b2", "text": "Details the 3-tier Tele-MANAS architecture (Tier 1 trained counselors -> Tier 2 psychiatrists/specialists -> Tier 3 physical DMHP/tertiary referral)", "marks": 2.5 },
+          { "id": "p3-05-b3", "text": "Highlights alignment with Telepsychiatry Operational Guidelines (2020) and MHCA 2017 right to community care", "marks": 1.5 },
+          { "id": "p3-05-b4", "text": "Critically notes implementation barriers (digital divide, drug stockouts, urban-rural skew, referral drop-off) and practical remedies", "marks": 1.5 }
+        ]
+      }
+    ],
+    "digitalEvalDiagramHint": "Draw a neat 3-tier Tele-MANAS pyramid/funnel linked downward to DMHP clinics, PHCs, and community ASHAs, with an annotated NMHS 70%–92%+ gap bar.",
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MoHFW NMHP/DMHP · Tele-MANAS · NMHS",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  }
+]

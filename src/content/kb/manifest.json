@@ -1,0 +1,12 @@
+{
+  "kbVersion": 1,
+  "publishedAt": "2026-12",
+  "counts": {
+    "pyqs": 20,
+    "osceStations": 20,
+    "statuteCards": 8,
+    "mhcaFlows": 6,
+    "ipsCpgs": 6,
+    "wardCards": 24
+  }
+}

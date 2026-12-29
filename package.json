@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "validate:kb": "node -e \"console.log('KB validator pending Task 3')\"",
+    "validate:kb": "tsx src/domain/kb/validate-kb.ts",
     "build": "npm run validate:kb && next build --webpack",
     "test": "vitest run",
     "test:e2e": "playwright test"

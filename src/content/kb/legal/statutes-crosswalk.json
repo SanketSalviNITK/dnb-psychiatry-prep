@@ -1,0 +1,315 @@
+[
+  {
+    "id": "stat-bns-22",
+    "kind": "statute_crosswalk",
+    "packVersion": 1,
+    "domain": "insanity_defense",
+    "title": "Criminal Responsibility (Insanity Defence)",
+    "currentStatute": {
+      "act": "BNS 2023",
+      "sections": ["Section 22"],
+      "summary": "Nothing is an offence if done by a person who, at the time, is by reason of unsoundness of mind incapable of knowing the nature of the act, or that it is wrong or contrary to law."
+    },
+    "legacyEquivalent": {
+      "act": "IPC 1860",
+      "sections": ["Section 84"],
+      "summary": "Colonial general exception codifying the cognitive McNaughten rules."
+    },
+    "summary": "BNS Section 22 carries forward the exact McNaughten cognitive test from IPC Section 84 to separate legal insanity at the time of the act from mere psychiatric diagnosis.",
+    "examPrinciple": "Examiners test whether you distinguish medical unsoundness (diagnosis) from legal unsoundness (incapacity to know the nature, wrongness, or illegality of the act strictly at the time of commission).",
+    "vivaBullets": [
+      "Cite BNS 2023 Section 22 first, mentioning legacy IPC Section 84 alongside it.",
+      "Highlight the 'at the time of doing it' requirement — conduct before, during, and after the act matters.",
+      "Note the burden of proof lies on the defence (preponderance of probabilities) to displace presumed sanity.",
+      "Clarify that courts — not psychiatrists — make the final legal determination of insanity."
+    ],
+    "commonPitfalls": [
+      "Equating any active schizophrenia diagnosis automatically with immunity under BNS 22.",
+      "Forgetting the second limb ('wrong OR contrary to law').",
+      "Citing only IPC 84 without mentioning BNS 22."
+    ],
+    "memoryTips": [
+      "84 -> 22: 'At the time, knew NOT nature, wrong, or law.'",
+      "Two separate concepts: diagnosis is medical; culpability is legal."
+    ],
+    "searchTokens": ["BNS 22", "IPC 84", "insanity", "unsoundness of mind", "McNaughten", "criminal responsibility"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "BNS 2023 Sec 22 · Legacy IPC 84",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "stat-bns-226-mhca-115",
+    "kind": "statute_crosswalk",
+    "packVersion": 1,
+    "domain": "attempted_suicide",
+    "title": "Attempted Suicide & Severe Stress Presumption",
+    "currentStatute": {
+      "act": "MHCA 2017 & BNS 2023",
+      "sections": ["MHCA Section 115", "BNS Section 226"],
+      "summary": "MHCA Sec 115 presumes severe stress and mandates care/rehabilitation instead of trial; BNS Sec 226 penalizes attempt to suicide only to compel or restrain a public servant from lawful duty."
+    },
+    "legacyEquivalent": {
+      "act": "IPC 1860",
+      "sections": ["Section 309"],
+      "summary": "Blanket criminalization of attempt to commit suicide (omitted as a general offence in BNS 2023)."
+    },
+    "summary": "General attempted suicide is no longer a routine offence under BNS 2023; MHCA Sec 115 protects people in distress with treatment, while BNS Sec 226 keeps a narrow offence for coercing public servants.",
+    "examPrinciple": "Always explain both provisions together: blanket IPC 309 punishment is gone, replaced by MHCA 115 duty of care plus the narrow public-servant compulsion clause in BNS 226.",
+    "vivaBullets": [
+      "State MHCA Sec 115(1): presumption of severe stress unless proved otherwise, barring prosecution under general law.",
+      "State MHCA Sec 115(2): government duty to provide care, treatment, and rehabilitation to lower recurrence risk.",
+      "Specify BNS Sec 226 strictly requires intent to compel or restrain a public servant from discharging official duty."
+    ],
+    "commonPitfalls": [
+      "Saying 'attempted suicide is completely unpunishable in every scenario' without noting BNS Sec 226.",
+      "Failing to reassure families that routine distress overdoses require care, not arrest."
+    ],
+    "memoryTips": [
+      "IPC 309 split into two ideas: 115 = Care for severe stress; 226 = Coercing a public servant."
+    ],
+    "searchTokens": ["BNS 226", "MHCA 115", "IPC 309", "attempted suicide", "severe stress", "public servant"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MHCA 2017 Sec 115 · BNS 2023 Sec 226",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "stat-bnss-367-369",
+    "kind": "statute_crosswalk",
+    "packVersion": 1,
+    "domain": "fitness_to_stand_trial",
+    "title": "Fitness to Stand Trial (Inquiry & Trial Procedure)",
+    "currentStatute": {
+      "act": "BNSS 2023",
+      "sections": ["Sections 367, 368, 369"],
+      "summary": "Governs magistrate/court inquiry when an accused appears incapable of making a defence due to unsoundness of mind, distinguishing treatable illness from permanent intellectual disability, with appeal to a Medical Board and safe-custody treatment."
+    },
+    "legacyEquivalent": {
+      "act": "CrPC 1973",
+      "sections": ["Sections 328, 329, 330"],
+      "summary": "Earlier procedural provisions for accused persons of unsound mind during inquiry and trial."
+    },
+    "summary": "BNSS Sections 367–369 modernize CrPC 328–330 with structured psychiatric evaluation, intellectual disability differentiation, Medical Board appeal, and MHCA-aligned care.",
+    "examPrinciple": "Separate fitness to stand trial (present cognitive capacity to understand charges, instruct counsel, and follow proceedings) from insanity at the time of the offence (BNS 22).",
+    "vivaBullets": [
+      "BNSS 367 (CrPC 328): Inquiry before a Magistrate; mandatory referral to psychiatrist/clinical psychologist.",
+      "BNSS 368 (CrPC 329): Trial before Magistrate or Court of Session.",
+      "BNSS 369 (CrPC 330): Release on bail with assurance of care/treatment or safe custody in a mental health establishment.",
+      "Distinguish treatable unsoundness of mind (trial postponed until fit) from permanent intellectual disability (disposal/discharge safeguards)."
+    ],
+    "commonPitfalls": [
+      "Mixing up BNSS 367–369 (present fitness) with BNS 22 (past mental state during offence).",
+      "Omitting the appeal pathway to a Medical Board when contesting initial findings."
+    ],
+    "memoryTips": [
+      "CrPC 328/329/330 + 39 = BNSS 367/368/369! (+39 jump from CrPC to BNSS here)."
+    ],
+    "searchTokens": ["BNSS 367", "BNSS 368", "BNSS 369", "CrPC 328", "CrPC 329", "CrPC 330", "fitness to stand trial"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "BNSS 2023 Sec 367–369 · Legacy CrPC 328–330",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "stat-bnss-373",
+    "kind": "statute_crosswalk",
+    "packVersion": 1,
+    "domain": "fitness_to_stand_trial",
+    "title": "Special Acquittal on Ground of Unsoundness of Mind",
+    "currentStatute": {
+      "act": "BNSS 2023",
+      "sections": ["Section 373"],
+      "summary": "When an accused is acquitted on the ground of unsoundness of mind, the judgment must specifically state whether the person committed the act or not."
+    },
+    "legacyEquivalent": {
+      "act": "CrPC 1973",
+      "sections": ["Section 334"],
+      "summary": "Earlier requirement to record a specific finding on commission of the act upon insanity acquittal."
+    },
+    "summary": "BNSS Section 373 requires courts acquitting under BNS 22 to explicitly record whether the accused committed the act, guiding subsequent safe-custody and treatment decisions.",
+    "examPrinciple": "Examiners love asking what happens right after a BNS 22 acquittal: the person is not simply walked out unexamined — the court records the act finding under BNSS 373 and triggers safe-custody/care review.",
+    "vivaBullets": [
+      "Replaces CrPC Section 334 (note the same +39 section offset as 328->367).",
+      "Clarifies two distinct determinations: (1) actus reus occurred, (2) mental state excused criminal liability under BNS 22.",
+      "Forms the basis for subsequent mental health placement/oversight orders."
+    ],
+    "commonPitfalls": [
+      "Assuming an insanity acquittal automatically means immediate unconditional discharge without court oversight."
+    ],
+    "memoryTips": [
+      "CrPC 334 + 39 = BNSS 373: Acquittal must still record 'Did the act happen?'."
+    ],
+    "searchTokens": ["BNSS 373", "CrPC 334", "acquittal", "unsoundness of mind", "safe custody"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "BNSS 2023 Sec 373 · Legacy CrPC 334",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "stat-bsa-39",
+    "kind": "statute_crosswalk",
+    "packVersion": 1,
+    "domain": "expert_witness",
+    "title": "Psychiatrist as Expert Witness",
+    "currentStatute": {
+      "act": "BSA 2023",
+      "sections": ["Section 39"],
+      "summary": "Opinion of persons specially skilled in science or medicine is relevant; Illustration (b) explicitly addresses psychiatric opinion on whether exhibited symptoms show unsoundness of mind incapacitating knowledge of the act."
+    },
+    "legacyEquivalent": {
+      "act": "Indian Evidence Act 1872",
+      "sections": ["Section 45"],
+      "summary": "Classic expert-witness relevance section with psychiatric unsoundness illustration."
+    },
+    "summary": "BSA Section 39 (formerly IEA Sec 45) empowers courts to rely on a psychiatrist's objective scientific opinion regarding mental state and symptom validity.",
+    "examPrinciple": "Expert opinion is advisory, never binding on the judge; psychiatrists describe diagnosis, symptoms, and functional impairment objectively without opining directly on legal guilt.",
+    "vivaBullets": [
+      "Cite BSA Section 39 and mention Illustration (b) explicitly — high-scoring viva detail.",
+      "Differentiate ordinary witness of fact from expert witness offering scientific inference.",
+      "Keep reports structured, longitudinal, neutral, and anchored to contemporaneous MSE notes."
+    ],
+    "commonPitfalls": [
+      "Writing 'the accused is not guilty by reason of insanity' inside a medical report.",
+      "Citing only IEA 45 in a 2026 examination."
+    ],
+    "memoryTips": [
+      "IEA 45 -> BSA 39 ('Expert opinion at 39; Illustration b is psychiatry')."
+    ],
+    "searchTokens": ["BSA 39", "IEA 45", "expert witness", "illustration b", "evidence act", "court report"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "BSA 2023 Sec 39 · Legacy IEA 45",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "stat-bsa-124",
+    "kind": "statute_crosswalk",
+    "packVersion": 1,
+    "domain": "witness_competency",
+    "title": "Competency of Witness with Mental Illness",
+    "currentStatute": {
+      "act": "BSA 2023",
+      "sections": ["Section 124"],
+      "summary": "All persons are competent to testify unless prevented from understanding questions or giving rational answers by tender years, extreme old age, or disease; replaces the term 'lunatic' with 'person of unsound mind'."
+    },
+    "legacyEquivalent": {
+      "act": "Indian Evidence Act 1872",
+      "sections": ["Section 118"],
+      "summary": "Earlier witness competency provision containing the archaic term 'lunatic'."
+    },
+    "summary": "BSA Section 124 removes stigmatizing colonial language and confirms that a psychiatric diagnosis alone never disqualifies a person from testifying.",
+    "examPrinciple": "Even a person with unsoundness of mind is competent to testify during a lucid interval or whenever able to understand questions put to them and give rational answers.",
+    "vivaBullets": [
+      "Explicitly note the terminology reform aligned with MHCA 2017: 'lunatic' removed -> 'person of unsound mind'.",
+      "Testimony hinges on task-specific capacity to comprehend questions and answer rationally.",
+      "Great example of rights-based de-stigmatization in India's 2023 evidentiary law."
+    ],
+    "commonPitfalls": [
+      "Stating that patients with schizophrenia or bipolar disorder cannot be valid court witnesses.",
+      "Forgetting the removal of the word 'lunatic' when answering Paper III short notes."
+    ],
+    "memoryTips": [
+      "IEA 118 -> BSA 124: Diagnosis != Disqualification; check rational Q&A."
+    ],
+    "searchTokens": ["BSA 124", "IEA 118", "witness competency", "lunatic", "lucid interval"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "BSA 2023 Sec 124 · Legacy IEA 118",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "stat-rpwd-ideas",
+    "kind": "statute_crosswalk",
+    "packVersion": 1,
+    "domain": "disability_certification",
+    "title": "Mental Illness Benchmark Disability (>=40%) & IDEAS",
+    "currentStatute": {
+      "act": "RPWD Act 2016",
+      "sections": ["Benchmark >=40% Criteria", "Schedule: Mental Illness"],
+      "summary": "Recognizes mental illness as a specified disability; >=40% impairment certified via IDEAS (Global Disability Score >=7) qualifies as benchmark disability for statutory entitlements and reservations."
+    },
+    "legacyEquivalent": {
+      "act": "PWD Act 1995",
+      "sections": ["7-Condition Framework"],
+      "summary": "Expanded from 7 conditions to 21 specified disabilities under RPWD Act 2016."
+    },
+    "summary": "RPWD Act 2016 anchors Indian psychiatric disability certification at >=40% benchmark disability using the Indian Disability Evaluation and Assessment Scale (IDEAS).",
+    "examPrinciple": "Always remember the zero-TDS rule (if all 4 domains score 0, GDS is 0 — never add DOI alone) and the sharp cutoff between GDS 6 (<40%) and GDS 7 (40%–70%, Moderate benchmark).",
+    "vivaBullets": [
+      "4 IDEAS domains (0–4 each): Self-Care, Interpersonal, Communication & Understanding, Work -> TDS (0–16).",
+      "Duration of Illness (DOI): <2y=1, 2–5y=2, 6–10y=3, >10y=4.",
+      "Bands: 0 (0%), 1–6 (Mild <40%), 7–13 (Moderate 40%–70%), 14–19 (Severe 71%–99%), 20 (Profound 100%).",
+      "Specific Learning Disability (SLD) and Autism Spectrum Disorder (ASD) are distinct specified disabilities under RPWD 2016."
+    ],
+    "commonPitfalls": [
+      "Adding DOI weight when TDS is 0.",
+      "Confusing GDS 6 as eligible for benchmark benefits."
+    ],
+    "memoryTips": [
+      "SICW domains + DOI (<2=1, 2–5=2, 6–10=3, >10=4); Lucky 7 unlocks >=40%!"
+    ],
+    "searchTokens": ["RPWD 2016", "PWD 1995", "IDEAS", "40%", "benchmark disability", "GDS 7", "UDID"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "RPWD Act 2016 · MoHFW/IDEAS Certification",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  },
+  {
+    "id": "stat-ndps-pocso",
+    "kind": "statute_crosswalk",
+    "packVersion": 1,
+    "domain": "substance_child_protection",
+    "title": "NDPS Act 1985 & POCSO Act 2012 in Clinical Psychiatry",
+    "currentStatute": {
+      "act": "NDPS Act 1985 & POCSO Act 2012",
+      "sections": ["NDPS Sec 27 / Sec 39 / Sec 64A", "POCSO Sec 19 / Sec 21 / Sec 23"],
+      "summary": "NDPS governs controlled psychotropic/opioid substances and offers treatment-oriented immunity (Sec 64A) for voluntary de-addiction in small-quantity consumption; POCSO mandates reporting of disclosed child sexual abuse and strictly protects child identity."
+    },
+    "summary": "Two everyday Indian clinical statutes: NDPS balances controlled-drug documentation with de-addiction immunity, while POCSO imposes mandatory reporting and confidentiality safeguards for minors.",
+    "examPrinciple": "Separate treatment rights (NDPS Sec 64A immunity from prosecution for addicts seeking voluntary medical de-addiction) from child-protection duties (POCSO Sec 19 mandatory reporting overrides routine confidentiality).",
+    "vivaBullets": [
+      "NDPS Sec 64A: Immunity from prosecution for consumption/small-quantity possession when volunteering for government-recognized de-addiction treatment (once-off statutory safeguard).",
+      "Controlled psychotropics (e.g., buprenorphine, benzodiazepines) require proper prescription registers and clinical documentation.",
+      "POCSO Sec 19 & 21: Mandatory reporting to SJPU/police; Sec 23 forbids publishing the child's identity.",
+      "Document verbatim child disclosure objectively without intrusive repeated questioning."
+    ],
+    "commonPitfalls": [
+      "Promising absolute secrecy to a minor before clarifying mandatory reporting limits under POCSO.",
+      "Confusing voluntary treatment immunity under NDPS Sec 64A with trafficking/commercial quantity offences."
+    ],
+    "memoryTips": [
+      "NDPS 64A = Addiction care shield (small quantity); POCSO 19/21/23 = Report / Penalty / Privacy."
+    ],
+    "searchTokens": ["NDPS 1985", "64A", "POCSO 2012", "mandatory reporting", "SJPU", "de-addiction", "buprenorphine"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "NDPS Act 1985 · POCSO Act 2012 (Secondary Exam Summary)",
+      "confidenceTier": "VERIFIED_SECONDARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "Verify exact local state NDPS licence rules and POCSO reporting circulars with institutional legal counsel."
+    }
+  }
+]

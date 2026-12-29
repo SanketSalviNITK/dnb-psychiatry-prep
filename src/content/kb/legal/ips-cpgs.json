@@ -1,0 +1,220 @@
+[
+  {
+    "id": "cpg-ips-scz-2025",
+    "kind": "ips_cpg_brief",
+    "packVersion": 1,
+    "title": "IPS 2025 CPG: Schizophrenia",
+    "condition": "Schizophrenia & Related Psychoses",
+    "guidelineYear": 2025,
+    "summary": "Indian Psychiatric Society 2025 guidance emphasizing early detection, tailored antipsychotic selection, structured metabolic/cardiac monitoring, timely clozapine in TRS, and family-integrated psychosocial recovery.",
+    "firstLineSummary": [
+      "Start an evidence-based antipsychotic (often second-generation) matched to side-effect profile, prior response, and patient/family preference — start low and titrate cautiously in first-episode psychosis.",
+      "Evaluate adherence, substance comorbidity, and dosing adequacy before labelling treatment resistance.",
+      "Initiate clozapine promptly after two failed adequate antipsychotic trials (confirming TRS) and consider long-acting injectables (LAIs) for recurrent non-adherence.",
+      "Combine pharmacotherapy with psychoeducation, family intervention, CBT for psychosis, and supported employment/rehabilitation."
+    ],
+    "monitoringThresholds": [
+      { "parameter": "Metabolic (BMI, waist, fasting glucose, lipids)", "threshold": "Baseline, 4–12w, 3–6m, then annual", "action": "Add lifestyle coaching, switch agent, or consider metformin when weight rises early" },
+      { "parameter": "ECG / QTc", "threshold": "Baseline & post-titration if risk factors; >500 ms critical", "action": "Hold/switch offending drug and correct K+/Mg2+ immediately" },
+      { "parameter": "Clozapine CBC / ANC", "threshold": "Weekly x18w -> fortnightly x34w -> monthly; critical <1,000 /uL", "action": "Intensify count at 1,000–1,499; stop and haematology review below threshold" }
+    ],
+    "specialPopulations": [
+      "First-episode psychosis: use lower target doses and closely monitor EPS and rapid weight gain.",
+      "Pregnancy/postpartum: weigh severe relapse risks against fetal exposure; involve obstetrician and family early."
+    ],
+    "memoryTips": [
+      "IPS 2025 core shift: treat recovery holistically — don't stop at positive symptoms; monitor metabolic health and negative symptoms actively.",
+      "Think '2 adequate trials -> rule out pseudo-resistance -> clozapine'."
+    ],
+    "searchTokens": ["IPS 2025", "schizophrenia", "CPG", "clozapine", "TRS", "LAI", "metabolic"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS Clinical Practice Guidelines (2025 Revision)",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "IPS 2025 CPG revision existence is primary-verified; distilled bullet thresholds are exam-prep synthesis pending SME sign-off."
+    }
+  },
+  {
+    "id": "cpg-ips-bpad-2025",
+    "kind": "ips_cpg_brief",
+    "packVersion": 1,
+    "title": "IPS 2025 CPG: Bipolar Disorder",
+    "condition": "Bipolar I & II Disorders",
+    "guidelineYear": 2025,
+    "summary": "Phase-matched management across acute mania, bipolar depression, and long-term maintenance prioritizing lithium, mood-stabilizing antipsychotics, avoidance of unopposed antidepressants, and teratogenicity safeguards.",
+    "firstLineSummary": [
+      "Acute mania: lithium, valproate (avoid in reproductive-age females when alternatives exist), or second-generation antipsychotics; combine mood stabilizer + SGA for severe mania.",
+      "Bipolar depression: prefer quetiapine, lurasidone, lithium, or lamotrigine (slow titration) rather than unopposed antidepressant monotherapy.",
+      "Maintenance: continue the effective acute agent (lithium remains gold-standard for classic euphoric mania and suicide-risk reduction).",
+      "Integrate psychoeducation, sleep/circadian stability (IPSRT), and family relapse-signature planning."
+    ],
+    "monitoringThresholds": [
+      { "parameter": "Serum Lithium (12h trough)", "threshold": "Maint 0.6–0.8 | Acute 0.8–1.2 | Toxic >=1.5 mEq/L", "action": "Check eGFR, TSH, Ca every 3–6m; stop & hydrate immediately in toxicity" },
+      { "parameter": "Valproate safety", "threshold": "LFT, CBC/platelets, reproductive status", "action": "Avoid in females of childbearing potential unless Pregnancy Prevention criteria strictly met" },
+      { "parameter": "Lamotrigine rash", "threshold": "Any new mucocutaneous rash during titration", "action": "Hold immediately and evaluate for Stevens-Johnson syndrome / TEN" }
+    ],
+    "specialPopulations": [
+      "Older adults: target lower lithium troughs (~0.4–0.6 mEq/L) due to lower eGFR and heightened neurotoxicity sensitivity.",
+      "Perinatal bipolar: high postpartum relapse risk demands individualized prophylactic planning before delivery."
+    ],
+    "memoryTips": [
+      "Avoid unopposed SSRIs in Bipolar I (switch/rapid-cycling risk).",
+      "Lamotrigine is great for depressive relapse prevention — NOT acute mania."
+    ],
+    "searchTokens": ["IPS 2025", "bipolar", "mania", "lithium", "valproate", "lamotrigine", "lurasidone"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS Clinical Practice Guidelines (2025 Revision)",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "IPS 2025 CPG revision existence is primary-verified; distilled bullet thresholds are exam-prep synthesis pending SME sign-off."
+    }
+  },
+  {
+    "id": "cpg-ips-mdd-2025",
+    "kind": "ips_cpg_brief",
+    "packVersion": 1,
+    "title": "IPS 2025 CPG: Depressive Disorders",
+    "condition": "Major Depressive Disorder",
+    "guidelineYear": 2025,
+    "summary": "Stepped care linking baseline severity and suicide/bipolar screening to psychotherapy, SSRI/SNRI pharmacotherapy, structured response reviews, and neuromodulation or rapid-acting options for severe or resistant illness.",
+    "firstLineSummary": [
+      "Screen every depressed patient for lifetime mania/hypomania, active suicide risk, substance use, and medical mimics (hypothyroidism, anaemia, B12).",
+      "Mild depression: structured psychotherapy (CBT, IPT, behavioural activation) and lifestyle support.",
+      "Moderate-to-severe depression: SSRI/SNRI (or mirtazapine/bupropion tailored to profile) combined with psychotherapy; severe psychotic depression needs antidepressant + antipsychotic or modified ECT.",
+      "Continue treatment 6–9 months post-remission for first episode; longer maintenance for recurrent, severe, or residual-symptom illness."
+    ],
+    "monitoringThresholds": [
+      { "parameter": "Early suicide / activation check", "threshold": "Weeks 1–2 post-initiation (especially youth)", "action": "Monitor agitation, insomnia, or emerging suicidality closely" },
+      { "parameter": "Adequate acute trial review", "threshold": "4–6 weeks at therapeutic dose (early check at 2w)", "action": "Optimize dose, switch, or augment if <20–25% early improvement or non-response" },
+      { "parameter": "Serum Sodium (older adults/diuretics)", "threshold": "Baseline & 2–4w if drowsy/unsteady (<130–135 mEq/L)", "action": "Hold SSRI if SIADH suspected and switch to lower-risk agent" }
+    ],
+    "specialPopulations": [
+      "Elderly: start low, watch falls/SIADH/anticholinergic burden (avoid routine TCAs).",
+      "Pregnancy/postpartum: weigh untreated maternal depression risk against medication safety; screen postpartum psychosis acutely."
+    ],
+    "memoryTips": [
+      "Acute -> Continuation (6–9m) -> Maintenance (2+ years/long-term if >=3 episodes or severe risk)."
+    ],
+    "searchTokens": ["IPS 2025", "depression", "MDD", "SSRI", "SNRI", "ECT", "continuation"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS Clinical Practice Guidelines (2025 Revision)",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "IPS 2025 CPG revision existence is primary-verified; distilled bullet thresholds are exam-prep synthesis pending SME sign-off."
+    }
+  },
+  {
+    "id": "cpg-ips-ocd-2025",
+    "kind": "ips_cpg_brief",
+    "packVersion": 1,
+    "title": "IPS 2025 CPG: Obsessive-Compulsive Disorder",
+    "condition": "Obsessive-Compulsive Disorder",
+    "guidelineYear": 2025,
+    "summary": "Positions higher-dose, longer-trial SSRIs and Exposure and Response Prevention (ERP) as core first-line care, with structured escalation to clomipramine, antipsychotic augmentation, and neuromodulation in refractory illness.",
+    "firstLineSummary": [
+      "Offer ERP-based CBT, first-line SSRI, or combined treatment for moderate-to-severe OCD with Y-BOCS baseline documentation.",
+      "Titrate SSRIs toward upper tolerated therapeutic doses and evaluate across 10–12 weeks (longer than depression trials).",
+      "For non-response: switch SSRI, optimize ERP intensity, consider clomipramine (monitoring cardiac/seizure risk), or augment with low-dose risperidone/aripiprazole.",
+      "Actively reduce family accommodation of rituals to sustain recovery."
+    ],
+    "monitoringThresholds": [
+      { "parameter": "Y-BOCS longitudinal score", "threshold": "Response >=25–35% reduction; Remission typically <=12–14", "action": "Escalate or switch after 10–12w adequate trial if flat" },
+      { "parameter": "Clomipramine safety", "threshold": "ECG (QTc/QRS), orthostasis, anticholinergic & seizure risk", "action": "Check carefully at higher doses (>250 mg/day avoided)" },
+      { "parameter": "Antipsychotic augmentation", "threshold": "Assess response at 4–8w; monitor metabolic/EPS", "action": "Discontinue augmentation if no clear Y-BOCS benefit" }
+    ],
+    "specialPopulations": [
+      "Children & adolescents: CBT/ERP first-line for mild-moderate illness; add approved SSRI for severe cases.",
+      "Comorbid tic disorder: low-dose antipsychotic augmentation shows stronger relative benefit."
+    ],
+    "memoryTips": [
+      "Remember the OCD trial clock: Higher dose · 10–12 weeks · Track Y-BOCS · Block family accommodation."
+    ],
+    "searchTokens": ["IPS 2025", "OCD", "ERP", "SSRI", "clomipramine", "Y-BOCS"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS Clinical Practice Guidelines (2025 Revision)",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "IPS 2025 CPG revision existence is primary-verified; distilled bullet thresholds are exam-prep synthesis pending SME sign-off."
+    }
+  },
+  {
+    "id": "cpg-ips-cog-2025",
+    "kind": "ips_cpg_brief",
+    "packVersion": 1,
+    "title": "IPS 2025 CPG: Cognitive Disorders & Dementia",
+    "condition": "Major & Mild Neurocognitive Disorders",
+    "guidelineYear": 2025,
+    "summary": "Emphasizes culturally fair cognitive screening, ruling out delirium and reversible causes, cholinesterase inhibitors/memantine where indicated, non-pharmacological BPSD first-line care, and family caregiver support.",
+    "firstLineSummary": [
+      "Combine clinical history, informant IADL decline, and culturally adapted screening (MoCA, ACE-III, HMSE/regional tools) rather than relying on MMSE alone.",
+      "Exclude depression ('pseudodementia'), delirium, thyroid/B12 deficiency, NPH, and medication burden before finalizing dementia subtype.",
+      "Alzheimer disease / DLB: consider cholinesterase inhibitors (donepezil, rivastigmine, galantamine); add or use memantine in moderate-to-severe AD.",
+      "Prioritize non-pharmacological strategies for BPSD; reserve short, low-dose antipsychotics strictly for severe distress/imminent danger after documenting stroke/mortality risks."
+    ],
+    "monitoringThresholds": [
+      { "parameter": "Cholinesterase inhibitors", "threshold": "Resting HR/bradycardia, syncope, GI intolerance, ECG if conduction block", "action": "Titrate slowly; review risk if symptomatic bradycardia develops" },
+      { "parameter": "DLB neuroleptic sensitivity", "threshold": "Avoid typical/potent D2 blockers", "action": "Severe rigidity/autonomic reactions occur — prefer non-drug care or cautious ChEI/low-dose quetiapine if unavoidable" },
+      { "parameter": "BPSD antipsychotic trial", "threshold": "Reassess target symptoms & deprescribing at 4–12 weeks", "action": "Attempt taper once acute severe agitation/psychosis settles" }
+    ],
+    "specialPopulations": [
+      "Vascular dementia: focus aggressively on BP, diabetes, lipid, antiplatelet, and smoking risk modification.",
+      "Caregivers: screen routinely for burnout, depression, and legal/Advance Directive planning early."
+    ],
+    "memoryTips": [
+      "IPS dementia sequence: Reversible workup -> Informant IADLs -> Subtype match -> Caregiver + non-drug BPSD care."
+    ],
+    "searchTokens": ["IPS 2025", "dementia", "cognition", "BPSD", "donepezil", "memantine", "DLB"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "IPS Clinical Practice Guidelines (2025 Revision)",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only",
+      "caveatNote": "IPS 2025 CPG revision existence is primary-verified; distilled bullet thresholds are exam-prep synthesis pending SME sign-off."
+    }
+  },
+  {
+    "id": "cpg-nat-programs",
+    "kind": "ips_cpg_brief",
+    "packVersion": 1,
+    "title": "National Mental Health Programs: NMHP, DMHP, Tele-MANAS & NMHS",
+    "condition": "Indian Public Health Psychiatry",
+    "guidelineYear": 2025,
+    "summary": "Core Indian community psychiatry facts: NMHS revealed a 70% to >92% treatment gap, driving district-level integration under NMHP/DMHP and scalable 24/7 digital care via 3-tier Tele-MANAS (NTMHP).",
+    "firstLineSummary": [
+      "NMHP (1982): integrates basic mental healthcare into general health services with workforce training and community participation.",
+      "DMHP (1996, evolved from Bellary model): district team delivering OPD/outreach, essential psychotropics, medical officer/ASHA training, suicide prevention, and IEC.",
+      "Tele-MANAS (NTMHP): 3-tier model — Tier 1 (24/7 toll-free trained counsellors) -> Tier 2 (specialist tele-consult with psychiatrists/psychologists) -> Tier 3 (in-person DMHP / medical college referral).",
+      "Telepsychiatry Operational Guidelines (2020 — NIMHANS/IPS/TSI): formal consent, clinical triage, and prescription-list categories for safe remote psychiatry."
+    ],
+    "monitoringThresholds": [
+      { "parameter": "NMHS Treatment Gap", "threshold": "70% to >92% across disorders", "action": "Cite in Paper III epidemiology & public-health justification essays" },
+      { "parameter": "Tele-MANAS Escalation", "threshold": "Red-flag suicidality, psychosis, acute withdrawal, child protection", "action": "Escalate immediately from Tier 1 to Tier 2 specialist / Tier 3 emergency DMHP care" },
+      { "parameter": "District Drug Supply", "threshold": "Uninterrupted essential psychotropics at PHC/CHC", "action": "Track stockouts as a leading cause of rural relapse and dropout" }
+    ],
+    "specialPopulations": [
+      "Rural/underserved districts: Tele-MANAS bridges specialist travel barriers while relying on DMHP/PHC for medicines and physical follow-up.",
+      "Telepsychiatry prescribing: follow Telepsychiatry Operational Guidelines (2020) medication list limits and avoid initiating restricted substances improperly online."
+    ],
+    "memoryTips": [
+      "Year anchors: NMHP 1982 -> DMHP 1996 -> Telepsychiatry Guidelines 2020 -> Tele-MANAS 2022.",
+      "NMHS headline hook: 70% to >92% treatment gap."
+    ],
+    "searchTokens": ["NMHP", "DMHP", "Tele-MANAS", "NTMHP", "NMHS", "treatment gap", "telepsychiatry 2020", "Bellary"],
+    "editorial": {
+      "lastVerified": "2026-12",
+      "standardRef": "MoHFW NMHP/DMHP · Tele-MANAS · NMHS · IPS/NIMHANS 2020",
+      "confidenceTier": "VERIFIED_PRIMARY",
+      "reviewStatus": "pending_sme_signoff",
+      "disclaimerKey": "edu_prep_only"
+    }
+  }
+]
